@@ -90,11 +90,38 @@
 
         html {
             scroll-behavior: smooth;
+            /* The canvas. Journey reserves room for its sticky unit below the
+               footer: body padding-bottom (CLAUDE.md, "The sticky (adhesion)
+               unit and the footer") and, as probed on production in ledger row
+               393, an inline html padding-bottom. With this background and
+               body's last layer below, that room shows the footer's colour, not
+               the page's. Without Journey there is no such padding: the page
+               looks the same and only the overscroll canvas changes colour. The
+               transition matches body's, so the band changes theme as one. */
+            background: var(--charcoal);
+            transition: background 0.3s ease;
+        }
+
+        html:has(> body.dark-mode) {
+            background: var(--dark-surface);
+        }
+
+        /* As body.theme-booting below: no fade on a cold load. */
+        html:has(> body.theme-booting) {
+            transition: none !important;
         }
 
         body {
             font-family: 'IBM Plex Mono', monospace;
-            background: linear-gradient(135deg, var(--cream) 0%, #E8E4D9 100%);
+            /* The page colour covers body's content box only, its geometry still
+               taken from the border box as before, so body's bottom padding
+               (Journey's) shows the last layer, the footer's colour. The 100px
+               layer keeps the top padding under the fixed nav (80px, 70px on
+               phones; the nav is 74px) in the page colour. */
+            background:
+                linear-gradient(135deg, var(--cream) 0%, #E8E4D9 100%) border-box content-box,
+                linear-gradient(var(--cream), var(--cream)) top / 100% 100px no-repeat,
+                var(--charcoal);
             color: var(--charcoal);
             /* 100vh first so browsers without svh keep the old behaviour. On iOS
                100vh is the toolbar-retracted height, so it overshoots the visible
@@ -113,7 +140,10 @@
 
         /* Dark Mode */
         body.dark-mode {
-            background: var(--dark-bg);
+            background:
+                linear-gradient(var(--dark-bg), var(--dark-bg)) content-box,
+                linear-gradient(var(--dark-bg), var(--dark-bg)) top / 100% 100px no-repeat,
+                var(--dark-surface);
             color: var(--dark-text);
         }
 

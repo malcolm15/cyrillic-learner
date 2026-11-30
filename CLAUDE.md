@@ -2010,6 +2010,20 @@ releases.
   documents per-device adhesion blocklist attributes
   (`data-blocklist-adhesion-desktop`, `-tablet` and `-mobile`) that are not in
   `AD_BLOCKLIST_VOCABULARY`; they are unused.
+- **Journey's reserved band, as observed.** Observed on production, desktop
+  Chrome, November 2026 (row 393), not documented by Journey and subject to
+  change: with the high-impact adhesion unit, Journey set body padding-bottom
+  150px via its classes and an inline html padding-bottom of 250px on articles
+  (150px on /russian-keyboard, where the player is blocked); the fixed bottom
+  container was 400px tall; `#universalPlayer_wrapper` was the live container
+  for Outstream video, which earned 15.6% of revenue between 11 and 27 November
+  2026 with UVP+ off, so it is not to be blocklisted on that evidence.
+- **The band rule.** The band rule (row 393): html carries the footer's colour
+  and body paints the page colour on its content box plus a 100px top layer, so
+  whatever bottom padding Journey sets shows the footer's colour; the 100px
+  layer assumes body's top padding stays at or below 100px; without `:has()` the
+  dark-mode band is two-toned; print is unaffected; no selector names a Journey
+  element; if Journey stops reserving space as padding, the rule becomes inert.
 - The class has no CSS and no script reads it. A wrapper changes what a
   structural selector (`:first-of-type`, `:first-child`, `>`) matches inside it:
   `.copy-section-label:first-of-type`, which matched no label before the row 375
