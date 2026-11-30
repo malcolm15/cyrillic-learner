@@ -3788,6 +3788,7 @@ function main() {
             '                                <!-- Article content loaded here -->\n' +
             '                            </div>',
         relatedOpen: '<div class="related-articles" id="related-articles-section" style="display: none;">',
+        relatedTitle: '<h2 class="related-articles-title">Related Articles</h2>',
         relatedPlaceholder: '<!-- Related articles loaded here by JavaScript -->',
         prevBtn: '<a class="btn nav-btn" id="prev-article" onclick="navigateArticle(event, \'prev\')">',
         nextBtn: '<a class="btn nav-btn" id="next-article" onclick="navigateArticle(event, \'next\')">',
@@ -4004,7 +4005,7 @@ function main() {
             const rel = byId[relatedId];
             if (!rel) fail(slug + ': related article "' + relatedId + '" not found');
             return '<a class="related-article-card" href="/articles/' + relatedId + '" onclick="navTo(event, null, \'' + relatedId + '\')">\n' +
-                '                                        <h4>' + escapeHtml(rel.title) + '</h4>\n' +
+                '                                        <h3>' + escapeHtml(rel.title) + '</h3>\n' +
                 '                                        <p>' + escapeHtml(derivePreview(rel.content)) + '</p>\n' +
                 '                                    </a>';
         }).join('\n                                    ');
@@ -4150,6 +4151,9 @@ function main() {
         });
         const h1s = countOccurrences(page, '<h1');
         if (h1s !== 1) fail(slug + ': expected exactly one <h1>, found ' + h1s);
+        // The Related Articles heading is an h2 beside the article's h2 sections,
+        // with h3 cards (ledger row 396).
+        if (countOccurrences(page, T.relatedTitle) !== 1) fail(slug + ': expected ' + T.relatedTitle + ' exactly once');
         if (countOccurrences(page, '<main>') !== 1 || countOccurrences(page, '</main>') !== 1) fail(slug + ': expected exactly one <main> element');
 
         scriptContractChecked += assertScriptContract(page, slug + ' (emitted page)');

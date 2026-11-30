@@ -1294,6 +1294,7 @@ switches the page in place, and an article link loads the article as a full page
 (see "Article links load full pages"); modifier-clicks fall through to the
 browser. In-article section headings are `<h2>`, quiz titles and the Table of
 Contents heading are `<h2>`, quiz completion messages `<h3>` (ledger row 396).
+The template's Related Articles heading is `<h2>` and its cards `<h3>`.
 Comparison tables use the `.comparison-table` class with
 `.big-letter` spans for Cyrillic characters (light, dark, and mobile styles exist).
 `.big-letter` is a guarded letter tool (see "Article letter tools"): it carries

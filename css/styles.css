@@ -3500,15 +3500,24 @@ body.dark-mode .nav-title {
 
 /* Related Articles Grid */
 /* The heading carried an inline style attribute in index.html, so no stylesheet
-   rule could reach it and it rendered at 1.34:1 on every article. */
+   rule could reach it and it rendered at 1.34:1 on every article. It is an h2
+   (ledger row 396) that keeps the look it had as an h3: letter-spacing and
+   transition are the bare h3 rule's, and the border, padding and capitals of
+   the bare h2 rule are cancelled, in dark mode too. */
 .related-articles-title {
     margin: 40px 0 20px 0;
     font-size: 1.5rem;
     color: var(--charcoal);
+    letter-spacing: 2px;
+    border-bottom: none;
+    padding-bottom: 0;
+    text-transform: none;
+    transition: color 0.3s ease;
 }
 
 body.dark-mode .related-articles-title {
     color: var(--dark-heading);
+    border-bottom: none;
 }
 
 .related-articles-grid {
@@ -3546,13 +3555,18 @@ body.dark-mode .related-article-card:hover {
     border-color: var(--dark-link);
 }
 
-.related-article-card h4 {
+/* The card titles are h3 (ledger row 396) that keep the look they had as h4:
+   font, letter-spacing and transition undo the bare h3 rule. */
+.related-article-card h3 {
     margin: 0 0 10px 0;
     font-size: 1.1rem;
     color: var(--charcoal);
+    font-family: inherit;
+    letter-spacing: inherit;
+    transition: none;
 }
 
-body.dark-mode .related-article-card h4 {
+body.dark-mode .related-article-card h3 {
     color: var(--dark-heading);
 }
 
@@ -3594,7 +3608,7 @@ body.dark-mode .related-article-card p {
         padding: 10px 14px;
     }
 
-    .related-article-card h4 {
+    .related-article-card h3 {
         font-size: 0.9rem;
         margin: 0;
     }
