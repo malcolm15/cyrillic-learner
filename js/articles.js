@@ -10,13 +10,13 @@ const ARTICLES = [
 
             <p>I'm not going to lie and say it's effortless. But it's also not some impossible task that requires years of study. It's just a different set of symbols for sounds you already know how to make.</p>
 
-            <h3>Why Bother Learning Cyrillic?</h3>
+            <h2>Why Bother Learning Cyrillic?</h2>
 
             <p>Good question. The Cyrillic alphabet is used by over 250 million people. Russian is the obvious one, but you've also got Ukrainian, Bulgarian, Serbian, Belarusian, Macedonian, and a bunch of other languages in Central Asia. If you ever want to travel in that part of the world, knowing the alphabet makes everything easier.</p>
 
             <p>And honestly? It's just satisfying to decode something that used to look like gibberish. The first time you read a Russian word off a menu or a sign and actually know what it says, it feels pretty good.</p>
 
-            <h3>The Biggest Mistake People Make</h3>
+            <h2>The Biggest Mistake People Make</h2>
 
             <p>Most people try to memorize all 33 letters at once. They print out an alphabet chart, stare at it for an hour, and then wonder why nothing sticks.</p>
 
@@ -24,7 +24,7 @@ const ARTICLES = [
 
             <p>Instead, break it into chunks. Start with the easy letters, then work your way up to the weird ones. It's like learning to swim. You don't jump straight into the deep end.</p>
 
-            <h3>The Three-Group Method</h3>
+            <h2>The Three-Group Method</h2>
 
             <p>Here's how I recommend splitting up the alphabet.</p>
 
@@ -53,7 +53,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">CHOOSE YOUR LETTER GROUPS</a>
             </div>
 
-            <h3>Your First Week (Using This Site)</h3>
+            <h2>Your First Week (Using This Site)</h2>
 
             <p>Here's a practical 7-day plan using the character groups available on this site. You can click "Begin Learning" on the home page and select exactly the groups mentioned below. Treat the days as a sequence, not a deadline: if one needs longer, give it longer.</p>
 
@@ -85,11 +85,11 @@ const ARTICLES = [
 
             <p><strong>Pro tip:</strong> The character group system on this site is designed to match how your brain actually learns. Start with one group, get comfortable, then add the next. Don't try to learn all groups at once or you'll just confuse yourself.</p>
 
-            <h3>What About Those Other Letters?</h3>
+            <h2>What About Those Other Letters?</h2>
 
             <p>Russian has a few letters I didn't mention above. Ъ (hard sign), Ь (soft sign), and a couple others. Don't worry about them yet. They're important, but they're not going to stop you from reading. You can learn those in week two or three once the basic alphabet is solid.</p>
 
-            <h3>The 15-Minute Rule</h3>
+            <h2>The 15-Minute Rule</h2>
 
             <p>Here's the thing about learning a new alphabet. Consistency matters way more than marathon study sessions. Practicing for 15 minutes every single day is better than studying for three hours once a week.</p>
 
@@ -97,13 +97,13 @@ const ARTICLES = [
 
             <p>So set a timer. Study for 15 minutes. Stop when the timer goes off, even if you're in the middle of something. Do it again tomorrow.</p>
 
-            <h3>Use Real Tools</h3>
+            <h2>Use Real Tools</h2>
 
             <p>Reading charts is helpful, but at some point you need active practice. That's where tools like this site come in. Interactive quizzes force you to recall letters from memory instead of just passively looking at them. That's when the real learning happens.</p>
 
             <p>Also, don't be afraid to write things down by hand. It sounds old school, but there's something about physically forming the letters that helps them stick in your brain.</p>
 
-            <h3>When You Get Frustrated</h3>
+            <h2>When You Get Frustrated</h2>
 
             <p>If you get frustrated partway through, when your brain is tired of trying to remember which weird squiggle makes which sound, don't quit.</p>
 
@@ -111,7 +111,7 @@ const ARTICLES = [
 
             <p>Remind yourself why you wanted to learn in the first place.</p>
 
-            <h3>The Goal Isn't Perfection</h3>
+            <h2>The Goal Isn't Perfection</h2>
 
             <p>Don't expect to be perfect at the end of the plan, to stop mixing up letters, or to read quickly.</p>
 
@@ -137,7 +137,7 @@ const ARTICLES = [
         content: `
             <p>The same handful of mistakes comes up again and again in learner forums. The good news? These are all totally avoidable if you know what to watch out for.</p>
 
-            <h3>Mistake 1: Treating False Friends Like Real Friends</h3>
+            <h2>Mistake 1: Treating False Friends Like Real Friends</h2>
 
             <p>This is the big one. You see a letter that looks like a B, and your brain automatically wants to read it as "buh." But in Cyrillic, that letter is actually В, and it sounds like V.</p>
 
@@ -149,7 +149,7 @@ const ARTICLES = [
 
             <p>One trick that helps: write the false friends on flashcards with the correct sound in big letters on the back. Then quiz yourself repeatedly. With steady practice, your brain will start to make the switch.</p>
 
-            <h3>Mistake 2: Trying to Learn Everything at Once</h3>
+            <h2>Mistake 2: Trying to Learn Everything at Once</h2>
 
             <p>33 letters is not actually that many. The English alphabet has 26, and you learned that as a kid without thinking about it.</p>
 
@@ -159,7 +159,7 @@ const ARTICLES = [
 
             <p>Think of it like stacking blocks. If you try to stack 33 blocks all at once, they're going to fall over. But if you stack them carefully, 5 or 7 at a time, you can build something solid.</p>
 
-            <h3>Mistake 3: Only Reading, Never Writing</h3>
+            <h2>Mistake 3: Only Reading, Never Writing</h2>
 
             <p>Most people focus all their energy on recognizing letters. They use apps, they do quizzes, they read Russian signs in photos. And all of that is good.</p>
 
@@ -171,7 +171,7 @@ const ARTICLES = [
 
             <p>Also, fun fact: Russian cursive is completely different from print. So if you ever want to read handwritten Russian, you'll need to learn a whole separate set of letter forms. But don't worry about that yet. Just focus on print for now.</p>
 
-            <h3>Mistake 4: Skipping the Vowels</h3>
+            <h2>Mistake 4: Skipping the Vowels</h2>
 
             <p>Some people jump straight to consonants because they think vowels are boring. Or they assume vowels will be easy and they can learn them later.</p>
 
@@ -183,7 +183,7 @@ const ARTICLES = [
 
             <p>Trust me on this one. Learning backwards (consonants first, vowels later) is a common trap, and it rarely goes well. You end up having to relearn everything because you don't have the foundation you need.</p>
 
-            <h3>Mistake 5: Not Practicing with Real Words</h3>
+            <h2>Mistake 5: Not Practicing with Real Words</h2>
 
             <p>You can drill individual letters all day long. But at some point, you need to start reading actual words. Real Russian words that mean something.</p>
 
@@ -193,7 +193,7 @@ const ARTICLES = [
 
             <p>The internet makes this easy. You can find Russian websites, Russian Wikipedia, Russian social media. Just pick something and start trying to read it. You won't understand most of it at first, but that's okay. You're training your brain to recognize the letters in their natural habitat.</p>
 
-            <h3>One More Thing</h3>
+            <h2>One More Thing</h2>
 
             <p>Learning Cyrillic is frustrating sometimes. There will be days when you mix up letters you thought you knew. Days when it feels like you're not making any progress at all.</p>
 
@@ -219,11 +219,11 @@ const ARTICLES = [
         content: `
             <p>One of the biggest challenges when learning Cyrillic is dealing with "false friends," letters that look exactly like English letters but represent completely different sounds. Your brain sees a familiar shape and automatically assumes the familiar sound, leading to constant confusion until you retrain your visual associations.</p>
             
-            <h3>Why False Friends Are So Tricky</h3>
+            <h2>Why False Friends Are So Tricky</h2>
             <p>The problem is hardwired into how our brains work. After years of reading English, your visual cortex has built powerful associations between letter shapes and sounds. When you see "P," your brain instantly thinks "p" sound. Breaking these associations requires conscious effort and repetition.</p>
             <p>The good news? There are only six false friends to retrain.</p>
             
-            <h3>The Confusing Six</h3>
+            <h2>The Confusing Six</h2>
             <p>Here are the six letters that look like English letters but make different sounds. Learn these six first.</p>
 
             <div class="false-friends-grid">
@@ -265,7 +265,7 @@ const ARTICLES = [
             <p><em>Example:</em> ХОРОШО (khorosho) = good, not "xorosho"</p>
             <p><em>Memory trick:</em> Think of clearing your throat: that harsh "kh" sound is what this letter makes.</p>
             
-            <h3>Practice Strategy: Isolation and Repetition</h3>
+            <h2>Practice Strategy: Isolation and Repetition</h2>
 
             <div class="quiz-cta">
                 <p>Think you can tell these false friends apart? The quiz further down this page drills just these six. When you are ready for the rest of the alphabet, the full study tool covers all 33 letters.</p>
@@ -282,7 +282,7 @@ const ARTICLES = [
             <!-- Mini Quiz Embedded -->
             <div class="mini-quiz-container">
                 <div class="mini-quiz-header">
-                    <h3 style="margin: 0 0 10px 0;">Practice These False Friends Right Now</h3>
+                    <h2 style="margin: 0 0 10px 0;">Practice These False Friends Right Now</h2>
                     <p class="mini-quiz-intro">Test yourself on all 6 letters. Your Include Lowercase, Auto-Submit and Auto-play Audio settings apply here too.</p>
                 </div>
                 
@@ -325,18 +325,18 @@ const ARTICLES = [
                     </div>
                     
                     <div id="mini-quiz-complete" style="display: none; text-align: center; padding: 15px;">
-                        <h4 class="mini-quiz-done">🎉 Great work!</h4>
+                        <h3 class="mini-quiz-done">🎉 Great work!</h3>
                         <p id="mini-final-score" style="font-size: 1.1rem; margin-bottom: 12px;"></p>
                         <button class="btn" onclick="resetMiniQuiz()">Practice Again</button>
                     </div>
                 </div>
             </div>
             
-            <h3>The Moment It Clicks</h3>
+            <h2>The Moment It Clicks</h2>
             <p>You'll know the retraining has worked when you see "Р" and your brain supplies "r" instead of "p" without thinking.</p>
             <p>Until then, expect to make mistakes. Everyone does. The key is catching yourself, correcting the association, and moving on. With consistent practice, these false friends become true allies in your journey to reading Russian.</p>
             
-            <h3>Beyond the Big Six</h3>
+            <h2>Beyond the Big Six</h2>
             <p>These aren't the only letters that might confuse you. Others include Э (backwards E, sounds like "eh") and Б (looks like a 6, sounds like "b").</p>
             <p>The false friends are your hazing ritual into Cyrillic literacy.</p>
         
@@ -360,7 +360,7 @@ const ARTICLES = [
             
             <p>A recent map making rounds on Reddit beautifully illustrates how Cyrillic isn't just one uniform system (it's actually several related alphabets) used across Eastern Europe, each with its own name and slight variations. Let's explore what different countries call this script and why the names vary so much.</p>
 
-            <h3>The Map: Where Cyrillic is Used Today</h3>
+            <h2>The Map: Where Cyrillic is Used Today</h2>
 
             <p>Looking at the distribution across Europe, you'll notice that Cyrillic is the official writing system in several countries:</p>
 
@@ -377,7 +377,7 @@ const ARTICLES = [
 
             <p>Each colored region on the map represents a different version of Cyrillic, though they're similar enough to be mutually readable, and each has been adapted to fit the specific sounds of its language.</p>
 
-            <h3>What It's Called in Cyrillic-Using Countries</h3>
+            <h2>What It's Called in Cyrillic-Using Countries</h2>
 
             <p>In the countries that actually use Cyrillic script, the alphabet is called variations of "Kirillitsa," named after Saint Cyril in honor of his mission, though it was his and Methodius's students who actually developed it. Here's how each country writes and says it:</p>
 
@@ -391,7 +391,7 @@ const ARTICLES = [
 
             <p>Notice the pattern? All these names derive from "Cyril," but each language applies its own phonetic and spelling rules. The Ukrainian version with its soft "ць" sound, the Serbian/Montenegrin use of "ћ" (a unique palatalized sound), and the Bulgarian simplified spelling all reflect the unique character of each language.</p>
 
-            <h3>What Western Europe Calls It</h3>
+            <h2>What Western Europe Calls It</h2>
 
             <p>In countries outside the blue zone on the map (nations that don't use Cyrillic but need to refer to it), the naming convention shifts to describe it as an "alphabet" with a modifier:</p>
 
@@ -405,7 +405,7 @@ const ARTICLES = [
 
             <p>These Western European languages treat Cyrillic as a foreign concept, so they use longer, more descriptive terms. Compare this to how Russian simply says "Kirillitsa," the difference between calling something by its name versus describing what it is.</p>
 
-            <h3>The Slavic Connection: Poland and Czechia</h3>
+            <h2>The Slavic Connection: Poland and Czechia</h2>
 
             <p>Interestingly, two Slavic countries that use Latin script (Poland and Czechia) have shorter names that echo their Cyrillic-using neighbors:</p>
 
@@ -414,7 +414,7 @@ const ARTICLES = [
 
             <p>Notice how "Cyrylica" and "Cyrilice" sound much closer to the Russian "Kirillitsa" than the German "Kyrillisches Alphabet" does? This linguistic proximity shows through even though Poland and Czechia haven't used Cyrillic in centuries.</p>
 
-            <h3>Northern Europe's Take</h3>
+            <h2>Northern Europe's Take</h2>
 
             <p>Scandinavian countries apply their own phonetic spelling rules to "Cyrillic":</p>
 
@@ -426,7 +426,7 @@ const ARTICLES = [
 
             <p>The Nordic pattern writes the name with "K" rather than "C", the same spelling convention German uses, and adds their characteristic grammatical structures ("det kyrilliske" = "the Cyrillic" in Norwegian/Danish).</p>
 
-            <h3>Why So Many Variations?</h3>
+            <h2>Why So Many Variations?</h2>
 
             <p>The different names across the map reflect three main factors:</p>
 
@@ -439,7 +439,7 @@ const ARTICLES = [
             <p><strong>3. Linguistic Family</strong><br>
             On the map, notice how the Slavic countries cluster together geographically, and their names for Cyrillic cluster together linguistically, whether they use the script or not. Romance languages group with their "alfabeto/alphabet" pattern, Germanic languages with theirs.</p>
 
-            <h3>The Southeast Exception: Greece</h3>
+            <h2>The Southeast Exception: Greece</h2>
 
             <p>Greece, sitting at the southeastern edge of the map, has a special connection to Cyrillic: the Greek alphabet was one of the primary sources used by the students of Saints Cyril and Methodius when they developed Cyrillic in the 9th century!</p>
 
@@ -447,19 +447,19 @@ const ARTICLES = [
 
             <p>The Greek term literally means "Cyrillic alphabet," but written in Greek letters, a fitting tribute since Cyrillic letters like Д, Л, П, and Ф are directly borrowed from Greek.</p>
 
-            <h3>Fun Fact: English Is Actually Weird Here</h3>
+            <h2>Fun Fact: English Is Actually Weird Here</h2>
 
             <p>The English word "Cyrillic" is actually closer to the Western European pattern than to how native users say it! If we were following the Slavic pattern shown in the colored regions of the map, we'd call it "Cyrillica" or "Kirillitsa" in English.</p>
 
             <p>But because English adopted the term as an adjective describing a foreign alphabet (from the perspective of English speakers), we say "Cyrillic alphabet" instead, just like "Arabic alphabet" or "Greek alphabet."</p>
 
-            <h3>What Should You Call It?</h3>
+            <h2>What Should You Call It?</h2>
 
             <p>In English, both "Cyrillic" and "Cyrillic alphabet" are correct and widely used. If you want to sound knowledgeable when discussing it with people from the colored regions on the map (native Cyrillic users), you could refer to it as "Kirillitsa," but in most contexts, "Cyrillic" is perfectly fine and universally understood.</p>
 
             <p>The variations in naming actually highlight something beautiful about language itself: even when referring to the same writing system, different cultures apply their own linguistic lens. The map shows us the geographic distribution, but the names reveal the cultural and historical connections each language has to this ancient script.</p>
 
-            <h3>Conclusion</h3>
+            <h2>Conclusion</h2>
 
             <p>Whether you call it Cyrillic, Kirillitsa, Kyrillische Schrift, or Alfabeto cirílico, you're referring to one of the world's most widely used alphabets. The name may vary across the European map, but the letters (and their fascinating 1,150-year history) remain the same.</p>
             
@@ -490,7 +490,7 @@ const ARTICLES = [
                 <figcaption>Twelve extinct Cyrillic letters, grouped by when they disappeared from use.</figcaption>
             </figure>
 
-            <h3>The Iceberg of Cyrillic</h3>
+            <h2>The Iceberg of Cyrillic</h2>
             
             <p>If you've spent any time on language learning forums, you might have seen the "Cyrillic iceberg" meme, a tiered chart showing the descent from common letters everyone knows to increasingly obscure, archaic, and downright bizarre characters that would make medieval monks scratch their heads.</p>
             
@@ -498,7 +498,7 @@ const ARTICLES = [
             
             <p>Let's descend into this iceberg and meet some of these lost characters.</p>
 
-            <h3>The Famous Four: Killed in 1918</h3>
+            <h2>The Famous Four: Killed in 1918</h2>
             
             <p>The most recent extinction event in Russian was the spelling reform of 1917 and 1918. It was drafted by an academic commission years before the revolution and promulgated by the Provisional Government in 1917. The new Soviet government then enforced it with two decrees: one dated 23 December 1917 (5 January 1918 in the new calendar) for state publications, and one on 10 October 1918 that made it binding on all state editions and documents. The decree named three letters, yat, fita, and the decimal І. The fourth, izhitsa, had already fallen out of use and was not even mentioned, but it vanished with them. If you're reading pre-revolutionary Russian literature in the original, you'll encounter these constantly:</p>
             
@@ -526,7 +526,7 @@ const ARTICLES = [
             
             <p>These four letters disappeared from standard Russian with the 1918 reform, though you'll still see them in reproductions of old texts, church literature, and deliberately archaic writings.</p>
 
-            <h3>The Earlier Casualties</h3>
+            <h2>The Earlier Casualties</h2>
             
             <p>Before 1918, other letters had already been quietly phased out:</p>
             
@@ -539,7 +539,7 @@ const ARTICLES = [
             <p><strong>Ѧ and Ѫ: The Nasals</strong><br>
             These letters represented nasal vowels (like the "on" in French "bon"). Early Slavic languages had nasal vowels, but Russian lost them around the 1000s. The letters disappeared shortly after, though they survived in other manuscripts for centuries.</p>
 
-            <h3>The Old Church Slavonic Collection</h3>
+            <h2>The Old Church Slavonic Collection</h2>
             
             <p>When Saints Cyril and Methodius created the first Slavic alphabet in the 860s (actually called Glagolitic, but that's another story), they needed letters for sounds that existed in Slavic but not in Greek. And they needed letters for sounds in Greek that didn't exist in Slavic, because they were translating Greek religious texts.</p>
             
@@ -553,7 +553,7 @@ const ARTICLES = [
             <p><strong>Ь and Ъ: The Mysterious Yers</strong><br>
             These two letters, called "soft sign" and "hard sign," actually had vowel sounds in Old Church Slavonic, sort of a short "i" and short "u". Over centuries, the vowel sounds disappeared in most positions, and the letters evolved into purely grammatical markers. The soft sign Ь survived (it softens the previous consonant). The hard sign Ъ barely survived and is rarely used in modern Russian.</p>
 
-            <h3>The Weird and Wonderful</h3>
+            <h2>The Weird and Wonderful</h2>
             
             <p>Then there are the letters that make even medievalists do a double-take:</p>
             
@@ -566,7 +566,7 @@ const ARTICLES = [
             <p><strong>Ѭ: Iotified Big Yus</strong><br>
             One of the most complex letters, a ligature of big yus with decimal i, representing a iotified nasal "o" sound. Used in Old Church Slavonic texts, gone by the 1200s in most places.</p>
 
-            <h3>Why Did They Disappear?</h3>
+            <h2>Why Did They Disappear?</h2>
             
             <p>Letters die for the same reasons words do: they become redundant, the sounds they represent change or merge with other sounds, or deliberate spelling reforms eliminate them. Here are the main culprits:</p>
             
@@ -582,7 +582,7 @@ const ARTICLES = [
             <p><strong>4. Printing Technology</strong><br>
             Before the printing press, scribes could draw any letter they wanted. But printing requires physical type pieces. The more letters you have, the more expensive and complicated printing becomes. This created pressure to simplify.</p>
 
-            <h3>Where Can You Still See Them?</h3>
+            <h2>Where Can You Still See Them?</h2>
             
             <p>These lost letters aren't completely gone. You can still encounter them in:</p>
             
@@ -598,7 +598,7 @@ const ARTICLES = [
             <p><strong>Deliberate Archaism</strong><br>
             Sometimes modern Russian will use pre-reform spelling for nostalgic or artistic effect, like using "Ye Olde" in English. Restaurant signs, product names, and retro designs might include a Ѣ or two.</p>
 
-            <h3>Other Cyrillic Alphabets Remember What Russian Forgot</h3>
+            <h2>Other Cyrillic Alphabets Remember What Russian Forgot</h2>
             
             <p>Interestingly, some letters that died in Russian survived in other Cyrillic alphabets:</p>
             
@@ -609,7 +609,7 @@ const ARTICLES = [
             
             <p>So while these letters are "lost" to Russian, they're not entirely extinct. They just moved to different neighborhoods.</p>
 
-            <h3>The Lesson of Lost Letters</h3>
+            <h2>The Lesson of Lost Letters</h2>
             
             <p>The story of Cyrillic's lost letters teaches us something profound: writing systems are not permanent. They evolve, simplify, and adapt to the needs of their users. Every letter in today's Russian alphabet could theoretically disappear if it became redundant or if a reform eliminated it.</p>
             
@@ -617,7 +617,7 @@ const ARTICLES = [
             
             <p>So the next time you're frustrated about learning Cyrillic, remember: you're getting the streamlined, user-friendly version. Imagine trying to memorize which words use Ѣ versus Е when they sound exactly the same, or remembering that "theater" uses Ѳ but "telephone" uses Ф!</p>
 
-            <h3>The Really Deep Cut: Letters Even Scholars Debate</h3>
+            <h2>The Really Deep Cut: Letters Even Scholars Debate</h2>
             
             <p>At the bottom of the Cyrillic iceberg are letters so obscure that their pronunciation, usage, and even authenticity are debated by paleographers:</p>
             
@@ -628,7 +628,7 @@ const ARTICLES = [
             
             <p>These are the domain of specialist scholars, the kind who spend careers analyzing medieval manuscripts. They're the truly lost letters, not just removed from the alphabet, but lost to history and memory.</p>
 
-            <h3>Your Challenge</h3>
+            <h2>Your Challenge</h2>
             
             <p>Next time you see pre-revolutionary Russian text, try to spot the extinct letters. Can you find the Ѣ (yat)? Notice the І instead of И? See if there's a Ѳ (fita) in "ѲЕДОРЪ" (Theodore)?</p>
             
@@ -663,7 +663,7 @@ const ARTICLES = [
 
             <p>Some people can just brute force memorize things. If that's you, great. But most of us need tricks. We need ways to connect new information to stuff we already know. That's what this guide is about.</p>
 
-            <h3>The False Friend Fixes</h3>
+            <h2>The False Friend Fixes</h2>
 
             <p>The letters that look like English letters but sound different are the worst. Your brain sees В and wants to say "buh" instead of "vuh." Here's how to fix that.</p>
 
@@ -684,7 +684,7 @@ const ARTICLES = [
 
             <p><strong>Х (sounds like KH):</strong> Not an X. It is the raspy sound at the end of "loch" or "Bach," made at the back of your throat. Think of ХОРОШО (khorosho, good) and picture clearing your throat to say it.</p>
 
-            <h3>Visual Associations for Unique Letters</h3>
+            <h2>Visual Associations for Unique Letters</h2>
 
             <p>These letters don't look like anything in English, which is actually good. No false associations to unlearn. You just need to create new ones.</p>
 
@@ -702,7 +702,7 @@ const ARTICLES = [
 
             <p><strong>Я (sounds like YA):</strong> It mirrors an R, which is exactly why people misuse it, but it has nothing to do with R. This one looks lazy, leaning back. When you lean back, you say "ahhhhh." Add a Y in front: "yahhh."</p>
 
-            <h3>Sound-Alike Tricks</h3>
+            <h2>Sound-Alike Tricks</h2>
 
             <p>Some Cyrillic letters sound similar to English but look totally different. Use that to your advantage.</p>
 
@@ -720,7 +720,7 @@ const ARTICLES = [
 
             <p><strong>П (sounds like P):</strong> This is the Greek letter pi. Pi starts with P, and so does П. If you have ever seen π in a math class, you already know the shape.</p>
 
-            <h3>The Soft and Hard Signs</h3>
+            <h2>The Soft and Hard Signs</h2>
 
             <p>Okay these are weird. They don't make sounds on their own.</p>
 
@@ -735,7 +735,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">TEST YOUR MEMORY</a>
             </div>
 
-            <h3>Grouping Strategy</h3>
+            <h2>Grouping Strategy</h2>
 
             <p>Don't try to learn all these tricks at once. Pick 5 or 6 letters, learn their tricks, practice them for a few days. Then add the next batch.</p>
 
@@ -743,7 +743,7 @@ const ARTICLES = [
 
             <p>But in the beginning, the tricks are scaffolding. They hold everything together while the real learning happens underneath.</p>
 
-            <h3>Make Your Own</h3>
+            <h2>Make Your Own</h2>
 
             <p>The best memory tricks are the ones you create yourself. If my pirate R doesn't work for you, come up with your own. Maybe Р looks like a walking stick. Maybe it's a flag. Whatever sticks in YOUR brain is the right answer.</p>
 
@@ -752,7 +752,7 @@ const ARTICLES = [
             <!-- Memory Tricks Mini Quiz Embedded -->
             <div class="mini-quiz-container">
                 <div class="mini-quiz-header">
-                    <h3 style="margin: 0 0 10px 0;">Test Your Memory Tricks</h3>
+                    <h2 style="margin: 0 0 10px 0;">Test Your Memory Tricks</h2>
                     <p class="mini-quiz-intro">You just learned the mnemonics. Now see if they stick. All 7 unique letters!</p>
                 </div>
                 
@@ -795,7 +795,7 @@ const ARTICLES = [
                     </div>
                     
                     <div id="mem-quiz-complete" style="display: none; text-align: center; padding: 15px;">
-                        <h4 class="mini-quiz-done">🎉 Great work!</h4>
+                        <h3 class="mini-quiz-done">🎉 Great work!</h3>
                         <p id="mem-final-score" style="font-size: 1.1rem; margin-bottom: 12px;"></p>
                         <button class="btn" onclick="resetMemQuiz()">Practice Again</button>
                     </div>
@@ -822,7 +822,7 @@ const ARTICLES = [
             
             <p>Created around 863 AD by Saints Cyril and Methodius (yes, the same Cyril that Cyrillic is named after), Glagolitic was the very first Slavic alphabet. And here's the twist: despite Cyrillic getting all the credit and the name, Glagolitic came first.</p>
 
-            <h3>What Does Glagolitic Look Like?</h3>
+            <h2>What Does Glagolitic Look Like?</h2>
             
             <p>Glagolitic letters are ornate, angular, and completely unlike any modern alphabet. They look almost runic or magical. The letter for "A" (Ⰰ) looks like a triangle with a cross. The letter for "B" (Ⰱ) resembles a backwards "4" with decorations. Each character is intricate and distinct.</p>
             
@@ -833,7 +833,7 @@ const ARTICLES = [
                 <figcaption>The Kiev Missal (10th century), usually held to be the oldest Old Church Slavonic manuscript, written in Glagolitic script. Photo by Zde via <a href="https://commons.wikimedia.org/wiki/Category:Kiev_Missal" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</figcaption>
             </figure>
 
-            <h3>Why Was Glagolitic Created?</h3>
+            <h2>Why Was Glagolitic Created?</h2>
             
             <p>In 863 AD, the Byzantine Emperor sent Saints Cyril and Methodius to Great Moravia (modern-day Czech Republic and Slovakia) to spread Christianity among the Slavic peoples. But there was a problem: the Slavs had no written language, and the church services were in Greek and Latin, languages the people didn't understand.</p>
             
@@ -841,7 +841,7 @@ const ARTICLES = [
             
             <p>The name "Glagolitic" comes from the Old Church Slavonic word "glagol" (глагол), meaning "word" or "speech." It was literally the alphabet of speech, designed to give voice to a previously unwritten language.</p>
 
-            <h3>How Is It Different From Cyrillic?</h3>
+            <h2>How Is It Different From Cyrillic?</h2>
             
             <p>While both alphabets were created for the same purpose and represent the same sounds, they look completely different:</p>
             
@@ -853,7 +853,7 @@ const ARTICLES = [
             
             <p>Think of it this way: Glagolitic was the revolutionary prototype, Cyrillic was the refined production model.</p>
 
-            <h3>The Mystery of Its Origins</h3>
+            <h2>The Mystery of Its Origins</h2>
             
             <p>Nobody knows for certain where Cyril got the idea for Glagolitic's unique letter shapes. Several theories exist:</p>
             
@@ -867,7 +867,7 @@ const ARTICLES = [
             
             <p>The truth is probably a combination of all these influences, filtered through Cyril's creative genius. He needed letters for Slavic sounds that didn't exist in Greek, so he had to get creative.</p>
 
-            <h3>Where Did Glagolitic Go?</h3>
+            <h2>Where Did Glagolitic Go?</h2>
             
             <p>Within a couple of centuries, Cyrillic largely replaced Glagolitic across most of the Slavic world. Most scholars agree that Cyrillic was created at the Preslav Literary School in the 890s as a more suitable script for church books.</p>
             
@@ -875,7 +875,7 @@ const ARTICLES = [
             
             <p>Croatian Glagolitic was used continuously from the 11th century into the 20th century, over 900 years, and some Croatian Catholic churches still use Glagolitic in ceremonial contexts today.</p>
 
-            <h3>Glagolitic's Modern Legacy</h3>
+            <h2>Glagolitic's Modern Legacy</h2>
             
             <p>Though no longer in active daily use, Glagolitic has left its mark:</p>
             
@@ -885,13 +885,13 @@ const ARTICLES = [
             
             <p><strong>Artistic Inspiration:</strong> The ornate letters appear in modern art, tattoos, and design as a way to reference Slavic heritage or create a mysterious aesthetic.</p>
             
-                        <h3>Can You Still Learn Glagolitic?</h3>
+                        <h2>Can You Still Learn Glagolitic?</h2>
             
             <p>Yes! While it's not practical for everyday use, learning Glagolitic can be a fascinating journey, especially if you study medieval Slavic literature, have Croatian heritage, want to read the oldest Slavic texts in their original form, enjoy the challenge of exotic writing systems, or want to impress fellow language enthusiasts.</p>
             
             <p>The alphabet follows the same phonetic system as Cyrillic, so if you know Cyrillic, you're halfway there. You just need to memorize the different letter shapes.</p>
 
-            <h3>The Ironic Twist</h3>
+            <h2>The Ironic Twist</h2>
             
             <p>Here's the beautiful irony: the alphabet is called "Cyrillic," but Cyril himself probably never wrote in what we call Cyrillic. He wrote in Glagolitic. The alphabet named after him was actually created by his students after his death, based on his phonetic system but with different letters.</p>
             
@@ -899,7 +899,7 @@ const ARTICLES = [
             
             <p>But history isn't always logical, and names stick based on tradition, not technical accuracy.</p>
 
-            <h3>Where to See Glagolitic Today</h3>
+            <h2>Where to See Glagolitic Today</h2>
             
             <p>If you want to encounter Glagolitic in the wild:</p>
             
@@ -911,7 +911,7 @@ const ARTICLES = [
             
             <p><strong>Croatian Currency:</strong> The 100-kuna banknote carried the Glagolitic text of the Baška tablet. Since the switch to the euro, the tradition lives on in coin form: the 2 and 5 cent pieces carry the Glagolitic letters ⰘⰓ for Hrvatska.</p>
 
-            <h3>Why Glagolitic Matters</h3>
+            <h2>Why Glagolitic Matters</h2>
             
             <p>Beyond historical curiosity, Glagolitic represents something profound: the moment when the Slavic languages gained a written form and entered recorded history. Before Glagolitic, Slavic culture was purely oral. After Glagolitic, it could be preserved, transmitted, and built upon across generations.</p>
             
@@ -942,13 +942,13 @@ const ARTICLES = [
                 <figcaption>The eight letters that separate Ukrainian Cyrillic from Russian Cyrillic.</figcaption>
             </figure>
 
-            <h3>The Ukrainian Alphabet: 33 Letters</h3>
+            <h2>The Ukrainian Alphabet: 33 Letters</h2>
 
             <p>Ukrainian has 33 letters, the same count as Russian, but it's a different 33. The alphabet is arranged slightly differently, reads differently in places, and sounds different enough that the two languages aren't mutually intelligible to untrained ears, despite being closely related.</p>
 
             <p>If you already know Russian Cyrillic, you can read most Ukrainian text. You'll recognize the majority of letters and can sound out words, even if you don't understand them. But four letters will stop you immediately, specifically the ones Russian doesn't have.</p>
 
-            <h3>The Four Letters Russian Doesn't Have</h3>
+            <h2>The Four Letters Russian Doesn't Have</h2>
 
             <p>These are the letters that mark a text as Ukrainian, not Russian:</p>
 
@@ -969,7 +969,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">PRACTICE THE SHARED LETTERS</a>
             </div>
 
-            <h3>The Four Russian Letters Ukrainian Doesn't Use</h3>
+            <h2>The Four Russian Letters Ukrainian Doesn't Use</h2>
 
             <p>Going the other direction, here are letters Russian has that Ukrainian dropped:</p>
 
@@ -985,7 +985,7 @@ const ARTICLES = [
             <p><strong>Э (э): Plain E sound</strong><br>
             Russian uses Э for a plain "e" sound without any "y" glide. Ukrainian simply uses Е for this, keeping the alphabet leaner.</p>
 
-            <h3>How Different Is Ukrainian From Russian?</h3>
+            <h2>How Different Is Ukrainian From Russian?</h2>
 
             <p>Linguists classify Ukrainian and Russian as distinct languages in the East Slavic branch, alongside Belarusian. They share a common ancestor in Old East Slavic but diverged significantly over centuries of different political and cultural influences. Ukrainian absorbed more Polish and Central European vocabulary, while Russian developed under different pressures from the east and north.</p>
 
@@ -995,7 +995,7 @@ const ARTICLES = [
 
             <p>If you're coming from Russian Cyrillic, the script barrier is low, just four new letters to learn. Pronunciation takes longer; vocabulary and grammar longer still. But you can start reading Ukrainian text almost immediately. Compare this to the <a href="/articles/belarusian-alphabet" onclick="navTo(event, null, 'belarusian-alphabet')">Belarusian alphabet</a>, where the gap from Russian is similarly small.</p>
 
-            <h3>Language as Identity: Post-2014 and 2022</h3>
+            <h2>Language as Identity: Post-2014 and 2022</h2>
 
             <p>Ukrainian has been politically charged for a long time. The language was suppressed under the Russian Empire (the Ems Decree of 1876 banned Ukrainian-language publishing entirely) and was severely restricted under Stalin in the 1930s. The language survived through diaspora communities, underground literature, and stubborn persistence.</p>
 
@@ -1003,7 +1003,7 @@ const ARTICLES = [
 
             <p>For the wider world, this brought a surge of interest in learning Ukrainian, and the alphabet is always the first step. The <a href="/articles/history-of-cyrillic" onclick="navTo(event, null, 'history-of-cyrillic')">history of Cyrillic</a> includes many moments where script and political power were intertwined. The Ukrainian case is one of the clearest modern examples.</p>
 
-            <h3>Common Ukrainian Words to Start With</h3>
+            <h2>Common Ukrainian Words to Start With</h2>
 
             <p>A handful of words to get the unique letters working in your head:</p>
 
@@ -1018,7 +1018,7 @@ const ARTICLES = [
             <strong>Єдність</strong> (yednist) = Unity<br>
             <strong>Ґанок</strong> (ganok) = Porch</p>
 
-            <h3>Tips if You Already Know Russian Cyrillic</h3>
+            <h2>Tips if You Already Know Russian Cyrillic</h2>
 
             <p>Your existing knowledge gets you roughly 85% of the way there. Here's where to focus the rest:</p>
 
@@ -1051,7 +1051,7 @@ const ARTICLES = [
                 <figcaption>The key differences between Belarusian and Russian alphabets at a glance.</figcaption>
             </figure>
 
-            <h3>The Belarusian Alphabet: 32 Letters</h3>
+            <h2>The Belarusian Alphabet: 32 Letters</h2>
             
             <p>Belarusian uses 32 letters compared to Russian's 33, and here is the surprise: Belarusian does have Ё, and it takes the letter more seriously than Russian does. <a href="/articles/letter-yo-story" onclick="navTo(event, null, 'letter-yo-story')">Russian treats the two dots as optional</a> and usually leaves them out, so readers have to guess. Belarusian writes Ё every time. The count comes out one lower because Belarusian drops three Russian letters and adds two of its own: Russian's 33, minus И, Щ and Ъ, plus І and Ў, makes 32.</p>
             
@@ -1064,7 +1064,7 @@ const ARTICLES = [
             • <strong>Щ (shch)</strong>: not part of the Belarusian alphabet<br>
             • <strong>Ъ (hard sign)</strong>: not used at all. Where Russian writes Ъ to separate a consonant from the vowel after it, Belarusian uses an apostrophe: аб'ект (object), where Russian has объект</p>
 
-            <h3>The Most Important Letter: Ў</h3>
+            <h2>The Most Important Letter: Ў</h2>
             
             <p>The letter Ў (called "ў нескладовае" or "non-syllabic u") is Belarusian's signature character. It <a href="/articles/cyrillic-letters-not-in-russian" onclick="navTo(event, null, 'cyrillic-letters-not-in-russian')">doesn't exist in Russian</a> and makes Belarusian instantly recognizable.</p>
             
@@ -1076,7 +1076,7 @@ const ARTICLES = [
             
             <p>Notice how Belarusian uses Ў where Russian uses В? That's the Ў in action.</p>
 
-            <h3>The Return of І</h3>
+            <h2>The Return of І</h2>
             
             <p>Belarusian kept the letter І (decimal I) that <a href="/articles/lost-letters" onclick="navTo(event, null, 'lost-letters')">Russian eliminated in 1918</a>. This gives Belarusian two "i" sounds:</p>
             
@@ -1089,7 +1089,7 @@ const ARTICLES = [
             
             <p>The use of І instead of И is one of the most visible differences between Belarusian and Russian texts.</p>
 
-            <h3>How Different Is It From Russian?</h3>
+            <h2>How Different Is It From Russian?</h2>
             
             <p>If you know Russian, a lot of Belarusian will be comprehensible. Russian, <a href="/articles/ukrainian-alphabet" onclick="navTo(event, null, 'ukrainian-alphabet')">Ukrainian</a> and Belarusian retain a degree of mutual intelligibility, though putting a percentage on that is more precision than the evidence supports. The alphabet differences are small (two letters added, three dropped), but pronunciation and vocabulary differ more significantly.</p>
             
@@ -1101,7 +1101,7 @@ const ARTICLES = [
             
             <p><strong>Vocabulary:</strong> Many Polish and Lithuanian influences due to historical ties.</p>
 
-            <h3>A Tale of Two Orthographies</h3>
+            <h2>A Tale of Two Orthographies</h2>
             
             <p>Here's where it gets interesting: Belarusian actually has TWO standard spelling systems:</p>
             
@@ -1113,7 +1113,7 @@ const ARTICLES = [
             
             <p>The differences are mostly spelling conventions, not different alphabets. Both use the same 32 letters.</p>
 
-            <h3>Common Belarusian Words</h3>
+            <h2>Common Belarusian Words</h2>
             
             <p>Here are some words to get you started:</p>
             
@@ -1124,13 +1124,13 @@ const ARTICLES = [
             <strong>Беларусь</strong> (Bielarus) = Belarus<br>
             <strong>Мова</strong> (mova) = Language</p>
 
-            <h3>The Political Dimension</h3>
+            <h2>The Political Dimension</h2>
             
             <p>Language in Belarus is politically complex. While Belarusian is one of two official languages (along with Russian), Russian dominates in daily life, especially in cities. How many people actually use it depends on what you count, and the gap between the measures is the real story. In the 1999 census, 85.6 percent of the population declared Belarusian their mother tongue, while 36.7 percent said it was the language they spoke at home. The 2019 census counted 5.09 million native speakers.</p>
             
             <p>This has made Belarusian language a symbol of national identity and independence. Learning and using Belarusian is sometimes seen as a political statement supporting Belarusian independence from Russian influence.</p>
 
-            <h3>Why Learn Belarusian?</h3>
+            <h2>Why Learn Belarusian?</h2>
             
             <p>If you're learning Russian, adding Belarusian requires minimal extra effort:</p>
             
@@ -1140,7 +1140,7 @@ const ARTICLES = [
             • <strong>Cultural access</strong> to Belarusian literature, music, and heritage<br>
             • <strong>Unique perspective</strong> on East Slavic languages</p>
 
-            <h3>The Bottom Line</h3>
+            <h2>The Bottom Line</h2>
             
             <p>The Belarusian alphabet sits at the crossroads of Slavic linguistic heritage, preserving the old decimal I that Russian discarded, adding the unique Ў that neither Russian nor Ukrainian use, and creating a writing system that's distinctly Belarusian while remaining largely comprehensible to Russian speakers.</p>
             
@@ -1171,7 +1171,7 @@ const ARTICLES = [
                 <figcaption>The key differences between Bulgarian and Russian Cyrillic at a glance.</figcaption>
             </figure>
 
-            <h3>The Bulgarian Alphabet: 30 Letters</h3>
+            <h2>The Bulgarian Alphabet: 30 Letters</h2>
 
             <p>Bulgarian uses 30 letters, three fewer than Russian's 33. The missing letters are Ё, Ы, and Э, all of which represent sounds that Bulgarian either doesn't use or handles differently. What Bulgarian kept, it sometimes uses in a completely different way.</p>
 
@@ -1180,7 +1180,7 @@ const ARTICLES = [
 
             <p>If you know Russian Cyrillic, you can read Bulgarian text immediately. Most letters look and sound the same. The interesting differences are in how a few familiar letters behave.</p>
 
-            <h3>Ъ: The Letter That Became a Vowel</h3>
+            <h2>Ъ: The Letter That Became a Vowel</h2>
 
             <p>This is the most striking difference between Bulgarian and Russian. In Russian, Ъ (the hard sign) is a silent modifier, separating a consonant from a following soft vowel without making any sound itself. It's a grammatical device, not a real sound.</p>
 
@@ -1193,7 +1193,7 @@ const ARTICLES = [
 
             <p>When a Russian speaker sees Ъ in Bulgarian text, their instinct is to skip it. A Bulgarian speaker hears a clear vowel. This single difference makes Bulgarian text look subtly alien even to fluent Russian readers.</p>
 
-            <h3>Щ: A Different Sound Than You'd Expect</h3>
+            <h2>Щ: A Different Sound Than You'd Expect</h2>
 
             <p>Both Russian and Bulgarian have the letter Щ, but they pronounce it differently.</p>
 
@@ -1211,7 +1211,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">Take the Free Quiz</a>
             </div>
 
-            <h3>What's Missing: Ё, Ы, and Э</h3>
+            <h2>What's Missing: Ё, Ы, and Э</h2>
 
             <p>Three Russian letters have no place in Bulgarian:</p>
 
@@ -1223,7 +1223,7 @@ const ARTICLES = [
 
             <p>The absence of Ы is welcome news for anyone learning Bulgarian: it is one less letter to learn.</p>
 
-            <h3>Bulgarian Grammar: A Slavic Outlier</h3>
+            <h2>Bulgarian Grammar: A Slavic Outlier</h2>
 
             <p>The alphabet differences are interesting, but the grammar differences are more dramatic. Bulgarian and Macedonian share features that set them apart from all other Slavic languages, including the loss of noun cases, a suffixed definite article and no verb infinitive.</p>
 
@@ -1235,7 +1235,7 @@ const ARTICLES = [
 
             <p>This is more like Romanian than Russian, and it surprises Slavic language learners every time.</p>
 
-            <h3>Common Bulgarian Words</h3>
+            <h2>Common Bulgarian Words</h2>
 
             <p>Here are some everyday Bulgarian words to get a feel for the language:</p>
 
@@ -1250,7 +1250,7 @@ const ARTICLES = [
 
             <p>Russian speakers will recognize structural patterns immediately. The vocabulary diverges more than the script does.</p>
 
-            <h3>If You Know Russian Cyrillic</h3>
+            <h2>If You Know Russian Cyrillic</h2>
 
             <p>The transition from Russian Cyrillic to Bulgarian is about as smooth as it gets. You can read Bulgarian text on day one. The adjustments are:</p>
 
@@ -1261,7 +1261,7 @@ const ARTICLES = [
 
             <p>If you've also studied the <a href="/articles/ukrainian-alphabet" onclick="navTo(event, null, 'ukrainian-alphabet')">Ukrainian alphabet</a>, you'll notice that Ukrainian and Bulgarian each solved the "letters that Russian has and we don't need" problem in different ways. Ukrainian kept its own distinct letters; Bulgarian simplified and dropped three.</p>
 
-            <h3>The Bottom Line</h3>
+            <h2>The Bottom Line</h2>
 
             <p>Bulgarian Cyrillic is 30 letters of living history. It descends directly from the script invented on Bulgarian soil in the 9th century, and it's evolved into something that's simpler in some ways (no cases, fewer letters) and more distinctive in others (Ъ as a vowel, Щ as "sht").</p>
 
@@ -1285,7 +1285,7 @@ const ARTICLES = [
         content: `
             <p>In 2009, Montenegro officially introduced two letters into its Cyrillic alphabet: С́ and З́. Apart from these two, it matches the Serbian Cyrillic alphabet, for a total of 32 letters.</p>
 
-            <h3>The 32-Letter Montenegrin Alphabet</h3>
+            <h2>The 32-Letter Montenegrin Alphabet</h2>
             
             <p>The Montenegrin Cyrillic alphabet takes all 30 letters of Serbian Cyrillic and adds two, which makes 32. The change was formalized in 2009 by Education Minister Sreten Škuletić. (You will sometimes see a different total quoted, because the Latin version of the alphabet writes some sounds with two-letter combinations and sources count those differently.)</p>
             
@@ -1295,7 +1295,7 @@ const ARTICLES = [
             
             <p>These letters represent softer, palatalized versions of S and Z, sounds that existed in spoken Montenegrin but previously had no dedicated letters. Before 2009, these sounds were written with two letters, as сј and зј.</p>
 
-            <h3>What Do С́ and З́ Sound Like?</h3>
+            <h2>What Do С́ and З́ Sound Like?</h2>
             
             <p><strong>С́ (soft S):</strong> Like the "sh" in "sheep" but softer and more forward in the mouth. Similar to Polish "ś" or the "s" in "sugar."</p>
             
@@ -1303,19 +1303,19 @@ const ARTICLES = [
             
             <p>If you speak Polish, you'll recognize these sounds immediately. They're nearly identical to Polish palatalized consonants, and the Latin forms of the new letters, Ś and Ź, are the very same characters Polish uses. That matters for a practical reason rather than a historical one: Ś and Ź already existed as ready-made characters, while the Cyrillic С́ and З́ have no ready-made character of their own. They have to be built from a plain С or З followed by a separate combining accent mark.</p>
 
-            <h3>Why Add New Letters in 2009?</h3>
+            <h2>Why Add New Letters in 2009?</h2>
             
             <p>Montenegro declared independence from Serbia in 2006. Part of building national identity involved distinguishing Montenegrin from Serbian more clearly. The language was already distinct in pronunciation (these sounds existed in speech) but the writing system was identical to Serbian.</p>
             
             <p>Adding С́ and З́ accomplished several things: phonetic accuracy in representing sounds that were actually spoken, creation of a visibly distinct written language, cultural assertion establishing Montenegrin as its own language not a Serbian dialect, and historical restoration as some argue these sounds existed in older Montenegrin dialects.</p>
 
-            <h3>The Controversy</h3>
+            <h2>The Controversy</h2>
             
             <p>Not everyone in Montenegro was thrilled about the new letters. The addition sparked significant debate. Supporters argued these sounds genuinely exist in Montenegrin speech, other languages distinguish similar sounds in writing, it's part of language modernization and standardization, and Montenegro has a right to its own linguistic standard. Critics argued the change was politically motivated not linguistically necessary, Serbian and Montenegrin are mutually intelligible and essentially the same language, it creates artificial barriers between similar languages, and the sounds aren't used consistently enough to warrant new letters.</p>
             
             <p>The debate reflects broader questions about the relationship between language, politics, and national identity in the Balkans.</p>
 
-            <h3>How Common Are С́ and З́ Actually?</h3>
+            <h2>How Common Are С́ and З́ Actually?</h2>
             
             <p>Here's the reality: these letters appear in Montenegrin texts, but not as frequently as you might expect for "essential" letters. They're used in specific dialectal words, certain regional pronunciation patterns, official standardized Montenegrin texts, and words where palatalization is clear.</p>
             
@@ -1323,7 +1323,7 @@ const ARTICLES = [
             
             <p>That is because using them is not mandatory. The traditional spellings with сј and зј remain standard alongside the new letters, and most Montenegrin publications, education materials, and digital media still use them. The new letters appear mainly in normative texts, the documents that set out the official standard.</p>
 
-            <h3>Old Spelling vs. New Letter: Side by Side</h3>
+            <h2>Old Spelling vs. New Letter: Side by Side</h2>
             
             <p><strong>Example with С́:</strong><br>
             Traditional spelling: сјутра (sjutra) = tomorrow<br>
@@ -1335,7 +1335,7 @@ const ARTICLES = [
             
             <p>Notice that the new letter replaces a two-letter spelling, сј or зј, rather than changing the word itself. Both spellings of each word are correct Montenegrin.</p>
 
-            <h3>Will These Letters Stick?</h3>
+            <h2>Will These Letters Stick?</h2>
             
             <p>It's still early to tell. As of 2026, the letters are officially part of the Montenegrin alphabet, but official status has not turned into everyday use. They appear mainly in normative texts, while most publications, education materials, and digital media still write сј and зј.</p>
             
@@ -1343,7 +1343,7 @@ const ARTICLES = [
             
             <p>The letters' long-term success depends on generational shift (kids learning them in school), political stability of Montenegrin independence, cultural reinforcement through media and literature, and practical adoption in everyday writing.</p>
 
-            <h3>The Bottom Line</h3>
+            <h2>The Bottom Line</h2>
             
             <p>The Montenegrin alphabet stands as the newest addition to the Cyrillic family, a 32-letter system born in the 21st century from a mix of phonetic precision, national pride, and political independence. Whether С́ and З́ become permanent fixtures of South Slavic orthography or fade into historical footnotes remains to be seen.</p>
             
@@ -1373,7 +1373,7 @@ const ARTICLES = [
 
             <p>A quick note before the list. Russian uses 33 letters. The other Slavic Cyrillic alphabets keep most of them, drop a few, and add a handful of their own. It is those additions, the letters with no Russian equivalent, that trip people up. There are only about a dozen that matter, so this is a short list to learn, not a second alphabet.</p>
 
-            <h3>Ukrainian</h3>
+            <h2>Ukrainian</h2>
 
             <p>Ukrainian is the alphabet most Russian readers meet first, often on a map or a news ticker, and it has four letters Russian does not.</p>
 
@@ -1391,7 +1391,7 @@ const ARTICLES = [
 
             <p>If you read Russian, the strange part of Ukrainian is not these four new letters. It is that two familiar letters, Г and И, quietly changed their sounds. The new letters above are actually the easy part.</p>
 
-            <h3>Belarusian</h3>
+            <h2>Belarusian</h2>
 
             <p>Belarusian looks the most like Russian of any of these, with one signature letter that gives it away instantly.</p>
 
@@ -1405,7 +1405,7 @@ const ARTICLES = [
                 </tbody>
             </table>
 
-            <h3>Serbian</h3>
+            <h2>Serbian</h2>
 
             <p>Serbian is where things get interesting. In the 1800s a reformer named Vuk Karadžić tore the alphabet down to one rule: one letter, one sound, no exceptions. To pull that off he had to invent new letters, and he borrowed the Latin J while he was at it. The result is six letters no Russian reader has ever seen.</p>
 
@@ -1425,7 +1425,7 @@ const ARTICLES = [
 
             <p>Here is the thing that surprises Russian readers most about Serbian: it does not just add letters, it also drops ones you would expect. There is no Я, no Ю, no Ё, no Э, no Щ, and no hard or soft sign. Karadžić decided he did not need them, and he was right for Serbian.</p>
 
-            <h3>Macedonian</h3>
+            <h2>Macedonian</h2>
 
             <p>Macedonian was standardized in 1945 and modeled closely on Serbian, so it shares Ј, Љ, Њ, and Џ with its neighbor. It adds three letters of its own.</p>
 
@@ -1440,7 +1440,7 @@ const ARTICLES = [
                 </tbody>
             </table>
 
-            <h3>Montenegrin</h3>
+            <h2>Montenegrin</h2>
 
             <p>Montenegrin uses Serbian Cyrillic plus two letters added in 2009 for soft versions of S and Z. They are official but optional, and most Montenegrin writing still spells these sounds the traditional way, as сј and зј.</p>
 
@@ -1454,7 +1454,7 @@ const ARTICLES = [
                 </tbody>
             </table>
 
-            <h3>The one-screen cheat sheet</h3>
+            <h2>The one-screen cheat sheet</h2>
 
             <p>Here is every letter above in a single table, so you can bookmark this and scan it the next time a sign or a headline stops making sense.</p>
 
@@ -1482,7 +1482,7 @@ const ARTICLES = [
                 </tbody>
             </table>
 
-            <h3>Why this matters more than it looks</h3>
+            <h2>Why this matters more than it looks</h2>
 
             <p>Learn these sixteen letters and you go from reading one Slavic language to recognizing six. That is a small amount of work for a big jump in coverage. A Belarusian Ў or a Serbian Ј is no longer a wall, just a letter you happen to know.</p>
 
@@ -1522,7 +1522,7 @@ const ARTICLES = [
                 <figcaption>All 33 Russian letters ranked by difficulty. S-tier letters come almost free; F-tier letters take the longest.</figcaption>
             </figure>
 
-            <h3>S-TIER: Welcome Gifts (Basically Free)</h3>
+            <h2>S-TIER: Welcome Gifts (Basically Free)</h2>
             
             <p>These letters look like English, sound like English, and require almost no effort to learn.</p>
             
@@ -1534,7 +1534,7 @@ const ARTICLES = [
             
             <p><strong>Why S-tier:</strong> These are your gateway drug into Cyrillic. They give you immediate confidence and let you read simple words like "MAMA" (мама) and "KOT" (кот - cat) right away. Zero learning curve. Want more practice? Check out our guide to <a href="/articles/easy-russian-words" onclick="navTo(event, null, 'easy-russian-words')">common Russian words using only easy letters</a>.</p>
 
-            <h3>A-TIER: Pretty Easy (Minor Adjustments)</h3>
+            <h2>A-TIER: Pretty Easy (Minor Adjustments)</h2>
             
             <p>These require slight mental adjustment but are still very learner-friendly.</p>
             
@@ -1546,7 +1546,7 @@ const ARTICLES = [
             
             <p><strong>Why A-tier:</strong> These require one mental hop (looks like X, sounds like Y) but the jump is small.</p>
 
-            <h3>B-TIER: Moderate Challenge (New Territory)</h3>
+            <h2>B-TIER: Moderate Challenge (New Territory)</h2>
             
             <p>These letters look unfamiliar but are phonetically straightforward.</p>
             
@@ -1560,7 +1560,7 @@ const ARTICLES = [
             
             <p><strong>Why B-tier:</strong> These look alien but have straightforward sounds. Once you memorize the shapes, you're good. No false friends, no pronunciation nightmares.</p>
 
-            <h3>C-TIER: Tricky Business (Concentration Required)</h3>
+            <h2>C-TIER: Tricky Business (Concentration Required)</h2>
             
             <p>These letters demand your full attention and will cause mistakes even after you've "learned" them.</p>
             
@@ -1575,7 +1575,7 @@ const ARTICLES = [
             
             <p><strong>Why C-tier:</strong> These require real effort. The shapes don't hint at the sounds, and some sounds don't exist in English. You'll get there, but it takes deliberate practice.</p>
 
-            <h3>D-TIER: Serious Pain Points (Study Required)</h3>
+            <h2>D-TIER: Serious Pain Points (Study Required)</h2>
             
             <p>These letters will actively fight you. They look wrong, sound wrong, or both.</p>
             
@@ -1586,7 +1586,7 @@ const ARTICLES = [
             
             <p><strong>Why D-tier:</strong> False friends are brutal. Your brain sees В and instantly thinks "B" even though you KNOW it's V. Щ is just phonetically annoying for English speakers. Ё is fine except for the "dots are optional" chaos.</p>
 
-            <h3>F-TIER: The Final Bosses (Abandon Hope)</h3>
+            <h2>F-TIER: The Final Bosses (Abandon Hope)</h2>
             
             <p>These letters are the reason people quit learning Cyrillic.</p>
             
@@ -1602,7 +1602,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">CHOOSE YOUR LETTER GROUPS</a>
             </div>
 
-            <h3>The Learning Journey</h3>
+            <h2>The Learning Journey</h2>
             
             <p>Treat the weeks as a sequence, not a deadline: if one needs longer, give it longer.</p>
             
@@ -1616,7 +1616,7 @@ const ARTICLES = [
             
             <p><strong>Week 5-∞:</strong> F-tier. You thought you learned Р three weeks ago. You were wrong. Ы still sounds weird when you say it. Ь remains conceptually frustrating. But slowly, painfully, you're getting there.</p>
 
-            <h3>The Reward</h3>
+            <h2>The Reward</h2>
             
             <p>Here's the thing: even the F-tier letters eventually click. One day you'll see РЫБА (fish) and just read it as "RYBA" without your brain screaming "PYBA!" at you. One day Ы will come out of your mouth naturally. One day you'll understand what Ь actually does.</p>
             
@@ -1645,7 +1645,7 @@ const ARTICLES = [
             <p>One of the best ways to reinforce your Cyrillic learning is to start reading actual Russian words as soon as possible. You don't need to understand everything to get value from reading practice. Just sounding out the letters builds crucial muscle memory.</p>
             <p>This guide focuses on 25 words that sound like their English counterparts, are simple enough for beginners, or are basic everyday words. The aim is to help you read basic Russian signs and menus.</p>
             
-            <h3>Words That Sound Like English</h3>
+            <h2>Words That Sound Like English</h2>
             <p>These eight words sound like their English counterparts, so once you sound them out, you can guess the meaning. Most of them came into Russian from French, not English: ресторан, кафе, метро, такси and телефон.</p>
             
             <p><strong>ИНТЕРНЕТ</strong> (internet): Sounds like "internet"</p>
@@ -1674,7 +1674,7 @@ const ARTICLES = [
             <p><strong>ПАРК</strong> (park): Sounds like "park"</p>
             <p>Letter by letter: П-А-Р-К</p>
             
-            <h3>Simple Words: Russian Basics</h3>
+            <h2>Simple Words: Russian Basics</h2>
             <p>These are short, common Russian words that don't have English equivalents but are easy to pronounce and remember.</p>
             
             <p><strong>ДА</strong> (da): Yes</p>
@@ -1702,7 +1702,7 @@ const ARTICLES = [
             <p><strong>СТОП</strong> (stop): Stop</p>
             <p>You'll see this on white rectangular signs marking where vehicles wait at traffic lights. It reads just like the English word.</p>
             
-            <h3>Food Words: Essential for Menus</h3>
+            <h2>Food Words: Essential for Menus</h2>
             <p>These words appear on restaurant menus and food packaging. Knowing them makes travel much easier.</p>
             
             <p><strong>СУП</strong> (soup): Soup</p>
@@ -1723,7 +1723,7 @@ const ARTICLES = [
             <p>Letter by letter: М-О-Л-О-К-О</p>
             <p>You might recognize this from "A Clockwork Orange."</p>
             
-            <h3>City Words: Signs You'll See</h3>
+            <h2>City Words: Signs You'll See</h2>
             <p>These words appear on street signs, buildings, and public spaces.</p>
             
             <p><strong>ВХОД</strong> (vkhod): Entrance</p>
@@ -1741,7 +1741,7 @@ const ARTICLES = [
             <p><strong>БАНК</strong> (bank): Bank</p>
             <p>Pronounced like English "bank."</p>
             
-            <h3>Practice Exercise</h3>
+            <h2>Practice Exercise</h2>
             <p>Now try reading these sentences. Sound out each word slowly:</p>
             <ul>
                 <li>МАМА И ПАПА В РЕСТОРАНЕ. (Mama and papa are in a restaurant.)</li>
@@ -1749,7 +1749,7 @@ const ARTICLES = [
                 <li>ЧАЙ И ХЛЕБ. (Tea and bread.)</li>
             </ul>
             
-            <h3>Next Steps</h3>
+            <h2>Next Steps</h2>
             <p>Once you're comfortable with these 25 words, try:</p>
             <ul>
                 <li>Reading Russian street signs on Google Street View</li>
@@ -1864,7 +1864,7 @@ const ARTICLES = [
                 </div>
             </div>
 
-            <h3>The Most Famous False Friend: Я ≠ R</h3>
+            <h2>The Most Famous False Friend: Я ≠ R</h2>
             
             <p>Let's start with the big one. The Cyrillic letter Я looks exactly like a backwards Latin R. Hollywood sees this and thinks "perfect! We'll use Я whenever we want to write R in faux-Russian!"</p>
             
@@ -1876,7 +1876,7 @@ const ARTICLES = [
             <strong>What Hollywood uses:</strong> Я (backwards R, sounds like "ya")<br>
             <strong>Actual Russian word with Я:</strong> ЯБЛОКО (yabloko) = apple</p>
 
-            <h3>The Other Common Substitutions</h3>
+            <h2>The Other Common Substitutions</h2>
             
             <p>Я isn't the only victim of faux Cyrillic. Here are the usual suspects:</p>
             
@@ -1908,7 +1908,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">LEARN THE REAL SOUNDS</a>
             </div>
 
-            <h3>Why Does This Happen?</h3>
+            <h2>Why Does This Happen?</h2>
             
             <p>Faux Cyrillic exists because Hollywood (and graphic designers, and game developers) want to signal "this is Russian" or "this is Soviet" without actually using Russian. The reasons:</p>
             
@@ -1924,7 +1924,7 @@ const ARTICLES = [
             <p><strong>4. Historical Precedent</strong><br>
             This has been done for so long that it's become a visual trope. People expect to see Я used as R in "Russian-looking" text.</p>
 
-            <h3>Famous Examples of Faux Cyrillic Fails</h3>
+            <h2>Famous Examples of Faux Cyrillic Fails</h2>
             
             <p><strong>TETЯIS:</strong><br>
             Western branding for the puzzle game spells the name with Я, so a Russian reader gets "tetyais" rather than "tetris".</p>
@@ -1933,7 +1933,7 @@ const ARTICLES = [
             The film's title treatment swaps Д in for A. Д makes a "d" sound, so the word reads as "bordt".</p>
             
                         
-            <h3>On Screen: Films, TV and Games</h3>
+            <h2>On Screen: Films, TV and Games</h2>
             
             <p><strong>Red Dawn (1984):</strong><br>
             High school students in Calumet, Colorado, witness a Soviet-led invasion of their town. The film's poster gives the title in Russian, Красный рассвет, above the English.</p>
@@ -1965,7 +1965,7 @@ const ARTICLES = [
             <p><strong>Call of Duty 4: Modern Warfare:</strong><br>
             Its antagonists are Russian Ultranationalists who seek to restore the country's Soviet-era influence, and one mission is set in the abandoned city of Pripyat, Ukraine.</p>
 
-            <h3>The Flip Side: Fake English in Russia</h3>
+            <h2>The Flip Side: Fake English in Russia</h2>
             
             <p>Before we judge too harshly, Russians do the exact same thing with English! You'll see:</p>
             
@@ -1976,7 +1976,7 @@ const ARTICLES = [
             
             <p>It's the same phenomenon in reverse. The text isn't meant to be read. It's meant to signal "foreign" or "exotic."</p>
 
-            <h3>How to Spot Faux Cyrillic</h3>
+            <h2>How to Spot Faux Cyrillic</h2>
             
             <p>Quick test: Can you read it as Russian?</p>
             
@@ -1989,7 +1989,7 @@ const ARTICLES = [
             <strong>How it reads:</strong> RUSSKIY (Russian for "Russian")<br>
             <strong>Verdict:</strong> Makes sense = real Cyrillic</p>
 
-            <h3>Should You Care?</h3>
+            <h2>Should You Care?</h2>
             
             <p>If you're learning Cyrillic: Yes! Because faux Cyrillic will confuse you and reinforce wrong associations. Seeing Я used as R when you're trying to learn that Я = "ya" is counterproductive.</p>
             
@@ -1997,7 +1997,7 @@ const ARTICLES = [
             
             <p>If you're just watching movies: Probably not worth stressing over. Faux Cyrillic is a visual trope at this point. Just know that it's fake.</p>
 
-            <h3>The Backwards R Will Never Die</h3>
+            <h2>The Backwards R Will Never Die</h2>
             
             <p>Here's the brutal truth: faux Cyrillic isn't going anywhere. It's too visually effective, too culturally embedded, and too useful as a design shorthand. Я will continue being used as backwards R in Western media forever.</p>
             
@@ -2025,7 +2025,7 @@ const ARTICLES = [
         content: `
             <p>Learning to read Cyrillic is one thing. Learning to write it by hand (especially in cursive) is a completely different challenge. While digital typing dominates modern communication, handwriting Cyrillic helps cement the letters in your memory and opens up the ability to take notes, write letters, or simply understand handwritten Russian text.</p>
 
-            <h3>Why Bother With Handwriting?</h3>
+            <h2>Why Bother With Handwriting?</h2>
             
             <p>In the age of keyboards, why learn to write Cyrillic by hand?</p>
             
@@ -2037,7 +2037,7 @@ const ARTICLES = [
             
             <p><strong>Cultural Authenticity:</strong> Native Russians learn cursive in school. Being able to write in cursive makes you more connected to the language.</p>
 
-            <h3>Print vs. Cursive: Know the Difference</h3>
+            <h2>Print vs. Cursive: Know the Difference</h2>
             
             <p>Russian has two distinct handwriting styles:</p>
             
@@ -2054,7 +2054,7 @@ const ARTICLES = [
                 <figcaption>All 33 Russian letters: printed form on the left, cursive on the right. Orange-marked letters change the most.</figcaption>
             </figure>
 
-            <h3>The Printed Alphabet: Your Foundation</h3>
+            <h2>The Printed Alphabet: Your Foundation</h2>
             
             <p>When writing printed Cyrillic, follow these principles:</p>
             
@@ -2072,7 +2072,7 @@ const ARTICLES = [
             3. Right vertical line (top to bottom)<br>
             4. Horizontal base with "feet"</p>
 
-            <h3>Letters That Look Different When Handwritten</h3>
+            <h2>Letters That Look Different When Handwritten</h2>
             
             <p>Some printed letters have different handwritten forms:</p>
             
@@ -2088,7 +2088,7 @@ const ARTICLES = [
             • Printed: Г (backwards L)<br>
             • Handwritten: Often looks like number '2' or English 'r'</p>
 
-            <h3>The Cursive Challenge</h3>
+            <h2>The Cursive Challenge</h2>
             
             <p>Russian cursive is notorious. Some letters become nearly unrecognizable. Here are the worst offenders:</p>
             
@@ -2108,7 +2108,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">BUILD RECOGNITION FIRST</a>
             </div>
 
-            <h3>Watch the Tricky Letters Being Written</h3>
+            <h2>Watch the Tricky Letters Being Written</h2>
 
             <p>Reading about cursive only gets you so far. The six letters below cause most of the confusion, and the fastest way to make sense of them is to watch the pen. Tap a letter to see it drawn stroke by stroke, and slow it down if you want to follow the direction. The shapes are checked against the public-domain Russian cursive chart on Wikimedia Commons, and the stroke order against the Middlebury Institute's Russian handwriting guide.</p>
 
@@ -2140,7 +2140,7 @@ const ARTICLES = [
 
             <p>The pattern worth noticing: т is rounded on top, two humps like a Latin m. и and ш are rounded on the bottom, two cups and three. л and м lean in with a small hook before their first stroke, and that hook is what separates them from the hump letters around them. д drops a loop below the line like a Latin g. Some writers also add a small bar above т and a line below ш to tell them apart. Once you can spot humps, cups, hooks, and tails, words like лишишься stop being a wall of identical bumps.</p>
 
-            <h3>Practice Method: The Proven System</h3>
+            <h2>Practice Method: The Proven System</h2>
             
             <p><strong>Step 1: Learn Stroke Order (Week 1)</strong><br>
             Practice each printed letter 20 times, focusing on correct stroke order. Don't rush.</p>
@@ -2161,7 +2161,7 @@ const ARTICLES = [
             <p><strong>Step 5: Cursive Words (Week 5+)</strong><br>
             Write full words in cursive. Start with short words and build up.</p>
 
-            <h3>Practice Resources</h3>
+            <h2>Practice Resources</h2>
             
             <p><strong>Printable Worksheets:</strong><br>
             Search for "Russian handwriting worksheets" or "прописи" (propisi). Many are free online.</p>
@@ -2177,7 +2177,7 @@ const ARTICLES = [
 
             <p>For the full handwritten alphabet and free printable worksheets, see <a href="/articles/russian-cursive" onclick="navTo(event, null, 'russian-cursive')">Russian Cursive Alphabet: Chart and Worksheets</a>.</p>
 
-            <h3>Common Handwriting Mistakes</h3>
+            <h2>Common Handwriting Mistakes</h2>
             
             <p><strong>1. Mixing Print and Cursive</strong><br>
             Don't randomly switch between printed and cursive letters in the same word. Pick one style and stick with it.</p>
@@ -2194,13 +2194,13 @@ const ARTICLES = [
             <p><strong>5. Confusing Cursive т and ш</strong><br>
             In careful cursive, т has its arches on top, like an m, and ш has its cups at the bottom. In some handwriting the two look alike, so read for context, and consider a bar above т or below ш.</p>
 
-            <h3>Speed vs. Legibility</h3>
+            <h2>Speed vs. Legibility</h2>
             
             <p>When starting out, prioritize legibility over speed. Write slowly and carefully. Speed comes naturally with practice. Clarity doesn't.</p>
             
             <p>Russians who write cursive quickly often produce text that looks like scribbles to learners. That's fine for them (they can read their own handwriting), but as a learner, focus on making each letter clear and distinct.</p>
 
-            <h3>Daily Practice Routine</h3>
+            <h2>Daily Practice Routine</h2>
             
             <p>15 minutes daily beats 2 hours once a week. Here's a quick routine:</p>
             
@@ -2210,7 +2210,7 @@ const ARTICLES = [
             
             <p>Repeat daily. In a month, you'll see massive improvement.</p>
 
-            <h3>The Satisfaction Factor</h3>
+            <h2>The Satisfaction Factor</h2>
             
             <p>There's something deeply satisfying about being able to write Russian by hand. When you can jot down notes during a language class, write a postcard to a Russian friend, or simply sign your name in Cyrillic, you've crossed a threshold from "learning about Russian" to "using Russian."</p>
             
@@ -2238,7 +2238,7 @@ const ARTICLES = [
 
             <p>If you learned Russian from printed text, a handwritten note can look like a different alphabet. Most handwritten Russian, from schoolwork to personal notes, uses cursive, and Russian children generally begin learning it in first grade. Print is what you see in books and on screens, so reading handwriting is a skill of its own.</p>
 
-            <h3>The Russian cursive alphabet</h3>
+            <h2>The Russian cursive alphabet</h2>
 
             <figure class="article-image">
                 <picture>
@@ -2252,7 +2252,7 @@ const ARTICLES = [
 
             <p>Three things stand out when you compare the columns. Most handwritten letters lean to the right, about 22.5 degrees in this chart. Many lowercase letters have a small stroke leading in or out, which is where they join their neighbours in a word. And a handful of lowercase letters look nothing like their printed forms, which is where most reading trouble starts.</p>
 
-            <h3>Letters that look like Latin letters</h3>
+            <h2>Letters that look like Latin letters</h2>
 
             <p>Four lowercase cursive letters look like Latin letters with completely different sounds:</p>
 
@@ -2270,7 +2270,7 @@ const ARTICLES = [
 
             <p>Once you know these four, a lot of handwriting stops looking like code.</p>
 
-            <h3>Why Russian handwriting can look unreadable</h3>
+            <h2>Why Russian handwriting can look unreadable</h2>
 
             <p>The bigger problem is a single shape. Lowercase и, л, м, ш, щ and ы are built largely from the same narrow down-and-up stroke, so a run of them turns into a row of identical humps. The word лишишь ("you will deprive") is written almost entirely in that stroke, which shows the problem at its worst.</p>
 
@@ -2284,7 +2284,7 @@ const ARTICLES = [
 
             <p>Russian writers know this, and many help the reader out. A bar over т and a line under ш are common ways to tell them apart, and some people simply write т as a printed T. Use the bars in your own writing until your letters are consistent. Context does the rest: a native reader rarely stops at лишишь, because the sentence around it gives it away.</p>
 
-            <h3>Watch the letters being written</h3>
+            <h2>Watch the letters being written</h2>
 
             <div class="keep-together">
             <div id="cursive-ru-picker" class="cursive-picker">
@@ -2328,7 +2328,7 @@ const ARTICLES = [
 
             <p>We animate a letter once its stroke plan has been checked against a published guide, and these ten are the first. Other letters will be added as we confirm their stroke order. Every letter is in the chart above and in the worksheets below.</p>
 
-            <h3>Joining letters into words</h3>
+            <h2>Joining letters into words</h2>
 
             <p>In the copybook style shown here, the letters of a word are joined. The lead-in and exit strokes you can see in the chart are the joins: the end of one letter becomes the start of the next.</p>
 
@@ -2339,7 +2339,7 @@ const ARTICLES = [
                 <li>Do not rush the hooks. The hook at the start of л and м is what tells a reader they are not и. If you skip it, the word becomes a guessing game.</li>
             </ul>
 
-            <h3>Free Russian cursive worksheets</h3>
+            <h2>Free Russian cursive worksheets</h2>
 
             <ul>
                 <li>Lowercase letters (8 pages)
@@ -2368,7 +2368,7 @@ const ARTICLES = [
 
             <p>The word pages give each word in print, with space to write it in cursive. They do not yet show a handwritten model of the joined word; that needs verified examples of how the letters join, which we plan to add.</p>
 
-            <h3>A simple way to practise</h3>
+            <h2>A simple way to practise</h2>
 
             <p>Aim for ten minutes a day rather than an occasional long session.</p>
 
@@ -2382,7 +2382,7 @@ const ARTICLES = [
 
             <p>For a wider handwriting routine, including printed Cyrillic, see <a href="/articles/practice-writing-cyrillic" onclick="navTo(event, null, 'practice-writing-cyrillic')">How to Practice Writing Cyrillic by Hand</a>.</p>
 
-            <h3>Where these letterforms come from</h3>
+            <h2>Where these letterforms come from</h2>
 
             <p>The chart, the animations and the worksheets all use one set of letterforms: a public-domain chart of the Russian cursive alphabet on Wikimedia Commons. The ten animations combine these letterforms with stroke-order guidance from a published handwriting reference. Where a connecting movement is not shown in the guide and has to be inferred, such as the short climb up the first stem of и and й, our data records it as inferred rather than presenting it as shown. We never trace or copy the guide.</p>
 
@@ -2415,7 +2415,7 @@ const ARTICLES = [
             
             <p>Why would a country abandon an alphabet it's used for decades? And what does this tell us about the relationship between writing systems, politics, and national identity?</p>
 
-            <h3>The Timeline of Kazakh Writing Systems</h3>
+            <h2>The Timeline of Kazakh Writing Systems</h2>
             
             <p>Kazakhstan's alphabet journey has been remarkably turbulent:</p>
             
@@ -2433,7 +2433,7 @@ const ARTICLES = [
             
             <p>That's four alphabet changes in just over a century. For perspective, English has used the same alphabet for about 1,500 years.</p>
 
-            <h3>Why Is Kazakhstan Doing This?</h3>
+            <h2>Why Is Kazakhstan Doing This?</h2>
             
             <p>The official reasons and the political subtext are different:</p>
             
@@ -2465,7 +2465,7 @@ const ARTICLES = [
             <p><strong>4. Geopolitical Realignment</strong><br>
             Signals Kazakhstan's future lies with Europe/the West, not Russia. A symbolic but powerful statement.</p>
 
-            <h3>The New Kazakh Latin Alphabet</h3>
+            <h2>The New Kazakh Latin Alphabet</h2>
             
             <p>There is no single "new alphabet" yet, and that is the real story. The first version, announced in October 2017, marked Kazakh-specific sounds with apostrophes and was scrapped within months. A 2018 revision swapped the apostrophes for acute accents, and that version was abandoned too. Both drew heavy public criticism.</p>
             
@@ -2473,7 +2473,7 @@ const ARTICLES = [
             
             <p>This follows the Turkish model, which also uses Latin with diacritics for Turkic sounds.</p>
 
-            <h3>The Challenges Are Massive</h3>
+            <h2>The Challenges Are Massive</h2>
             
             <p>Switching alphabets isn't like flipping a switch. It's an enormous undertaking:</p>
             
@@ -2506,7 +2506,7 @@ const ARTICLES = [
             
             <p>This creates a literacy divide that will take a generation to fully resolve.</p>
 
-            <h3>Opposition and Criticism</h3>
+            <h2>Opposition and Criticism</h2>
             
             <p>Not everyone in Kazakhstan supports this change:</p>
             
@@ -2522,7 +2522,7 @@ const ARTICLES = [
             <p><strong>Cultural Loss:</strong><br>
             Switching alphabets means future generations may struggle to read Kazakh literature, historical documents, and family letters written in Cyrillic.</p>
 
-            <h3>Russia's Reaction</h3>
+            <h2>Russia's Reaction</h2>
             
             <p>Russia is not pleased. Kazakhstan's move is seen as:</p>
             
@@ -2532,7 +2532,7 @@ const ARTICLES = [
             
             <p>Russia has condemned the move as "unnecessary" and "harmful to cultural ties." But Kazakhstan is sovereign and can do what it wants with its own language.</p>
 
-            <h3>Similar Transitions in History</h3>
+            <h2>Similar Transitions in History</h2>
             
             <p>Kazakhstan isn't the first to attempt this:</p>
             
@@ -2550,7 +2550,7 @@ const ARTICLES = [
             
             <p>The track record is mixed. It's doable, but difficult.</p>
 
-            <h3>What Happens to Cyrillic?</h3>
+            <h2>What Happens to Cyrillic?</h2>
             
             <p>Cyrillic won't disappear overnight:</p>
             
@@ -2562,7 +2562,7 @@ const ARTICLES = [
             
             <p>But by 2050, most young Kazakhs will probably only know Latin Kazakh, reading Cyrillic as a historical curiosity the way modern English speakers might read Middle English, technically possible with effort, but not natural.</p>
 
-            <h3>The Global Implications</h3>
+            <h2>The Global Implications</h2>
             
             <p>Kazakhstan's transition is being watched closely by other former Soviet republics. If successful, it could inspire:</p>
             
@@ -2572,7 +2572,7 @@ const ARTICLES = [
             
             <p>Each alphabet switch chips away at Cyrillic's global footprint and Russian cultural influence. The post-Soviet linguistic landscape is shifting.</p>
 
-            <h3>The Bottom Line</h3>
+            <h2>The Bottom Line</h2>
             
             <p>Kazakhstan's alphabet transition is as much political as practical. It's about asserting independence, realigning geopolitically, and defining national identity in the post-Soviet era.</p>
             
@@ -2598,7 +2598,7 @@ const ARTICLES = [
         content: `
             
             <div class="article-toc">
-                <h4>Table of Contents</h4>
+                <h2>Table of Contents</h2>
                 <ul>
                     <li><a href="#world-before-cyrillic">→ The World Before Cyrillic</a></li>
                     <li><a href="#saints-cyril-methodius">→ Saints Cyril and Methodius</a></li>
@@ -2625,13 +2625,13 @@ const ARTICLES = [
                 <figcaption>1,150 years of Cyrillic history, from a missionary request to a global writing system.</figcaption>
             </figure>
 
-            <h3 id="world-before-cyrillic">The World Before Cyrillic: Slavs Without a Script</h3>
+            <h2 id="world-before-cyrillic">The World Before Cyrillic: Slavs Without a Script</h2>
             <p>To understand why Cyrillic was created, you have to understand the problem it was solving. In the mid-9th century, the Slavic peoples of Central and Eastern Europe had no standardized writing system. They were a vast, culturally rich group of nations (stretching from modern-day Czech Republic and Slovakia in the west to Bulgaria and Serbia in the south) but they recorded almost nothing in writing. Trade, governance, poetry, and religious life all relied on oral tradition.</p>
             <p>This wasn't unusual for the time. Many cultures functioned without writing. But it created a serious obstacle for Christian missionaries. The Bible and liturgical texts existed in Latin and Greek, languages that most Slavic peoples didn't speak. Missionary work was hampered by this barrier. Converting a population to Christianity required scripture and ceremony to be accessible, and that meant writing.</p>
             <p>Some early attempts at adaptation existed. Archaeological evidence suggests Slavs occasionally used runic-style symbols for record-keeping or territorial markers, and some traded in regions where Greek or Latin script was used. But nothing approached a systematic writing system capable of recording complex speech, literature, or scripture.</p>
             <p>The political pressure came in 862 CE, when Prince Rastislav of Great Moravia sent a diplomatic request to Byzantine Emperor Michael III. Moravia was caught between the competing influence of the Roman Catholic Church (and its German clergy) and the Byzantine Empire. Rastislav wanted Byzantine missionaries who could conduct services in the Slavic language, creating a native church less dependent on German political influence. His request would change the history of writing forever.</p>
 
-            <h3 id="saints-cyril-methodius">Saints Cyril and Methodius: The Missionary Brothers</h3>
+            <h2 id="saints-cyril-methodius">Saints Cyril and Methodius: The Missionary Brothers</h2>
             <p>Emperor Michael III dispatched two brothers from Thessaloniki: Constantine and Methodius. Constantine, a philosopher and linguist of considerable reputation, would later take the monastic name Cyril, the name history remembers him by. Methodius was a skilled administrator and former governor who had entered monastic life.</p>
             <p>What made Constantine extraordinary was his belief that God's word should be heard in every language. This was a radical position in an era when Latin held near-exclusive authority in Western Christianity and Greek dominated the Eastern church. The prevailing theological view held that only three languages were suitable for scripture: Latin, Greek, and Hebrew, the languages that appeared on the cross at Christ's crucifixion. Constantine rejected this "three language theory" as arbitrary and contrary to God's universal message.</p>
             <p>The brothers had a unique advantage: they grew up in Thessaloniki, a cosmopolitan Byzantine city with a large Slavic-speaking population. Constantine and Methodius were fluent in a South Slavic dialect, giving them native-speaker intuition for the sounds and structures they would need to represent in writing.</p>
@@ -2642,7 +2642,7 @@ const ARTICLES = [
             <p>In 867 CE, the brothers traveled to Rome to defend their approach before Pope Adrian II. They brought with them the relics of Saint Clement, discovered during an earlier mission to the Khazars, a strategic gift that demonstrated their orthodoxy and missionary credentials. Pope Adrian II ultimately ruled in their favor in 869 CE, giving official papal blessing to Slavic-language liturgy and even ordaining several of their disciples as priests. This was a landmark moment in the history of the Church, effectively recognizing that God's word was not bound to three sacred languages.</p>
             <p>Constantine fell gravely ill in Rome. About fifty days before his death, he took the monastic habit and the name Cyril. He died on February 14, 869 CE. He was buried in Rome in the Basilica of San Clemente, where his tomb remains a pilgrimage site today. Methodius returned to Moravia and continued the missionary work for another 16 years, expanding literacy and building a corpus of Slavic religious texts. He died on April 6, 885 CE.</p>
 
-            <h3 id="glagolitic-to-cyrillic">From Glagolitic to Cyrillic: The Alphabet's True Origin</h3>
+            <h2 id="glagolitic-to-cyrillic">From Glagolitic to Cyrillic: The Alphabet's True Origin</h2>
             <p>Here is one of history's great ironies: the alphabet we call "Cyrillic" was probably not invented by Cyril himself.</p>
             <p>After Methodius died in 885 CE, his disciples were expelled from Moravia by German clergy who reasserted control and suppressed Slavic-language worship. The Frankish bishop Wiching led a campaign to root out the "Slavic heresy," destroying manuscripts and forcing the brothers' followers to flee.</p>
             <p>Many escaped south to Bulgaria, where they found refuge under Boris I (who ruled 852-889 CE with the title of knyaz, or prince). Boris had recently converted to Christianity and was eager to build a literate church independent of Byzantine Greek influence. He welcomed the refugees and their knowledge of Slavic literacy. Among these scholars was <strong>Clement of Ohrid</strong> (c. 840-916 CE), one of the most important figures in early Slavic literacy.</p>
@@ -2652,34 +2652,34 @@ const ARTICLES = [
             <p>The First Bulgarian Empire adopted Cyrillic around <strong>893 CE</strong> under Simeon I (who ruled 893-927 CE and took the title of tsar in 913), son of Boris I. Simeon declared it the empire's official script and made the Preslav Literary School a center of Cyrillic scholarship and manuscript production. Under Simeon's patronage, Bulgaria became the cultural and intellectual heart of the Slavic world, with Preslav rivaling Constantinople in literary output. This moment marks the formal birth of Cyrillic as a political and cultural institution.</p>
             <p>Glagolitic didn't disappear immediately. It continued to be used in Croatia and parts of Dalmatia until the early modern period, particularly in Catholic Slavic communities that wanted to maintain liturgical distinctiveness. But by the 11th century, Cyrillic had become the dominant script of Slavic Orthodox Christianity.</p>
 
-            <h3 id="greek-dna">The Greek DNA of the Cyrillic Alphabet</h3>
+            <h2 id="greek-dna">The Greek DNA of the Cyrillic Alphabet</h2>
             <p>Understanding where Cyrillic letters came from makes the alphabet significantly easier to learn for anyone familiar with Greek. Approximately 24 of the 33 letters in the modern Russian Cyrillic alphabet can be traced directly to Greek originals, often with minimal modification.</p>
             <p>The borrowings include some of the most common letters: <strong>А</strong> from Greek Alpha (Α), <strong>В</strong> from Beta (Β), though the sound shifted from "b" to "v" in Cyrillic due to Slavic phonology, <strong>Г</strong> from Gamma (Γ), <strong>Д</strong> from Delta (Δ), <strong>Е</strong> from Epsilon (Ε), <strong>З</strong> from Zeta (Ζ), <strong>И</strong> from Eta (Η), <strong>К</strong> from Kappa (Κ), <strong>Л</strong> from Lambda (Λ), <strong>М</strong> from Mu (Μ), <strong>Н</strong> from Nu (Ν), <strong>О</strong> from Omicron (Ο), <strong>П</strong> from Pi (Π), <strong>Р</strong> from Rho (Ρ), <strong>С</strong> from Sigma (Σ), <strong>Т</strong> from Tau (Τ), <strong>У</strong> from Upsilon (Υ), <strong>Ф</strong> from Phi (Φ), and <strong>Х</strong> from Chi (Χ).</p>
             <p>The remaining letters (characters like <strong>Б, Ж, Ц, Ч, Ш, Щ, Ъ, Ы, Ь, Э, Ю, Я</strong>) were invented specifically to represent sounds in Slavic languages that Greek couldn't accommodate. These original Cyrillic inventions are what give the alphabet its distinctive character and make it so well-suited to Slavic phonology. The letter <strong>Ж</strong> (zh), for instance, represents a sound absent from Greek, as does <strong>Ш</strong> (sh), <strong>Ч</strong> (ch), and the unique Russian vowel <strong>Ы</strong> (y).</p>
             <p>Some scholars theorize that a few of these uniquely Cyrillic letters may have origins in Glagolitic, Hebrew, or even older runic traditions, though the evidence is circumstantial. What's clear is that by the 10th century, Cyrillic had matured into a complete, phonetically precise writing system capable of representing any Slavic language with remarkable clarity.</p>
 
-            <h3 id="medieval-spread">The Spread Across Medieval Europe (10th-15th Centuries)</h3>
+            <h2 id="medieval-spread">The Spread Across Medieval Europe (10th-15th Centuries)</h2>
             <p>From Bulgaria, Cyrillic spread in two directions: north into Kievan Rus' and south into Serbia and other Balkan regions.</p>
             <p>Kievan Rus', the medieval state centered on Kiev (in modern-day Ukraine), adopted Christianity from Byzantium in 988 CE under Grand Prince Vladimir I. With Christianity came Cyrillic literacy. Old Church Slavonic texts written in Cyrillic became the foundation of religious and legal life in Rus'. The earliest surviving Cyrillic manuscript from Rus' is the <strong>Ostromir Gospel</strong>, completed in 1056-1057 CE, a beautifully illuminated codex now housed in the Russian National Library in Saint Petersburg.</p>
             <p>The adoption of Cyrillic in Rus' had profound consequences. Unlike Western Europe, where Latin functioned as a lingua franca and common people couldn't read religious texts, Cyrillic allowed Russians, Ukrainians, and Belarusians to read scripture in a language relatively close to their vernacular. This created higher rates of basic literacy in certain regions and gave Slavic languages prestige and literary tradition much earlier than in many Western European vernaculars.</p>
             <p>Serbia adopted Cyrillic under <strong>Saint Sava</strong> (1174-1236 CE), who founded the Serbian Orthodox Church and established schools that taught Cyrillic literacy. The <strong>Miroslav Gospel</strong> (c. 1186 CE) is one of the oldest surviving Serbian Cyrillic manuscripts, a masterpiece of medieval book art.</p>
             <p>Medieval Cyrillic varied regionally. <strong>Ustav</strong> (uncial script) was used for formal religious texts, characterized by large, clear, separated letters ideal for manuscript copying. <strong>Poluustav</strong> (semi-uncial) was a faster, more compact form used for non-liturgical texts. <strong>Skoropis</strong> (cursive) emerged later as a rapid handwriting style for everyday documents, though it was often nearly illegible to those unfamiliar with it.</p>
 
-            <h3 id="peter-reforms">Peter the Great's Alphabet Reforms (1708)</h3>
+            <h2 id="peter-reforms">Peter the Great's Alphabet Reforms (1708)</h2>
             <p>By the early 18th century, Cyrillic had been used in Russia for over 700 years without major structural reform. The alphabet contained many archaic letters inherited from Old Church Slavonic that no longer corresponded to spoken Russian phonology. Some letters represented sounds that had merged with others; some were pure orthographic redundancy.</p>
             <p>In 1708, Tsar Peter I (Peter the Great) issued a decree creating the <strong>civil script</strong> (grazhdanskiy shrift), a rationalized, Westernized version of Cyrillic designed for secular use. Peter personally edited the new letterforms, simplifying the ornate curves of traditional Cyrillic and removing letters he considered unnecessary. The civil script was explicitly modeled on contemporary Latin typefaces popular in Western Europe, reflecting Peter's broader program of Westernization.</p>
             <p>The reform removed letters like <strong>Ѡ</strong> (omega), <strong>Ѱ</strong> (psi), <strong>Ѯ</strong> (ksi), and several others that had been borrowed from Greek but were phonetically redundant in Russian. Traditional Church Slavonic retained the old alphabet for religious texts, a split that persists today, with Orthodox liturgy still printed in pre-reform Cyrillic.</p>
             <p>Peter's civil script marked a turning point: Cyrillic was no longer just the alphabet of the Church but a tool of the secular state, science, and Enlightenment-era learning. Russian literature exploded in the 18th and 19th centuries: Pushkin, Dostoevsky, Tolstoy, Chekhov, all writing in a standardized, modern Cyrillic that descends from Peter's reforms.</p>
 
             <!-- The id bolshevik-reform no longer matches this heading. It is kept on purpose so existing links to #bolshevik-reform keep working. Do not rename it. -->
-            <h3 id="bolshevik-reform">The 1918 Spelling Reform</h3>
+            <h2 id="bolshevik-reform">The 1918 Spelling Reform</h2>
             <p>The next sweeping reform is usually credited to the Russian Revolution, but it was older than the revolution. An orthographic commission chaired by the linguist Aleksey Shakhmatov began work on 12 April 1904, produced drafts in 1911, and refined them in 1912. After the February Revolution, Shakhmatov led a new assembly on simplifying Russian spelling, and the Provisional Government promulgated the reform in the summer of 1917. The Bolsheviks enforced an existing academic reform and took the credit for it.</p>
             <p>They did it with two decrees. The first, dated 23 December 1917 (5 January 1918 in the new calendar) and signed by Anatoly Lunacharsky for the People's Commissariat of Education, told state publications to use the new spelling from 1 January 1918 (14 January in the new calendar). Other agencies treated it as a recommendation. The second, on 10 October 1918, made the reform binding on all state editions, periodicals, documents, and papers.</p>
             <p>The decree removed three letters: <strong>І</strong> (i decimal, used before certain vowels), <strong>Ѣ</strong> (yat, representing a vowel that had merged with Е centuries earlier), and <strong>Ѳ</strong> (fita, a Greek theta representing "f" in a handful of words). A fourth, <strong>Ѵ</strong> (izhitsa, used only in Greek loanwords like "synod"), had already fallen out of use and was not even mentioned, but it disappeared anyway. The hard sign <strong>Ъ</strong> was retained but its use at the end of words ending in consonants was abolished.</p>
             <p>The 1918 reform was pragmatic: it simplified spelling, eliminated memorization-based orthography (yat in particular was a shibboleth indicating education level), and saved paper, a significant concern during wartime and revolutionary scarcity. Removing the final hard sign alone reduced printed text length by approximately 3-4%, saving millions of kilograms of paper annually.</p>
             <p>The reform was politically charged. Opponents saw it as Bolshevik vandalism of Russian cultural heritage. Émigré presses continued using the old orthography for decades, creating a visual distinction between Soviet and White Russian publications. But within Soviet territory, the reform was absolute and irreversible. Modern Russian Cyrillic (33 letters, no yat, no fita) is the direct result of this decree.</p>
 
-            <h3 id="soviet-expansion">Cyrillic's Forced Expansion in the Soviet Era (1920s-1950s)</h3>
+            <h2 id="soviet-expansion">Cyrillic's Forced Expansion in the Soviet Era (1920s-1950s)</h2>
             <p>Perhaps the most dramatic chapter in Cyrillic's history occurred in the Soviet Union between the 1920s and 1950s, when Moscow imposed Cyrillic on dozens of ethnic minorities across the USSR.</p>
             <p>Before the Soviet era, most Turkic and other non-Slavic peoples in the Russian Empire used Arabic script (for Muslim populations) or had no written tradition at all. In the 1920s, the Soviets initially pursued "korenizatsiya" (indigenization), creating Latin-based alphabets for these languages as part of a modernization campaign and to break ties with Islamic tradition.</p>
             <p>By the mid-1930s, however, Stalin reversed this policy. Between 1936 and 1940, in a campaign orchestrated by the Academy of Sciences, over 40 languages were abruptly switched from Latin or other scripts to Cyrillic-based alphabets. The stated goal was to "bring the peoples of the USSR closer together" and facilitate learning Russian. The unstated goal was Russification and centralizing control.</p>
@@ -2687,12 +2687,12 @@ const ARTICLES = [
             <p>The conversion was not optional. Textbooks were rewritten, printing presses retooled, adult literacy programs launched. Older generations who had learned Latin or Arabic script often struggled to adapt. The campaign succeeded in its political aims: by the 1950s, Cyrillic was the writing system of the Soviet empire, linking disparate peoples under a shared visual identity that quietly but persistently signaled Moscow's cultural authority.</p>
             <p>This created an interesting linguistic legacy: Cyrillic is not inherently a Slavic alphabet. It has successfully represented Turkic, Mongolian, Uralic, Tungusic, and even North Caucasian languages with no historical connection to Slavic culture. In this sense, Cyrillic proved to be a remarkably flexible and phonetically adaptable script, a testament to the design principles of the scholars at Preslav.</p>
 
-            <h3 id="cold-war">The Cold War and Cyrillic's Global Image</h3>
+            <h2 id="cold-war">The Cold War and Cyrillic's Global Image</h2>
             <p>During the Cold War, Cyrillic took on an additional layer of meaning in the Western imagination. Soviet propaganda posters, Pravda headlines, and CCCP (СССР) logos on cosmonauts' suits made Cyrillic one of the most recognizable visual symbols of the communist bloc. In Hollywood films, Cyrillic lettering on signs and documents became shorthand for "Soviet," "enemy," or "other."</p>
             <p>This Cold War association did Cyrillic's global reputation no favors, but it also gave the script an unmistakable visual power. Even people who couldn't read a single Cyrillic letter recognized it instantly. The alphabet had become a geopolitical symbol, appearing on news broadcasts, spy films, and political cartoons as a marker of the Iron Curtain.</p>
             <p>Meanwhile, Soviet investment in science and space exploration gave Cyrillic additional prestige within the Eastern bloc. When Yuri Gagarin became the first human in space on April 12, 1961, his mission documents, spacecraft instruments, and the celebrating headlines were all in Cyrillic. The script was associated not just with ideology but with scientific achievement. The Sputnik satellite's name itself (meaning "fellow traveler") became one of the most famous Russian words written in Cyrillic characters.</p>
 
-            <h3 id="post-soviet">The Post-Soviet Alphabet Wars (1991–Present)</h3>
+            <h2 id="post-soviet">The Post-Soviet Alphabet Wars (1991–Present)</h2>
             <p>The collapse of the Soviet Union in 1991 triggered a complex reassessment of Cyrillic's role across the former Soviet republics. For many newly independent nations, the alphabet was not a neutral tool but a symbol of Russian cultural dominance, something to be discarded as part of asserting national identity.</p>
             <p><strong>Azerbaijan</strong> transitioned to a Latin-based alphabet almost immediately in 1991, reconnecting with a pre-Soviet Azerbaijani literary tradition and aligning culturally with Turkey. The process was swift and politically popular. <strong>Turkmenistan</strong> and <strong>Uzbekistan</strong> followed suit in the early 1990s, both adopting Latin scripts with varying degrees of success in implementation.</p>
             <p><strong>Moldova</strong> had actually begun transitioning away from Cyrillic in 1989, even before the USSR collapsed, returning to the Romanian Latin alphabet used before Soviet occupation. The change was politically symbolic, emphasizing Moldova's linguistic and cultural connection to Romania rather than Russia.</p>
@@ -2702,22 +2702,22 @@ const ARTICLES = [
             <p>The situation in <strong>Ukraine</strong> deserves particular note. Ukrainian has used Cyrillic for centuries, and the Ukrainian Cyrillic alphabet differs from Russian in meaningful ways, including unique letters like Ґ, Є, І, and Ї that are absent in Russian. Far from abandoning Cyrillic, Ukraine has in recent years actively promoted the Ukrainian language (and its distinctive Cyrillic form) as an assertion of national identity distinct from Russia. The 2022 Russian invasion of Ukraine intensified this linguistic nationalism, with Ukrainian Cyrillic seen as a symbol of sovereignty and cultural independence.</p>
             <p><strong>Serbia</strong> presents another fascinating case: the country officially uses both Cyrillic and Latin, with Cyrillic designated as the official script in the constitution but Latin increasingly dominant in everyday life, especially among younger generations and in digital communication. Road signs, government documents, and education use both scripts interchangeably, creating a unique biliteracy environment.</p>
 
-            <h3 id="digital-age">Cyrillic in the Digital Age</h3>
+            <h2 id="digital-age">Cyrillic in the Digital Age</h2>
             <p>The transition to digital communication posed existential challenges for scripts that weren't Latin. In the early internet era, Cyrillic encoding was a mess: multiple incompatible systems (KOI8-R, Windows-1251, ISO 8859-5) meant that text sent from one computer often arrived as garbled nonsense on another. Russian internet users in the 1990s became intimately familiar with "кракозябры" (krakozyabry), slang for the scrambled characters that appeared when encoding went wrong.</p>
             <p>The adoption of <strong>Unicode</strong> in the 1990s and 2000s solved this definitively. Unicode assigned standardized code points for every Cyrillic character across all languages, not just Russian but Ukrainian, Bulgarian, Serbian, Kazakh, and dozens of others. This made Cyrillic fully interoperable across platforms, devices, and borders for the first time in digital history.</p>
             <p>Today, Cyrillic is fully supported across all major operating systems, browsers, social media platforms, and messaging apps. The Russian internet (Runet) is one of the largest national internet communities in the world, with a thriving ecosystem of Cyrillic-language content. VKontakte (VK), Yandex, and Mail.ru are major platforms operating primarily in Cyrillic. The script has adapted seamlessly to touchscreens, emoji, and the conventions of digital communication.</p>
             <p>One interesting development is the rise of <strong>"Runglish"</strong> and transliteration: Russians sometimes typing in Latin characters for convenience on non-Cyrillic keyboards, or mixing scripts in informal communication (for instance, "spasibo" instead of "спасибо"). But these are habits of convenience, not signs of Cyrillic's decline. When Russians want to communicate formally, officially, or with cultural pride, they write in Cyrillic.</p>
             <p>Cyrillic domain names were approved by ICANN in 2010, allowing websites to use Russian, Bulgarian, and other Cyrillic characters in their URLs (e.g., президент.рф for the Russian president's website). While adoption has been slower than anticipated, it represents Cyrillic's full integration into the global internet infrastructure.</p>
 
-            <h3 id="european-union">Cyrillic's Place in the European Union</h3>
+            <h2 id="european-union">Cyrillic's Place in the European Union</h2>
             <p>A footnote worth noting: when Bulgaria joined the European Union in 2007, Cyrillic became an official script of the EU, joining Latin and Greek as the union's three writing systems. Bulgarian-language EU documents, regulations, and official communications are produced in Cyrillic. That is also why euro banknotes carry "ЕВРО" (EVRO) in Cyrillic alongside the Latin and Greek spellings. The Europa series of notes, introduced from 2013, added it because Bulgaria had joined the EU, years before Bulgaria itself adopted the euro on 1 January 2026.</p>
             <p>This status as an EU official script represents a remarkable institutional legitimization. Cyrillic is not just the alphabet of the post-Soviet world but of modern Europe, with legal standing in the European Union.</p>
 
-            <h3 id="cultural-impact">Contemporary Cultural Impact: Cyrillic Beyond Language</h3>
+            <h2 id="cultural-impact">Contemporary Cultural Impact: Cyrillic Beyond Language</h2>
             <p>In the 21st century, Cyrillic has taken on new cultural meanings beyond its linguistic function. Western brands sometimes use faux-Cyrillic typography for "Russian" aesthetics, replacing Latin letters with similar-looking Cyrillic ones to create words like "ЯUSSIAИ" (combining backwards R for Я, which sounds like "ya"). This practice, sometimes called "faux Cyrillic" or "pseudo-Russian," is graphically striking but linguistically nonsensical.</p>
             <p>For what Я and the other borrowed letters actually say, see our <a href="/articles/backwards-r-myth" onclick="navTo(event, null, 'backwards-r-myth')">guide to the backwards R</a>.</p>
 
-            <h3 id="why-survives">Why Cyrillic Survives</h3>
+            <h2 id="why-survives">Why Cyrillic Survives</h2>
             <p>Alphabets don't survive for 1,150 years by accident. Cyrillic has outlasted the Byzantine Empire that inspired it, the First Bulgarian Empire that adopted it, the Mongol Empire that temporarily disrupted it, the Russian Empire that reformed it, the Soviet Union that weaponized it, and the Cold War that made it a geopolitical symbol. Several factors explain this extraordinary durability.</p>
             <p>First, <strong>linguistic fitness</strong>. Cyrillic is genuinely excellent at representing Slavic phonology. It handles sounds that Latin struggles with (the soft signs, the sibilants, the vowel distinctions) with dedicated letters rather than awkward digraphs or diacritical clusters. Russian written in Cyrillic has near-perfect phonetic consistency; Russian transliterated into Latin requires either heavy diacritics (as in scholarly romanization) or confusing digraphs (as in common transliteration). Languages written in Cyrillic tend to be more phonetically transparent than their Latin-script counterparts.</p>
             <p>Second, <strong>cultural inertia</strong>. Centuries of literature, religious texts, legal documents, and artistic tradition written in Cyrillic create an enormous gravitational pull. Pushkin, Dostoevsky, Tolstoy, Chekhov, Bulgakov, Akhmatova, Solzhenitsyn: the entire canon of Russian literature is in Cyrillic. The Orthodox liturgy is in Cyrillic. Switching alphabets means cutting off ordinary readers from their own heritage without expensive and extensive translation efforts. This is not a trivial cost, and most Cyrillic-using nations have concluded it isn't worth paying.</p>
@@ -2729,7 +2729,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">START LEARNING</a>
             </div>
 
-            <h3 id="learning-today">Learning Cyrillic Today</h3>
+            <h2 id="learning-today">Learning Cyrillic Today</h2>
             <p>If you're reading this, you've decided (for reasons of language learning, travel, professional necessity, or pure curiosity) that Cyrillic is worth understanding.</p>
             <p>The alphabet is only the first step in learning Russian or any other language written in Cyrillic. Watch for the letters that look like English ones: В is "V", not "B", and Н is "N", not "H".</p>
             <p>Given that this alphabet has connected civilizations, preserved literary traditions, survived empires, and carried some of the world's greatest literature for over a millennium, learning to read it seems like a pretty reasonable investment.</p>
@@ -2765,7 +2765,7 @@ const ARTICLES = [
                      loading="lazy">
             </figure>
 
-            <h3>Why Two Alphabets?</h3>
+            <h2>Why Two Alphabets?</h2>
 
             <p>The short answer: history is messy.</p>
 
@@ -2775,7 +2775,7 @@ const ARTICLES = [
 
             <p>Instead of picking one alphabet and making everyone switch, Serbia just said: we'll use both. That has held ever since, even though the two scripts have never had quite the same legal footing.</p>
 
-            <h3>The Latin Alphabet (Latinica)</h3>
+            <h2>The Latin Alphabet (Latinica)</h2>
 
             <p>Serbian Latin isn't quite the same as English Latin. It uses some special characters to represent sounds that don't exist in English.</p>
 
@@ -2785,7 +2785,7 @@ const ARTICLES = [
 
             <p>If you know the Latin alphabet, you can learn Serbian Latinica pretty quickly. The special characters take some getting used to, but the basic structure is familiar.</p>
 
-            <h3>The Cyrillic Alphabet (Ćirilica)</h3>
+            <h2>The Cyrillic Alphabet (Ćirilica)</h2>
 
             <p>Serbian Cyrillic and Russian Cyrillic are cousins rather than parent and child: both descend from Early Cyrillic. Serbian's modern shape comes from Vuk Karadžić's reform, adopted in 1868, which deliberately moved the alphabet away from Russian Church Slavonic and towards everyday speech. He discarded 18 letters, took Ј from the Latin alphabet, Ћ from old Serbian manuscripts and Џ from old Romanian ones. It has 30 letters, compared to Russian's 33.</p>
 
@@ -2801,7 +2801,7 @@ const ARTICLES = [
                      loading="lazy">
             </figure>
 
-            <h3>Which One Do Serbians Use More?</h3>
+            <h2>Which One Do Serbians Use More?</h2>
 
             <p>This is a surprisingly political question.</p>
 
@@ -2817,7 +2817,7 @@ const ARTICLES = [
 
             <p>Basically, if you're learning Serbian, you need to learn both. You can't just pick one and ignore the other.</p>
 
-            <h3>The Conversion Is Easy (Once You Know Both)</h3>
+            <h2>The Conversion Is Easy (Once You Know Both)</h2>
 
             <p>Here's the good news: there's a direct one-to-one mapping between Serbian Latin and Serbian Cyrillic. Every Latin letter has an exact Cyrillic equivalent, and vice versa.</p>
 
@@ -2831,7 +2831,7 @@ const ARTICLES = [
 
             <p>This is different from, say, Russian to English transliteration, where there are multiple ways to romanize the same word and no standard conversion.</p>
 
-            <h3>Learning Strategy</h3>
+            <h2>Learning Strategy</h2>
 
             <p>If you're learning Serbian from scratch, most people recommend starting with Cyrillic. Here's why:</p>
 
@@ -2843,7 +2843,7 @@ const ARTICLES = [
 
             <p>But honestly, you'll need both eventually. So just pick one, get comfortable with it, then add the other.</p>
 
-            <h3>The Cultural Angle</h3>
+            <h2>The Cultural Angle</h2>
 
             <p>The Cyrillic vs Latin debate isn't just about practical communication. It's tied up in identity, politics, and history.</p>
 
@@ -2857,7 +2857,7 @@ const ARTICLES = [
 
             <div class="mini-quiz-container">
                 <div class="mini-quiz-header">
-                    <h3 style="margin: 0 0 10px 0;">Quiz: The 6 Unique Serbian Letters</h3>
+                    <h2 style="margin: 0 0 10px 0;">Quiz: The 6 Unique Serbian Letters</h2>
                     <p class="mini-quiz-intro">Type the romanization for each letter. Use: dj, j, lj, nj, ch, dzh</p>
                 </div>
                 <div id="srb-quiz-content" class="quiz-content">
@@ -2893,7 +2893,7 @@ const ARTICLES = [
                         </div>
                     </div>
                     <div id="srb-quiz-complete" style="display: none; text-align: center; padding: 15px;">
-                        <h4 class="mini-quiz-done">🎉 All 6 done!</h4>
+                        <h3 class="mini-quiz-done">🎉 All 6 done!</h3>
                         <p id="srb-final-score" style="font-size: 1.1rem; margin-bottom: 12px;"></p>
                         <button class="btn" onclick="resetSrbQuiz()">Practice Again</button>
                     </div>
@@ -2922,14 +2922,14 @@ const ARTICLES = [
 
             <p><em>Last checked September 2026: the links here were checked, and prices were confirmed where they are mentioned. Apps and channels change often, so treat this as a starting point.</em></p>
 
-            <h3>Interactive Tools (Best for Beginners)</h3>
+            <h2>Interactive Tools (Best for Beginners)</h2>
 
             <p><strong>This Site (CyriЛica)</strong> - Obviously I'm biased, but I built this because I couldn't find a simple, focused alphabet learning tool. It's designed for one thing: drilling Cyrillic letters until they stick. No fluff, no distractions.</p>
 
             
             <p><strong>Duolingo Russian</strong> - Duolingo teaches Cyrillic in the first few lessons of the Russian course. It's not perfect, but it's free and gamified, which keeps some people motivated. Just don't rely on it alone. Use it as supplementary practice.</p>
 
-            <h3>YouTube Channels</h3>
+            <h2>YouTube Channels</h2>
 
             <p><strong>Be Fluent in Russian</strong> - Fedor has a great video breaking down the Cyrillic alphabet for beginners. He explains each letter clearly and gives good examples. Watch it, then practice.</p>
 
@@ -2939,13 +2939,13 @@ const ARTICLES = [
 
             <p>Don't just watch these videos passively. Actually repeat the sounds out loud. Write the letters down. Pause and practice.</p>
 
-            <h3>Apps (For Drilling and Practice)</h3>
+            <h2>Apps (For Drilling and Practice)</h2>
 
             <p><strong>Drops</strong> - Beautiful design, short 5-minute lessons. Good for learning new vocabulary in Cyrillic once you know the basics. Not great for initial alphabet learning, but useful after.</p>
 
             <p><strong>AnkiDroid (Android) / AnkiMobile (iOS)</strong> - Anki is the king of spaced repetition flashcard apps. AnkiDroid on Android is free; AnkiMobile on iPhone is a one-time purchase (US$24.99 at the time of writing). You can download pre-made Cyrillic decks or create your own. Warning: the interface is ugly and confusing at first. But it works.</p>
 
-            <h3>Physical Resources</h3>
+            <h2>Physical Resources</h2>
 
             <p><strong>A notebook and pen</strong> - Seriously. Writing letters by hand makes them stick in your brain way better than typing or just reading. Get a cheap notebook and write each letter 20 times. Old school but effective.</p>
 
@@ -2953,7 +2953,7 @@ const ARTICLES = [
 
             <p><strong>Russian alphabet wall chart</strong> - You can buy these on Amazon or print one for free. Stick it somewhere you'll see every day (bathroom, kitchen, desk). Passive exposure helps.</p>
 
-            <h3>Reading Practice</h3>
+            <h2>Reading Practice</h2>
 
             <p>Once you know the basic letters, you need to practice reading real text.</p>
 
@@ -2963,7 +2963,7 @@ const ARTICLES = [
 
             <p><strong>Russian news sites</strong> - BBC News Russian, Kommersant. Browse the headlines. See how many words you can sound out. You'll start recognizing common words even if you don't know what they mean yet.</p>
 
-            <h3>Pronunciation Resources</h3>
+            <h2>Pronunciation Resources</h2>
 
             <p><strong>Forvo.com</strong> - Native speaker pronunciations of Russian words. Type in a word, hear how real Russians say it. Super useful for checking if you're pronouncing letters correctly.</p>
 
@@ -2971,7 +2971,7 @@ const ARTICLES = [
 
             <p><strong>italki</strong> - If you want to actually practice speaking with a native Russian speaker, italki connects you with tutors. You can book short, cheap sessions just to practice reading words out loud and getting feedback on pronunciation.</p>
 
-            <h3>What to Avoid</h3>
+            <h2>What to Avoid</h2>
 
             <p><strong>Alphabet songs</strong> - These are everywhere on YouTube. They're catchy, but they don't actually help you learn. You'll memorize the song, not the letters. Skip them.</p>
 
@@ -2979,7 +2979,7 @@ const ARTICLES = [
 
             <p><strong>Romanization crutches</strong> - Tools that show you Russian words written in English letters (like "privet" instead of "привет"). These seem helpful at first, but they stop you from actually learning Cyrillic. Force yourself to read the real letters.</p>
 
-            <h3>My Recommended Learning Path</h3>
+            <h2>My Recommended Learning Path</h2>
 
             <p>Treat the weeks as a sequence, not a deadline: if one needs longer, give it longer.</p>
             
@@ -2993,7 +2993,7 @@ const ARTICLES = [
 
             <p>After that, it's just consistency. Keep reading Russian text every day. The more you see the letters in context, the faster and more automatic your reading becomes.</p>
 
-            <h3>The Most Important Resource</h3>
+            <h2>The Most Important Resource</h2>
 
             <p>Honestly? Consistency. You can have all the apps and books and courses in the world, but if you don't practice regularly, you won't learn.</p>
 
@@ -3026,7 +3026,7 @@ const ARTICLES = [
                 <figcaption>Which Slavic and post-Soviet nations use which script. The divide is driven by religion and politics, not linguistics.</figcaption>
             </figure>
 
-            <h3>The Great Schism: The Root of the Split</h3>
+            <h2>The Great Schism: The Root of the Split</h2>
             
             <p>In 1054 AD, Christianity split into two branches: Roman Catholicism (based in Rome) and Eastern Orthodoxy (based in Constantinople). This wasn't just a theological disagreement. It created a cultural fault line that runs through Europe to this day. The dividing line was older than the schism itself. Cyrillic's ancestor was already in Moravia in the 9th century, and Poland had chosen Rome in 966, so 1054 hardened a split that was already forming rather than creating it.</p>
             
@@ -3040,7 +3040,7 @@ const ARTICLES = [
             
             <p>The alphabet you use became a marker of religious and cultural identity. Writing in Latin meant "we're part of Western Europe." Writing in Cyrillic meant "we're part of the Eastern Orthodox world."</p>
 
-            <h3>The Geographic Divide</h3>
+            <h2>The Geographic Divide</h2>
             
             <p>If you draw a line through Europe roughly following the old Iron Curtain, you can predict which Slavic languages use which alphabet:</p>
             
@@ -3061,7 +3061,7 @@ const ARTICLES = [
             
             <p>This geographic pattern holds remarkably well. The further west and Catholic a Slavic region is, the more likely it uses Latin. The further east and Orthodox, the more likely it uses Cyrillic.</p>
 
-            <h3>The Polish Exception: Why Poland Uses Latin</h3>
+            <h2>The Polish Exception: Why Poland Uses Latin</h2>
             
             <p>Poland is the largest Slavic country using the Latin alphabet. Why?</p>
             
@@ -3076,7 +3076,7 @@ const ARTICLES = [
             
             <p>Meanwhile, Russia (Poland's neighbor and historical rival) went Orthodox and Cyrillic. The alphabet difference reinforced the cultural and political divide between them.</p>
 
-            <h3>The Czech and Slovak Story</h3>
+            <h2>The Czech and Slovak Story</h2>
             
             <p>The Czechs and Slovaks are interesting because they're right on the border between Catholic and Orthodox influence.</p>
             
@@ -3088,7 +3088,7 @@ const ARTICLES = [
             
             <p>So the very region where Cyrillic's ancestor was first developed ended up using Latin instead. History is ironic.</p>
 
-            <h3>The South Slavic Split: Croatian vs Serbian</h3>
+            <h2>The South Slavic Split: Croatian vs Serbian</h2>
             
             <p>Croatian and Serbian are so similar they're often considered the same language (Serbo-Croatian). Yet one uses Latin, the other Cyrillic. Why?</p>
             
@@ -3108,7 +3108,7 @@ const ARTICLES = [
             
             <p>Same language, different alphabets, different national identities. The alphabet isn't just a writing system. It's a statement about who you are. Learn more about this unique linguistic situation in our article on <a href="/articles/serbian-cyrillic-vs-latin" onclick="navTo(event, null, 'serbian-cyrillic-vs-latin')">Serbian: one of the few languages written in both scripts</a>.</p>
 
-            <h3>Why Not Just Pick One?</h3>
+            <h2>Why Not Just Pick One?</h2>
             
             <p>Couldn't Slavic languages just standardize on one alphabet and make everything easier?</p>
             
@@ -3127,7 +3127,7 @@ const ARTICLES = [
             
             <p>The alphabets are too culturally loaded to change now.</p>
 
-            <h3>The Ottoman Empire's Role</h3>
+            <h2>The Ottoman Empire's Role</h2>
             
             <p>The Ottoman Empire (Muslim, Turkish) conquered much of the Balkans for 500+ years. You might expect this would introduce Arabic script. It didn't, for Slavic languages at least.</p>
             
@@ -3139,7 +3139,7 @@ const ARTICLES = [
             
             <p>The religious identity (Orthodox = Cyrillic, Catholic = Latin) was too strong to overwrite.</p>
 
-            <h3>The Communist Period</h3>
+            <h2>The Communist Period</h2>
             
             <p>During the Soviet era (1945-1991), the USSR tried to expand Cyrillic's use:</p>
             
@@ -3157,7 +3157,7 @@ const ARTICLES = [
             
             <p>For these countries, Cyrillic represented Soviet domination. Switching to Latin was an act of independence.</p>
 
-            <h3>Modern Implications</h3>
+            <h2>Modern Implications</h2>
             
             <p>Today, the Cyrillic/Latin divide still matters:</p>
             
@@ -3172,7 +3172,7 @@ const ARTICLES = [
             
             <p>These associations aren't fair or accurate, but they exist.</p>
 
-            <h3>The Bottom Line</h3>
+            <h2>The Bottom Line</h2>
             
             <p>Slavic languages split into Latin and Cyrillic not because one alphabet is better, but because they followed different churches, Catholic Rome and the Orthodox Church, a division that began before the 1054 schism.</p>
             
@@ -3204,7 +3204,7 @@ const ARTICLES = [
             
             <p>This guide focuses on common Russian words built entirely from S-tier letters: the ones that won't trip you up.</p>
 
-            <h3>The S-Tier Letters (Easy Mode)</h3>
+            <h2>The S-Tier Letters (Easy Mode)</h2>
             
             <p>These 5 letters look like English AND sound like English. We call these S-tier because they're the easiest to learn. Check out our <a href="/articles/cyrillic-tier-list" onclick="navTo(event, null, 'cyrillic-tier-list')">complete difficulty ranking</a> to see how all 33 letters compare. Master these first:</p>
             
@@ -3216,7 +3216,7 @@ const ARTICLES = [
             
             <p>If you know these 5 letters, you can read dozens of Russian words right now. Let's start.</p>
 
-            <h3>One-Syllable Words: Your First Wins</h3>
+            <h2>One-Syllable Words: Your First Wins</h2>
             
             <p><strong>КОТ</strong> (kot) = cat<br>
             Letter by letter: К-О-Т<br>
@@ -3238,7 +3238,7 @@ const ARTICLES = [
             Letter by letter: К-Т-О<br>
             Sounds like: "k-toe" (the K and T blend together)</p>
 
-            <h3>Two-Syllable Words: Building Confidence</h3>
+            <h2>Two-Syllable Words: Building Confidence</h2>
             
             <p><strong>МАМА</strong> (mama) = mom<br>
             Letter by letter: М-А-М-А<br>
@@ -3256,7 +3256,7 @@ const ARTICLES = [
             Letter by letter: Т-А-К<br>
             Sounds like: "tahk"</p>
 
-            <h3>Adding One More Letter: Е</h3>
+            <h2>Adding One More Letter: Е</h2>
             
             <p>Once you're comfortable with А, К, М, О, Т, add one more:</p>
             
@@ -3268,7 +3268,7 @@ const ARTICLES = [
             Letter by letter: Т-Е-М-А<br>
             Sounds like: "tyeh-ma"</p>
 
-            <h3>Adding Another: Д</h3>
+            <h2>Adding Another: Д</h2>
             
             <p><strong>Д</strong> = "d" (like in "dog")</p>
             
@@ -3290,7 +3290,7 @@ const ARTICLES = [
             Letter by letter: Д-А-Т-А<br>
             Sounds like: "dah-ta"</p>
 
-            <h3>Building Up: С and Н</h3>
+            <h2>Building Up: С and Н</h2>
             
             <p><strong>С</strong> = "s" (like in "sun"). WARNING: Looks like C but sounds like S!<br>
             <strong>Н</strong> = "n" (like in "not"). WARNING: Looks like H but sounds like N!</p>
@@ -3313,7 +3313,7 @@ const ARTICLES = [
             Letter by letter: Н-Е-Т<br>
             Sounds like: "nyet," and note the Н is an n, not an h</p>
 
-            <h3>Common Words You Can Now Read</h3>
+            <h2>Common Words You Can Now Read</h2>
             
             <p>With just these 9 letters (А, К, М, О, Т, Е, Д, С, Н), you can read:</p>
             
@@ -3328,7 +3328,7 @@ const ARTICLES = [
             <strong>ТОМАТ</strong> (tomat) = tomato<br>
             <strong>НОТА</strong> (nota) = note (musical)</p>
 
-            <h3>Real-World Practice: Signs You'll See</h3>
+            <h2>Real-World Practice: Signs You'll See</h2>
             
             <p>These easy-letter words appear on signs in Russian cities:</p>
             
@@ -3338,7 +3338,7 @@ const ARTICLES = [
             <strong>ТУАЛЕТ</strong>: Toilet/restroom<br>
             <strong>АВТОМАТ</strong>: Vending machine/automatic</p>
 
-            <h3>Why Start With Easy Words?</h3>
+            <h2>Why Start With Easy Words?</h2>
             
             <p><strong>Psychological momentum:</strong> Every word you successfully read builds confidence. Starting with impossible words (ЯЩИК, СЧАСТЬЕ) will frustrate you. Starting with КОТ and ДОМ gives you immediate wins.</p>
             
@@ -3346,13 +3346,13 @@ const ARTICLES = [
             
             <p><strong>Real usage:</strong> These aren't random letter combinations. They're real, common Russian words. You're learning useful vocabulary while practicing the alphabet.</p>
 
-            <h3>Next Steps</h3>
+            <h2>Next Steps</h2>
             
             <p>After you're comfortable with these easy-letter words, pick up the other 24 letters in whatever order suits you. Our <a href="/articles/russian-alphabet-chart" onclick="navTo(event, null, 'russian-alphabet-chart')">alphabet chart</a> shows what makes each one tricky: a familiar sound, a tricky shape, or a tricky sound. The <a href="/articles/cyrillic-tier-list" onclick="navTo(event, null, 'cyrillic-tier-list')">tier list</a> ranks them by how long each one takes to become automatic.</p>
             
             <p>But there's no rush. If you master just these 9 letters (А, К, М, О, Т, Е, Д, С, Н), you can already read hundreds of Russian words.</p>
 
-            <h3>Practice Exercise</h3>
+            <h2>Practice Exercise</h2>
             
             <p>Try reading these without looking at the translations first:</p>
             
@@ -3369,7 +3369,7 @@ const ARTICLES = [
             
             <p>If you got at least 7/10 correct, you're already reading Russian! 🎉</p>
 
-            <h3>The Bottom Line</h3>
+            <h2>The Bottom Line</h2>
             
             <p>Learning Cyrillic doesn't mean memorizing all 33 letters in one sitting. Start small. Master the easy letters first. Read simple words. Build confidence. Then add more letters gradually.</p>
             
@@ -3399,7 +3399,7 @@ const ARTICLES = [
 
             <p>This isn't a coincidence. The Cyrillic alphabet was created in the 9th century by disciples of Saints Cyril and Methodius, and they built it directly on top of the Greek alphabet. Every Cyrillic letter either came from Greek, was modified from Greek, or was invented from scratch to fill a gap that Greek couldn't cover. Understanding this relationship makes both alphabets easier to learn and reveals a fascinating piece of linguistic history.</p>
 
-            <h3>The Family Tree</h3>
+            <h2>The Family Tree</h2>
 
             <p>The story starts with the Phoenician alphabet, the great-grandparent of most Western writing systems. The Greeks adapted Phoenician letters around the 8th century BC. The Romans later adapted Greek into what became the Latin alphabet (the one you're reading now). And in the 9th century AD, Slavic scholars adapted Greek into what became Cyrillic.</p>
 
@@ -3410,13 +3410,13 @@ const ARTICLES = [
                 <figcaption>How the two alphabets compare: shared letters, recognizable cousins, false friends, and unique characters.</figcaption>
             </figure>
 
-            <h3>The Identical Letters</h3>
+            <h2>The Identical Letters</h2>
 
             <p>Six letters are essentially the same in both alphabets, sharing both their shape and their sound. If you know the Greek alphabet, these Cyrillic letters are free:</p>
 
             <p><strong>А/Α</strong> (both say "ah"), <strong>Е/Ε</strong> (both say "eh"), <strong>К/Κ</strong> (both say "k"), <strong>М/Μ</strong> (both say "m"), <strong>О/О</strong> (both say "o"), and <strong>Т/Τ</strong> (both say "t"). These are direct borrowings. When the creators of Cyrillic needed these sounds, they simply took the Greek letters as they were.</p>
 
-            <h3>The Recognizable Cousins</h3>
+            <h2>The Recognizable Cousins</h2>
 
             <p>Beyond the identical letters, several more share a clear visual relationship. You can see the family resemblance even though the letters have evolved apart:</p>
 
@@ -3424,7 +3424,7 @@ const ARTICLES = [
 
             <p>If you're learning Cyrillic and you know even a handful of Greek letters from math class (pi, delta, sigma, phi), you already have a head start. Those Greek letters are sitting inside the Cyrillic alphabet, wearing slightly different clothes.</p>
 
-            <h3>The False Friends</h3>
+            <h2>The False Friends</h2>
 
             <p>This is where things get interesting. Several letters appear in both alphabets with identical or similar shapes but represent different sounds. These are the traps:</p>
 
@@ -3438,7 +3438,7 @@ const ARTICLES = [
 
             <p><strong>Х</strong> and <strong>Χ (Chi)</strong> both look like the Latin X, and both actually represent a throaty "kh" sound (like the "ch" in "Bach"). English borrowed the shape of Chi but gave it the "ks" sound, creating yet another false friend for English speakers learning either alphabet.</p>
 
-            <h3>What Cyrillic Added</h3>
+            <h2>What Cyrillic Added</h2>
 
             <p>The Greek alphabet has 24 letters. Russian Cyrillic has 33. That is not a simple matter of adding nine, though. Cyrillic dropped some Greek letters and added eleven of its own, for Slavic sounds that Greek had no way to write.</p>
 
@@ -3446,13 +3446,13 @@ const ARTICLES = [
 
             <p>Some of these extra letters came from the earlier Glagolitic alphabet (the first Slavic writing system, which predated Cyrillic). Others were invented specifically for the new alphabet. If you're curious about Glagolitic and its relationship to Cyrillic, we have a <a href="/articles/glagolitic" onclick="navTo(event, null, 'glagolitic')">deep dive into the Glagolitic alphabet</a> that covers its bizarre and beautiful letter forms.</p>
 
-            <h3>What Greek Kept</h3>
+            <h2>What Greek Kept</h2>
 
             <p>Greek has four letters that modern Cyrillic no longer uses: <strong>Θ (Theta)</strong>, <strong>Ξ (Xi)</strong>, <strong>Ψ (Psi)</strong>, and <strong>Ω (Omega)</strong>.</p>
 
             <p>Theta's "th" sound doesn't exist in Slavic languages. Xi's "ks" and Psi's "ps" sounds can be written with letter combinations in Cyrillic (КС and ПС), so dedicated letters weren't needed. Omega's "o" sound was already covered by О. Early Cyrillic actually borrowed all four: Ѳ from Theta, Ѯ from Xi, Ѱ from Psi, and Ѡ from Omega. Every one of them was dropped in later reforms because it was redundant. You can read about those and other <a href="/articles/lost-letters" onclick="navTo(event, null, 'lost-letters')">lost letters of Cyrillic</a> that didn't survive.</p>
 
-            <h3>If You Know One, How Much of the Other Can You Read?</h3>
+            <h2>If You Know One, How Much of the Other Can You Read?</h2>
 
             <p>This is the practical question. If you already know the Greek alphabet, roughly half of Cyrillic will feel immediately familiar. You'll recognize the shapes, know the sounds, and be able to make educated guesses about words. The unique Cyrillic letters (Ж, Ц, Ч, Ш, etc.) will be completely new, but that's only about a dozen letters to learn from scratch rather than 33.</p>
 
@@ -3465,7 +3465,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">TRY THE QUIZ</a>
             </div>
 
-            <h3>Two Alphabets, One Story</h3>
+            <h2>Two Alphabets, One Story</h2>
 
             <p>The relationship between Greek and Cyrillic isn't just a linguistic curiosity. It reflects a thousand years of cultural transmission, from Byzantine missionaries to Slavic kingdoms to modern nation-states. Every time you write a Cyrillic А, you're using a letter that traveled from Phoenician traders to Greek scholars to Slavic monks, accumulating meaning and history at every stop.</p>
 
@@ -3491,7 +3491,7 @@ const ARTICLES = [
 
             <p>Here's what makes Ё genuinely weird. Russian writers can leave it out of almost any word and most readers will understand them anyway. A newspaper headline that should read "всё" (everything) is routinely printed as "все" (everyone), same letters, different meaning, and Russians mostly cope. Imagine if English writers could skip the letter O whenever they felt like it. That's roughly the situation Ё is in.</p>
 
-            <h3>A Princess, a Dinner Party, and a Fir Tree</h3>
+            <h2>A Princess, a Dinner Party, and a Fir Tree</h2>
 
             <p>The story begins on November 29, 1783, at a meeting of the newly founded Russian Academy in Saint Petersburg. Princess Yekaterina Dashkova, who led the Academy, was hosting some of the most important literary figures of the era, the writers Fonvizin and Derzhavin among them. They were discussing a new six-volume Russian dictionary when Dashkova asked a pointed question. How, she wanted to know, should they write the word for "fir tree"?</p>
 
@@ -3499,7 +3499,7 @@ const ARTICLES = [
 
             <p>Accounts differ on how the room responded. Some say the academicians took the idea up on the spot; others that they, and Metropolitan Gavriil, turned it down. Either way, the letter existed from that evening on.</p>
 
-            <h3>The Slow Climb to Respectability</h3>
+            <h2>The Slow Climb to Respectability</h2>
 
             <p>Being invented at a dinner party doesn't automatically get a letter into the alphabet. Ё spent its first few decades as a curiosity. The poet Gavrila Derzhavin used it in personal correspondence. The first book to feature the letter in print was Ivan Dmitriev's poetry collection "My Trinkets" in 1795. The first surname printed with Ё was Потёмкинъ (Potyomkin), which appeared in 1798 in the work of Derzhavin.</p>
 
@@ -3507,7 +3507,7 @@ const ARTICLES = [
 
             <p>Even after its appearance in Karamzin's almanac, Ё had no official standing at all for the next century and a half. Writers used it when they felt like it. Printers skipped it when convenient. A great many Russian books and newspapers simply didn't include it at all.</p>
 
-            <h3>Stalin, a Typo, and a Decree</h3>
+            <h2>Stalin, a Typo, and a Decree</h2>
 
             <p>The most dramatic chapter in the Ё story is also the most legendary. The details vary by source, but the core of the tale goes like this: during the Second World War, Joseph Stalin received a document listing the surnames of several generals. Because the typists had skipped Ё, the names were rendered incorrectly. Stalin was furious. The generals' names were mispronounced, which in the Soviet system was not a small matter.</p>
 
@@ -3515,7 +3515,7 @@ const ARTICLES = [
 
             <p>The mandate was more official than effective. Mandatory in schools didn't mean mandatory in everyday use, and as soon as Soviet cultural enforcement loosened, Russian printers quietly went back to their old habits. By the late 20th century, Ё was once again optional almost everywhere outside of dictionaries, educational materials, and texts for children.</p>
 
-            <h3>When Skipping a Letter Actually Matters</h3>
+            <h2>When Skipping a Letter Actually Matters</h2>
 
             <p>You might wonder why any of this matters. Russians read всё and нёбо perfectly well when they are printed as все and небо, so what's the problem?</p>
 
@@ -3536,7 +3536,7 @@ const ARTICLES = [
 
             <p>The real-world consequences of this can be genuinely absurd. Russian bureaucracy takes spelling extremely seriously, and people with Ё in their legal name regularly discover that their birth certificate, passport, and marriage certificate all spell their name slightly differently depending on which clerk typed which document.</p>
 
-            <h3>The Campaigners and the Monument</h3>
+            <h2>The Campaigners and the Monument</h2>
 
             <p>The situation is weird enough that Ё has defenders. Russians call them <em>yofikators</em>, people who campaign for the consistent use of Ё in print, correspondence, and official documents. Some are academics. Some are retired engineers who have, no joke, written multiple books about the letter and compiled entire dictionaries of Ё-words. Editors of major publications receive polite but persistent letters from yofikators urging them to respect the letter.</p>
 
@@ -3551,7 +3551,7 @@ const ARTICLES = [
 
             <p>There's a delightful piece of local lore attached to it, too: people say the governor of Ulyanovsk Oblast refuses to sign state documents if Ё appears as Е in the text. Whether or not that is literally true, the fact that the story circulates says something on its own.</p>
 
-            <h3>Why the Argument Continues</h3>
+            <h2>Why the Argument Continues</h2>
 
             <p>So why is this still a debate in 2026? A few reasons.</p>
 
@@ -3566,7 +3566,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">LEARN THE ALPHABET</a>
             </div>
 
-            <h3>What This Means for Learners</h3>
+            <h2>What This Means for Learners</h2>
 
             <p>If you're learning Russian, Ё is one of those letters where the written form and the reality on the ground diverge. Textbooks will teach you the letter carefully. Children's books will use it consistently. But as soon as you try to read a newspaper or a novel, you'll encounter Е where you expect Ё and need to infer the pronunciation from context.</p>
 
@@ -3576,7 +3576,7 @@ const ARTICLES = [
 
             <p>For more on the letters that fool English speakers in general, you might enjoy our guide to <a href="/articles/memory-tricks" onclick="navTo(event, null, 'memory-tricks')">memory tricks for confusing Cyrillic letters</a>, which covers Ё alongside other tricky characters. And if you're interested in the deeper history of the alphabet, <a href="/articles/history-of-cyrillic" onclick="navTo(event, null, 'history-of-cyrillic')">the full history of Cyrillic</a> puts Ё's strange status in context.</p>
 
-            <h3>The Letter That Won't Quite Settle Down</h3>
+            <h2>The Letter That Won't Quite Settle Down</h2>
 
             <p>In a sense, Ё is the Russian language arguing with itself. It's a useful letter that nobody fully agrees to use. It's official but optional. It changes meaning but gets skipped anyway. It has a monument and a protest movement, state defenders and casual detractors, a clear pronunciation and an ambiguous written form.</p>
 
@@ -3604,7 +3604,7 @@ const ARTICLES = [
 
             <p>Good news: every major device supports Cyrillic typing natively. You don't need to buy a Russian keyboard or install any apps. The setup takes a few minutes on each platform. This guide walks you through all of them (Windows, Mac, iPhone, iPad, and Android), plus a few tips that will make the whole thing easier.</p>
 
-            <h3>Which Keyboard Layout Should You Pick?</h3>
+            <h2>Which Keyboard Layout Should You Pick?</h2>
 
             <p>Before you start, a quick decision: every platform offers at least two Russian keyboard layouts, and picking the right one matters.</p>
 
@@ -3628,7 +3628,7 @@ const ARTICLES = [
                 <figcaption>The phonetic layout maps Cyrillic letters to similar-sounding QWERTY keys (shown in red).</figcaption>
             </figure>
 
-            <h3>How to Type Cyrillic on Windows 11 and Windows 10</h3>
+            <h2>How to Type Cyrillic on Windows 11 and Windows 10</h2>
 
             <p>Windows has solid built-in Russian support. The setup is identical on Windows 10 and Windows 11 with only minor UI differences.</p>
 
@@ -3648,7 +3648,7 @@ const ARTICLES = [
 
             <p>A word of warning: do not click "Make Default" when setting up the Russian keyboard. If you do, Russian becomes your primary typing language and English becomes the secondary one, which is confusing if you're not ready for that. Keep English as your default and switch to Russian only when you need it.</p>
 
-            <h3>How to Type Cyrillic on Mac (macOS)</h3>
+            <h2>How to Type Cyrillic on Mac (macOS)</h2>
 
             <p>macOS has the cleanest Russian keyboard setup of any platform. The whole process takes about thirty seconds.</p>
 
@@ -3668,7 +3668,7 @@ const ARTICLES = [
 
             <p>A handy trick: if you forget which Cyrillic letter is on which key, click the flag in your menu bar and select "Show Keyboard Viewer." A floating keyboard appears on screen showing exactly what each key produces in the current layout.</p>
 
-            <h3>How to Type Cyrillic on iPhone and iPad (iOS)</h3>
+            <h2>How to Type Cyrillic on iPhone and iPad (iOS)</h2>
 
             <p>Apple makes this simple. The steps are identical on iPhone and iPad.</p>
 
@@ -3684,7 +3684,7 @@ const ARTICLES = [
 
             <p>If you need a phonetic layout on iOS, you can install a third-party keyboard app from the App Store. Just be aware that third-party keyboards have access to what you type, so stick with reputable ones if you go this route.</p>
 
-            <h3>How to Type Cyrillic on Android</h3>
+            <h2>How to Type Cyrillic on Android</h2>
 
             <p>Android's setup depends on which keyboard app you use. Most Android phones come with Google's Gboard, which handles Russian natively. If your phone uses Samsung Keyboard or SwiftKey, the process is similar but the menu names differ slightly.</p>
 
@@ -3702,7 +3702,7 @@ const ARTICLES = [
 
             <p><strong>For Samsung Keyboard:</strong> Open Settings, then General Management, then Samsung Keyboard Settings, then Languages and Types. Tap "Manage input languages" and toggle Russian on. Switch using the globe icon or by swiping the spacebar.</p>
 
-            <h3>Tips That Will Save You Frustration</h3>
+            <h2>Tips That Will Save You Frustration</h2>
 
             <p><strong>Get keyboard stickers.</strong> If you plan to type in Russian regularly, clear Cyrillic keyboard stickers are the cheapest and most useful accessory you can buy. Stick them onto your existing keyboard keys and you can see both alphabets without squinting. They cost a few dollars on Amazon.</p>
 
@@ -3714,7 +3714,7 @@ const ARTICLES = [
 
             <p><strong>Remember Ё.</strong> The letter Ё is not where you'd expect it on most layouts. On standard ЙЦУКЕН, it's in the top-left corner where you'd expect the tilde (~) on an English keyboard. On the phonetic layouts it varies: Windows Russian Mnemonic types it as y then o, while other phonetic layouts often put it behind a modifier key. If you're curious why this letter is its own whole situation, we've got a <a href="/articles/letter-yo-story" onclick="navTo(event, null, 'letter-yo-story')">dedicated article on the strange history of Ё</a>.</p>
 
-            <h3>When You Just Need One Character Quickly</h3>
+            <h2>When You Just Need One Character Quickly</h2>
 
             <p>Setting up a keyboard makes sense if you type Russian regularly. If you just need a Cyrillic letter or two for a username, a design project, or to paste into a translator, a keyboard setup is overkill. Our <a href="/articles/cyrillic-copy-paste" onclick="navTo(event, null, 'cyrillic-copy-paste')">Cyrillic copy-and-paste tool</a> gives you every letter in the alphabet (including accented letters and pre-reform characters) with one-click copying. No installation, no configuration, works on any device.</p>
 
@@ -3725,13 +3725,13 @@ const ARTICLES = [
                 <a href="/articles/cyrillic-copy-paste" class="quiz-cta-btn" onclick="navTo(event, null, 'cyrillic-copy-paste')">TRY YOUR NEW KEYBOARD</a>
             </div>
 
-            <h3>Which Platform Is Easiest?</h3>
+            <h2>Which Platform Is Easiest?</h2>
 
             <p>Ranking from easiest to hardest for first-time Cyrillic typists: Mac, then Windows, then iPhone and iPad tied, then Android. Mac wins because its phonetic layout is built in and puts every Russian letter on a single key. Windows requires adding its Russian Mnemonic layout, which types several letters as key sequences. iOS is simple but only offers the standard ЙЦУКЕН layout, which is harder for beginners. Android's setup varies by keyboard app, which makes the process a little inconsistent.</p>
 
             <p>The good news is that once you set it up on one device, you rarely touch the settings again. Five minutes of configuration buys you months of convenient Russian typing. And if you're planning to learn the language seriously, you might as well tackle the standard ЙЦУКЕН layout eventually. Muscle memory builds faster than you'd think, and Russian keyboards in Russia will all use that layout.</p>
 
-            <h3>Troubleshooting Common Issues</h3>
+            <h2>Troubleshooting Common Issues</h2>
 
             <p><strong>I added the keyboard but I don't see a switcher.</strong> Make sure the language indicator is enabled. On Windows, it should appear in the taskbar automatically. On Mac, toggle "Show Input menu in menu bar" in Keyboard settings. On iOS, you need at least two keyboards enabled for the globe icon to appear.</p>
 
@@ -3776,7 +3776,7 @@ const ARTICLES = [
                 <div id="text-builder-toast" class="text-builder-toast">Copied to clipboard!</div>
             </div>
 
-            <h3>Standard Russian Alphabet</h3>
+            <h2>Standard Russian Alphabet</h2>
             <p class="copy-section-label">Uppercase</p>
             <div id="uppercase-container" class="copy-grid">
                 <button type="button" class="copy-char-btn" data-char="А"><span class="copy-glyph notranslate" translate="no" lang="ru">А</span><span class="copy-feedback">Copied!</span></button>
@@ -3858,7 +3858,7 @@ const ARTICLES = [
                 <button type="button" class="copy-char-btn copy-space-tile" aria-label="Insert space">Space</button>
             </div>
 
-            <h3>Accented Letters (Stress Marks)</h3>
+            <h2>Accented Letters (Stress Marks)</h2>
             <p>Russian dictionaries and textbooks use acute accents to mark stressed syllables. These are hard to type. Here they are ready to copy.</p>
             <p class="copy-section-label">Uppercase Accented</p>
             <div id="accented-upper-container" class="copy-grid">
@@ -3887,7 +3887,7 @@ const ARTICLES = [
                 <button type="button" class="copy-char-btn copy-space-tile" aria-label="Insert space">Space</button>
             </div>
 
-            <h3>Pre-Reform Letters (Pre-1918)</h3>
+            <h2>Pre-Reform Letters (Pre-1918)</h2>
             <p>These letters dropped out of Russian with the 1918 spelling reform. Three were removed by decree, and the fourth, izhitsa, had already fallen out of use. You'll still encounter them in pre-revolutionary texts, historical documents, and academic publications.</p>
             <div id="prereform-container" class="copy-grid">
                 <button type="button" class="copy-char-btn" data-char="Ѣ"><span class="copy-glyph notranslate" translate="no" lang="ru">Ѣ</span><span class="copy-feedback">Copied!</span></button>
@@ -3902,11 +3902,11 @@ const ARTICLES = [
             </div>
             </div>
 
-            <h3>How to Use</h3>
+            <h2>How to Use</h2>
 
             <p>Click any letter and two things happen: it goes onto your clipboard, and it is added to the text builder above. Paste with Ctrl+V (Windows/Linux) or Cmd+V (Mac). The Space tiles are the one exception. They add a space in the builder only, so when you are assembling a phrase use the builder's own Copy button. The accented letters use a Unicode combining accent, so they work in any modern text field.</p>
 
-            <h3>Who Needs This?</h3>
+            <h2>Who Needs This?</h2>
 
             <p><strong>Language Learners:</strong> Copy individual letters while you're still getting comfortable with the Cyrillic keyboard layout. For whole words and sentences, our <a href="/russian-keyboard">Russian keyboard</a> types Russian from your own keys with no system settings changed. If you type Russian often enough to want it in every app, our <a href="/articles/how-to-type-cyrillic" onclick="navTo(event, null, 'how-to-type-cyrillic')">complete Cyrillic keyboard setup guide</a> walks through the process for every major platform.</p>
 
@@ -3916,7 +3916,7 @@ const ARTICLES = [
 
             <p><strong>Historians and Academics:</strong> The pre-reform characters are essential for working with pre-revolutionary Russian texts. Finding Ѣ (yat) or Ѳ (fita) on a standard keyboard is nearly impossible.</p>
 
-            <h3>About the Pre-Reform Letters</h3>
+            <h2>About the Pre-Reform Letters</h2>
 
             <p><strong>Ѣ (yat):</strong> Once represented a distinct vowel sound that merged with Е over centuries. Its removal in 1918 was the most controversial change of the spelling reform, and some conservative writers refused to adopt the new rules for years.</p>
 
@@ -4286,7 +4286,7 @@ const ARTICLES = [
                 <a href="/" class="quiz-cta-btn" onclick="navTo(event, 'home', null)">START PRACTICING</a>
             </div>
 
-            <h3>How to Use This Chart</h3>
+            <h2>How to Use This Chart</h2>
 
             <p>Use it however helps most. Tap through the vowels first to get the foundation, drill the consonants, or jump straight to the letters you keep forgetting. Every letter plays real recorded audio, so you are learning how Russian actually sounds, not guessing from a transliteration.</p>
 
@@ -4296,13 +4296,13 @@ const ARTICLES = [
 
             <p><strong>For reference:</strong> Keep this page bookmarked. When you're reading Russian text and forget what a letter sounds like, come back here and check. The example words show you how each letter appears in real Russian.</p>
 
-            <h3>Understanding the Russian Alphabet</h3>
+            <h2>Understanding the Russian Alphabet</h2>
 
             <p>Russian uses the Cyrillic alphabet, which was developed in the 9th century by the students of Saints Cyril and Methodius and named in Cyril's honor. The modern Russian version has 33 letters, compared to English's 26.</p>
 
             <p>But here's the thing: learning 7 extra letters isn't the hard part. The hard part is that some Cyrillic letters look exactly like English letters but make completely different sounds. Your brain sees a familiar shape and wants to take a shortcut. You have to actively fight that instinct.</p>
 
-            <h3>The Three Categories</h3>
+            <h2>The Three Categories</h2>
 
             <p><strong>Category 1: Familiar Sound (Green)</strong></p>
 
@@ -4320,7 +4320,7 @@ const ARTICLES = [
 
             <p>These take practice because you're learning from scratch. But in some ways they're easier than the false friends because there's no confusion. You just have to memorize new shapes and sounds.</p>
 
-            <h3>Vowels vs Consonants</h3>
+            <h2>Vowels vs Consonants</h2>
 
             <p>Russian has 10 vowel letters. That seems like a lot compared to English's 5, but it makes sense once you understand the pattern.</p>
 
@@ -4328,7 +4328,7 @@ const ARTICLES = [
 
             <p>The 21 consonants work more or less like English consonants, with a few exceptions. Russian has sounds like Ж (zh) and Ч (ch) that English writes with two letters. Russian just gives them their own characters.</p>
 
-            <h3>The Two Weird Signs</h3>
+            <h2>The Two Weird Signs</h2>
 
             <p>Near the end of the alphabet you'll see Ъ (hard sign) and Ь (soft sign), with Ы between them. These don't make sounds on their own. They modify how you pronounce the letters around them.</p>
 
@@ -4336,7 +4336,7 @@ const ARTICLES = [
 
             <p>Honestly, don't stress about these yet. They're advanced. Focus on learning the regular letters first. Once you've got those down solid, then worry about the signs.</p>
 
-            <h3>Common Patterns to Notice</h3>
+            <h2>Common Patterns to Notice</h2>
 
             <p>As you study the chart, you'll start to notice patterns:</p>
 
@@ -4346,7 +4346,7 @@ const ARTICLES = [
 
             <p><strong>The backwards letters aren't random.</strong> Я mirrors an R, which is exactly why Western designers misuse it, but it says "ya." Э is a backwards E but makes a different E sound than Е. There's a logic to it, even if it's not always obvious at first.</p>
 
-            <h3>How to Practice with This Chart</h3>
+            <h2>How to Practice with This Chart</h2>
 
             <p>Don't just stare at the chart and hope the letters will magically stick in your brain. That doesn't work. You need active practice.</p>
 
@@ -4366,14 +4366,14 @@ const ARTICLES = [
 
             <p>Set a timer for 2 minutes. Go through the chart as fast as you can, trying to identify each letter. Track how many you get right. Do this daily and watch your speed improve.</p>
 
-            <h3>What About Cursive?</h3>
+            <h2>What About Cursive?</h2>
 
             <p>Russian cursive is completely different from print. Some letters look nothing like their printed versions. For example, the letter Т in cursive looks like an "m" in English cursive.</p>
 
             <p>But don't worry about cursive yet. Learn print first. Once you can read printed Russian fluently, then you can tackle cursive if you need it (which most learners don't). This chart focuses on print because that's what you'll see in books, signs, and online.</p>
             <p>When you do want to write by hand, our <a href="/articles/practice-writing-cyrillic" onclick="navTo(event, null, 'practice-writing-cyrillic')">guide to practising Cyrillic by hand</a> has a handwriting chart and stroke-by-stroke animations.</p>
 
-            <h3>Using This Chart Long-Term</h3>
+            <h2>Using This Chart Long-Term</h2>
 
             <p>In the beginning, you'll reference this chart constantly. That's fine. Look up letters as many times as you need.</p>
 
@@ -4383,7 +4383,7 @@ const ARTICLES = [
 
             <p>Keep it bookmarked as a quick reference anyway: there's no shame in double-checking a letter you haven't seen in a while.</p>
 
-            <h3>Next Steps After Learning the Alphabet</h3>
+            <h2>Next Steps After Learning the Alphabet</h2>
 
             <p>Once you know all 33 letters, you're ready to start reading real Russian. Not understanding it yet - just reading it, sounding out the words.</p>
 

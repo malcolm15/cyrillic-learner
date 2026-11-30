@@ -595,14 +595,14 @@ const KEEP_TOGETHER = [
     // unit, its headings and short instructions included.
     { article: 'cyrillic-copy-paste', groups: [
         ['<div id="copy-text-builder"',
-         '<h3>Standard Russian Alphabet</h3>',
+         '<h2>Standard Russian Alphabet</h2>',
          '<p class="copy-section-label">Uppercase</p>', '<div id="uppercase-container"',
          '<p class="copy-section-label">Lowercase</p>', '<div id="lowercase-container"',
          '<p class="copy-section-label">Special Characters', '<div id="special-container"',
-         '<h3>Accented Letters (Stress Marks)</h3>', '<p>Russian dictionaries and textbooks use acute accents',
+         '<h2>Accented Letters (Stress Marks)</h2>', '<p>Russian dictionaries and textbooks use acute accents',
          '<p class="copy-section-label">Uppercase Accented</p>', '<div id="accented-upper-container"',
          '<p class="copy-section-label">Lowercase Accented</p>', '<div id="accented-lower-container"',
-         '<h3>Pre-Reform Letters (Pre-1918)</h3>', '<p>These letters dropped out of Russian with the 1918 spelling reform.',
+         '<h2>Pre-Reform Letters (Pre-1918)</h2>', '<p>These letters dropped out of Russian with the 1918 spelling reform.',
          '<div id="prereform-container"'],
     ] },
 ];

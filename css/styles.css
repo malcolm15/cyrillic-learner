@@ -190,6 +190,7 @@
         /* In-page anchor targets clear the fixed nav with a 12px gap, the same gap
            as the quiz landing. Every anchor target on the site is listed here: the
            history-of-cyrillic contents headings and the chart's print row. */
+        #article-content h2[id],
         #article-content h3[id],
         #print-controls {
             scroll-margin-top: calc(var(--nav-height) + 12px);
@@ -984,11 +985,17 @@
             border-radius: 4px;
         }
 
-        .article-toc h4 {
-            margin-top: 0;
+        /* The contents heading is an h2 (ledger row 396) that keeps the look it had
+           as an h4. .article-content in the selector outranks .article-content h2
+           below; margin, weight, letter-spacing and transition restore the h4's. */
+        .article-content .article-toc h2 {
+            margin: 0;
             color: var(--dark-blue);
             font-family: 'Bebas Neue', sans-serif;
             font-size: 1.3rem;
+            font-weight: bold;
+            letter-spacing: inherit;
+            transition: none;
         }
 
         .article-toc ul {
@@ -1019,7 +1026,7 @@
             box-shadow: none;
         }
 
-        body.dark-mode .article-toc h4 {
+        body.dark-mode .article-content .article-toc h2 {
             color: var(--dark-heading);
         }
 
@@ -1134,16 +1141,25 @@
         }
 
         /* Article Content */
+        /* Section headings are h2 (ledger row 396) and keep the look they had as
+           h3: these are the values .article-content h3 computed to, and the last
+           four cancel the bare h2 rule's border, padding, capitals and transition. */
         .article-content h2 {
             font-family: 'Bebas Neue', sans-serif;
-            font-size: 1.8rem;
+            font-size: 1.3rem;
+            font-weight: 600;
+            letter-spacing: 1px;
             color: var(--dark-blue);
-            margin: 30px 0 15px 0;
-            letter-spacing: 2px;
+            margin: 25px 0 12px 0;
+            border-bottom: none;
+            padding-bottom: 0;
+            text-transform: none;
+            transition: color 0.3s ease;
         }
 
         body.dark-mode .article-content h2 {
-            color: var(--dark-heading);
+            color: var(--dark-heading-sub);
+            border-bottom: none;
         }
 
         .article-content h3 {
@@ -2387,7 +2403,7 @@
             }
 
             .article-content h2 {
-                margin: 20px 0 10px 0;
+                margin: 16px 0 8px 0;
             }
 
             .article-content h3 {
@@ -3786,7 +3802,7 @@ body.dark-mode .tool-cta-content strong {
     transform: scale(1.1);
 }
 
-.mini-quiz-header h3 {
+.mini-quiz-header h2 {
     color: var(--red);
     font-size: 1.3rem;
     margin-bottom: 3px;
@@ -3808,12 +3824,20 @@ body.dark-mode .mini-quiz-intro {
     color: var(--dark-text-dim);
 }
 
-.mini-quiz-done {
+/* The completion message is an h3 (ledger row 396) that keeps the look it had
+   as an h4: the selector outranks .article-content h3, and font, size, weight,
+   letter-spacing, margin and transition restore the h4's. */
+.article-content h3.mini-quiz-done {
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: bold;
+    letter-spacing: inherit;
     color: var(--red);
-    margin-bottom: 8px;
+    margin: 0 0 8px 0;
+    transition: none;
 }
 
-body.dark-mode .mini-quiz-done {
+body.dark-mode .article-content h3.mini-quiz-done {
     color: var(--dark-ok);
 }
 
@@ -3933,7 +3957,7 @@ body.dark-mode .mini-quiz-container {
     border-color: var(--dark-border);
 }
 
-body.dark-mode .mini-quiz-header h3 {
+body.dark-mode .mini-quiz-header h2 {
     color: var(--dark-heading-sub);
 }
 
@@ -3966,7 +3990,7 @@ body.dark-mode .mini-stat span:last-child {
         max-width: 100%;
     }
 
-    .mini-quiz-header h3 {
+    .mini-quiz-header h2 {
         font-size: 1.1rem;
         margin-bottom: 2px;
     }
