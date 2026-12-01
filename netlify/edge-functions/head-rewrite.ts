@@ -23,8 +23,7 @@ import pageHeads from "../lib/page-heads.ts";
 //
 // COUPLING 1: the ten STATIC_* constants below must match index.html's canonical
 // link, robots meta, title, description, og:url, og:title, og:description,
-// twitter:url, twitter:title and twitter:description tags byte-for-byte (the
-// title, og:title and twitter:title constants include a U+2014 em-dash). If
+// twitter:url, twitter:title and twitter:description tags byte-for-byte. If
 // those tags change, update these constants. scripts/pre-render.js asserts
 // nine of these ten strings, all but the robots meta, appear exactly once in
 // index.html, but it does not compare them to this file.
@@ -113,15 +112,15 @@ const SITE_ORIGIN = "https://cyrilica.com";
 const STATIC_CANONICAL = '<link rel="canonical" href="https://cyrilica.com">';
 const STATIC_ROBOTS    = '<meta name="robots" content="index, follow">';
 const NOINDEX_ROBOTS   = '<meta name="robots" content="noindex, follow">';
-const STATIC_TITLE     = '<title>Learn the Russian Alphabet Free — Cyrillic Tool | Cyrilica</title>';
-const STATIC_DESC      = '<meta name="description" content="Free interactive tool to learn the Russian alphabet. Practice all 33 Cyrillic letters with instant feedback, pronunciation audio, and progress tracking. No signup required.">';
+const STATIC_TITLE     = '<title>Learn the Russian Alphabet Free: Cyrillic Practice Quiz | Cyrilica</title>';
+const STATIC_DESC      = '<meta name="description" content="Learn the Russian alphabet with a free interactive quiz: practice all 33 Cyrillic letters with audio and instant feedback. No signup required.">';
 // The shell's og and twitter tags, rewritten for the six non-home SPA routes.
 const STATIC_OG_URL    = '<meta property="og:url" content="https://cyrilica.com/">';
-const STATIC_OG_TITLE  = '<meta property="og:title" content="Learn the Russian Alphabet Free — Cyrillic Tool | Cyrilica">';
-const STATIC_OG_DESC   = '<meta property="og:description" content="Free interactive tool to learn the Russian alphabet. Practice all 33 Cyrillic letters with instant feedback, pronunciation audio, and progress tracking. No signup required.">';
+const STATIC_OG_TITLE  = '<meta property="og:title" content="Learn the Russian Alphabet Free: Cyrillic Practice Quiz | Cyrilica">';
+const STATIC_OG_DESC   = '<meta property="og:description" content="Learn the Russian alphabet with a free interactive quiz: practice all 33 Cyrillic letters with audio and instant feedback. No signup required.">';
 const STATIC_TW_URL    = '<meta property="twitter:url" content="https://cyrilica.com/">';
-const STATIC_TW_TITLE  = '<meta property="twitter:title" content="Learn the Russian Alphabet Free — Cyrillic Tool | Cyrilica">';
-const STATIC_TW_DESC   = '<meta property="twitter:description" content="Free interactive tool to learn the Russian alphabet. Practice all 33 Cyrillic letters with instant feedback, pronunciation audio, and progress tracking. No signup required.">';
+const STATIC_TW_TITLE  = '<meta property="twitter:title" content="Learn the Russian Alphabet Free: Cyrillic Practice Quiz | Cyrilica">';
+const STATIC_TW_DESC   = '<meta property="twitter:description" content="Learn the Russian alphabet with a free interactive quiz: practice all 33 Cyrillic letters with audio and instant feedback. No signup required.">';
 const NOINDEX_PATHS    = new Set(["/contact", "/privacy", "/about", "/terms", "/settings"]);
 // See COUPLING 4. Inserted after the canonical, on the homepage only.
 const HREFLANG_HOME =

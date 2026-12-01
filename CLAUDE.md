@@ -431,11 +431,12 @@ Three canonical layers that must stay consistent:
 CRITICAL COUPLING 1: the function string-replaces ten tags in index.html's head
 byte-for-byte: the canonical link, the robots meta, the title, the description,
 og:url, og:title, og:description, twitter:url, twitter:title and
-twitter:description (the title, og:title and twitter:title constants include a
-U+2014 em-dash because they are byte-for-byte match targets for the shell's
-title, as are the matching needles in `scripts/pre-render.js`). If those tags
-change, update the match strings in `head-rewrite.ts` or the function silently
-stops working.
+twitter:description (the title, description, og and twitter constants are
+byte-for-byte match targets for the shell's tags, as are the matching needles in
+`scripts/pre-render.js`; `DEFAULT_TITLE` and `DEFAULT_DESC` in `js/core.js`
+carry the same title and description text and nothing checks them). If those
+tags change, update the match strings in `head-rewrite.ts` or the function
+silently stops working.
 `scripts/pre-render.js` asserts nine of those ten strings, all but the robots
 meta, occur exactly once in `index.html` (its nine head `T` needles) but does
 not compare them to `head-rewrite.ts`.
