@@ -1337,6 +1337,20 @@ catches an unintended snippet change; the reasoning check above is a convenience
 not the protection. If the heads change and you did not intend it, rework the edit
 so the first 155 characters survive. If the change is intended, record the before
 and after description text so a later click-through shift can be traced to it.
+**Retitles (ledger row 382).** A retitle changes `netlify/lib/article-heads.ts`
+on purpose: the article's title line changes, while its description and the
+related-card previews, which come from the first paragraph, do not. So the
+article-heads md5 moves with every retitle and `page-heads.ts` does not. Row
+382: article-heads went from `2eff666d7a812be37c91a2877ccfd2a4` to
+`233bc75e18d8eca99a710909fd34bbb0` with the Glagolitic retitle and to
+`d074b776c3ab1c64403ab08c55d8bdd0` with the Ukrainian one; page-heads stayed
+`e073e31a9ea1dc099961840d33ccfe17`. The title field has hand-written copies
+that must move with it: the `/articles` listing `<h3>` in index.html, which the
+build checks against the title (or `LISTING_LABELS`), and the four share-button
+labels in the article's content, which nothing checks. Future note: the
+Glagolitic page is historical prose, while people searching "glagolitic script"
+may want a letter chart; that search-intent question is not addressed here.
+
 
 **The modified-date check.** After any content edit not covered by the link-only
 default above, confirm the edited article's `ARTICLE_META.modified` in
