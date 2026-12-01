@@ -953,7 +953,7 @@ const ARTICLES = [
             <p>These are the letters that mark a text as Ukrainian, not Russian:</p>
 
             <p><strong>Ґ (ґ): Hard G</strong><br>
-            Pronounced like the "g" in "get," a hard, voiced stop. Russian uses Г for a softer fricative "g" sound. Ukrainian has both: Г for the softer sound and Ґ for the hard stop. Examples: ґанок (porch), ґрунт (soil). This letter was suppressed during the Soviet period and only formally restored to the Ukrainian alphabet in 1990.</p>
+            Pronounced like the "g" in "get," a hard, voiced stop. In Russian, Г is the hard "g," as in "go." In Ukrainian, Г is a soft, breathy sound closer to an English "h," which is why Ukrainian needed a separate letter, Ґ, for the hard "g." Examples: ґанок (porch), ґрунт (soil). This letter was suppressed during the Soviet period and only formally restored to the Ukrainian alphabet in 1990.</p>
 
             <p><strong>Є (є): YE sound</strong><br>
             Sounds like "ye" in "yes." Russian has Е for a similar sound, but Ukrainian's Є is visually distinct. It is the mirror image of the Russian Э. It's one of the first letters that marks a text as unmistakably Ukrainian. Examples: єдність (unity), Європа (Europe).</p>
