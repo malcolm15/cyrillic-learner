@@ -209,8 +209,13 @@ Cross-file gotchas:
   article has exactly four share handlers (`copyArticleLink`, `shareToBluesky`,
   `shareToReddit`, `nativeShare`), each passing its own slug, 112 in total, and
   that every `onclick` in every emitted page parses as JavaScript.
-- **Share labels and index cards may differ from the article title.**
-  Batch 56 Phase 1 checked all 27 articles and found 6 differing labels, on
+- **Share labels may differ from the article title; listing labels may not.**
+  The build fails unless each `/articles` listing `<h3>` in index.html equals
+  its article's title (`scripts/pre-render.js`, the listing check after
+  `LISTING_LABELS`). The only exceptions are the shorter labels listed in
+  `LISTING_LABELS` (`history-of-cyrillic`, `how-to-type-cyrillic`), and an
+  entry that equals the title fails too. Share labels are not compared with the
+  title. Batch 56 Phase 1 checked all 27 articles and found 6 differing labels, on
   `lost-letters`, `belarusian-alphabet`, `bulgarian-alphabet`,
   `montenegrin-alphabet`, `history-of-cyrillic` and `how-to-type-cyrillic`. Every
   one of the 6 was never the article's title field at any commit in the file's
@@ -431,8 +436,9 @@ U+2014 em-dash because they are byte-for-byte match targets for the shell's
 title, as are the matching needles in `scripts/pre-render.js`). If those tags
 change, update the match strings in `head-rewrite.ts` or the function silently
 stops working.
-`scripts/pre-render.js` asserts the same ten strings occur exactly once in
-`index.html` (its `T` needles) but does not compare them to `head-rewrite.ts`.
+`scripts/pre-render.js` asserts nine of those ten strings, all but the robots
+meta, occur exactly once in `index.html` (its nine head `T` needles) but does
+not compare them to `head-rewrite.ts`.
 
 CRITICAL COUPLING 2: the per-article title and description come from
 `netlify/lib/article-heads.ts`, generated from js/articles.js by
@@ -1182,6 +1188,11 @@ explicitly restores the prev/next display in case a prior not-found visit hid it
 - `/articles/cyrillic-handwriting` -> `/articles/practice-writing-cyrillic`
 - `/articles/common-cyrillic-mistakes` -> `/articles/common-mistakes`
 - `/articles/cyrillic-vs-latin` -> `/articles/false-friends`
+- `/reference` -> `/articles/russian-alphabet-chart`
+- `/articles/the-cyrillic-backwards-r-myth-why-hollywood-gets-it-wrong` ->
+  `/articles/backwards-r-myth`
+- `/articles/cyrillic-pop-culture` -> `/articles/backwards-r-myth` (forced,
+  `301!`)
 
 Navigation behaviors:
 - Quiz-CTA buttons call `showPage('home')` and land at the top of the page (no
@@ -1364,6 +1375,18 @@ like the keep-together wrappers and the content marker: no `modified` or
 whose bytes changed as CHANGED; record that count in the merge notes and do not
 run `--send`.
 
+**Head changes and retitles (ledger row 382).** Removing the site-wide meta
+keywords tag is invisible head markup in the same sense: no bump and no IndexNow
+submission. A head-only change to a page's title or description, their og and
+twitter copies, or the homepage's sr-only `<h1>` takes no `modified` or
+`lastmod` bump, but the affected sitemap URL is sent to IndexNow, since the
+title and description are what a search engine displays. After an article
+retitle, the retitled article and `/articles` take their date bumps and are
+sent; a page that changes only through a Related card or a prev/next label, and
+`/` through its hidden listing, takes no bump and is not sent. When a merge's
+CHANGED list holds more than the URLs to send, record the dry-run count in the
+merge notes and send only those URLs with `submit --urls <url,url,...> --send`.
+
 Every run that reaches the submission stage ends with one line,
 `INDEXNOW RESULT: <label>`, where the label is `SUBMITTED` for 200,
 `ACCEPTED_PENDING_VALIDATION` for 202, `FAILED_RETRY_REQUIRED` for any non-2xx,
@@ -1393,6 +1416,12 @@ file rather than sending and hoping. No build check validates this file, so that
 preflight is what prevents an avoidable invalid-key submission. It does not
 replace the API's own answer: if a 403 comes back anyway, the run reports it
 like any other failure.
+
+**Junk URLs in Search Console (ledger row 382).** The 2026 exports list URLs
+such as `/articles/cyrilica.com/articles/...` and `/articles/cyrilica-com...`,
+nested up to 85 deep, that were minted outside the site (no commit ever linked
+them), were served 200 by the old `/*` catch-all until 8b588ce on 2026-10-05,
+have been real 404s since, and are left alone.
 
 **Homepage and /articles lastmod.** Bump the home `<lastmod>` in sitemap.xml
 whenever visible homepage body copy changes, and the `/articles` `<lastmod>`

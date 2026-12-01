@@ -25,9 +25,9 @@ import pageHeads from "../lib/page-heads.ts";
 // link, robots meta, title, description, og:url, og:title, og:description,
 // twitter:url, twitter:title and twitter:description tags byte-for-byte (the
 // title, og:title and twitter:title constants include a U+2014 em-dash). If
-// those tags change, update these constants. scripts/pre-render.js asserts the
-// same ten strings appear exactly once in index.html, but it does not compare
-// them to this file.
+// those tags change, update these constants. scripts/pre-render.js asserts
+// nine of these ten strings, all but the robots meta, appear exactly once in
+// index.html, but it does not compare them to this file.
 //
 // COUPLING 2: ../lib/article-heads.ts is generated from js/articles.js by
 // scripts/generate-article-heads.js. It must be regenerated whenever any article
