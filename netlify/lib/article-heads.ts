@@ -28,11 +28,11 @@ const ARTICLE_HEADS: Record<string, { title: string; description: string }> = {
     "description": "Learning 33 new letters sounds overwhelming. But here's the secret: you don't need to memorize them as 33 random symbols. You need to create associations,..."
   },
   "glagolitic": {
-    "title": "Glagolitic: The Mysterious Alphabet Before Cyrillic | Cyrilica",
+    "title": "Glagolitic Script: The Alphabet Before Cyrillic | Cyrilica",
     "description": "Before Cyrillic became the writing system of the Slavic world, there was Glagolitic, a strange, beautiful, and almost alien-looking alphabet that predates..."
   },
   "ukrainian-alphabet": {
-    "title": "Ukrainian Cyrillic: The Alphabet That Sets Ukrainian Apart | Cyrilica",
+    "title": "Ukrainian Alphabet: What Sets It Apart from Russian | Cyrilica",
     "description": "Ukrainian is the third most-spoken Slavic language, and it uses Cyrillic, but not the same Cyrillic as Russian. About 32 million people speak it natively,..."
   },
   "belarusian-alphabet": {

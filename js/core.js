@@ -640,7 +640,7 @@ const ARTICLE_META = {
     'first-25-words':           { section: 'Getting Started',           published: '2026-02-20', modified: '2026-09-19', keywords: ['russian words', 'reading practice', 'first words', 'beginner russian'] },
     'easy-russian-words':       { section: 'Getting Started',           published: '2026-03-01', modified: '2026-09-19', keywords: ['easy russian', 'simple words', 'beginner vocabulary', 's-tier letters'] },
     // Alphabet Variants
-    'ukrainian-alphabet':       { section: 'Alphabet Variants',         published: '2026-05-23', modified: '2026-09-25', keywords: ['ukrainian alphabet', 'ukrainian cyrillic', 'ukrainian letters', 'cyrillic vs russian', 'ukrainian language', 'Ґ Є І Ї letters', 'learn ukrainian script'] },
+    'ukrainian-alphabet':       { section: 'Alphabet Variants',         published: '2026-05-23', modified: '2026-12-01', keywords: ['ukrainian alphabet', 'ukrainian cyrillic', 'ukrainian letters', 'cyrillic vs russian', 'ukrainian language', 'Ґ Є І Ї letters', 'learn ukrainian script'] },
     'belarusian-alphabet':      { section: 'Alphabet Variants',         published: '2026-02-22', modified: '2026-09-28', keywords: ['belarusian alphabet', 'belarusian cyrillic', '32 letters', 'eastern europe'] },
     'bulgarian-alphabet':       { section: 'Alphabet Variants',         published: '2026-05-23', modified: '2026-09-28', keywords: ['bulgarian alphabet', 'bulgarian cyrillic', '30 letters', 'cyrillic origin', 'bulgarian letters', 'learn bulgarian'] },
     'montenegrin-alphabet':     { section: 'Alphabet Variants',         published: '2026-02-22', modified: '2026-09-18', keywords: ['montenegrin alphabet', 'newest cyrillic', 'montenegrin language', 'balkan alphabet'] },
@@ -648,7 +648,7 @@ const ARTICLE_META = {
     'serbian-cyrillic-vs-latin':{ section: 'Alphabet Variants',         published: '2026-02-24', modified: '2026-09-28', keywords: ['serbian cyrillic', 'serbian latin', 'digraphia', 'dual script'] },
     // History & Culture
     'lost-letters':             { section: 'History & Culture',         published: '2026-02-16', modified: '2026-09-20', keywords: ['lost letters', 'extinct characters', 'cyrillic history', 'old church slavonic'] },
-    'glagolitic':               { section: 'History & Culture',         published: '2026-02-16', modified: '2026-09-18', keywords: ['glagolitic', 'old alphabet', 'saints cyril methodius', 'slavic writing'] },
+    'glagolitic':               { section: 'History & Culture',         published: '2026-02-16', modified: '2026-12-01', keywords: ['glagolitic', 'old alphabet', 'saints cyril methodius', 'slavic writing'] },
     'cyrillic-names-europe':    { section: 'History & Culture',         published: '2026-02-18', modified: '2026-09-18', keywords: ['cyrillic names', 'european languages', 'alphabet names', 'azbuka'] },
     'backwards-r-myth':         { section: 'History & Culture',         published: '2026-02-26', modified: '2026-09-20', keywords: ['backwards R', 'reverse R', 'Cyrillic Я letter', 'faux Cyrillic'] },
     'kazakhstan-latin-transition':{ section: 'History & Culture',       published: '2026-02-28', modified: '2026-09-17', keywords: ['kazakhstan', 'latin transition', 'alphabet reform', 'cyrillic to latin'] },
