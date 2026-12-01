@@ -65,8 +65,9 @@
 // COUPLING: the exact-match needles below are tied to index.html markup and
 // to the parsing of js/articles.js and js/core.js. If the shell or those
 // structures change, this script fails the build loudly and must be updated.
-// The needle for the static title line contains the em-dash that exists in
-// index.html; it is a byte-for-byte match target, same as in head-rewrite.ts.
+// The title, description, og and twitter needles are byte-for-byte match
+// targets for index.html's tags, the same strings as head-rewrite.ts's STATIC_*
+// constants, so a homepage title or description change edits both files.
 //
 // Run from anywhere: node scripts/pre-render.js
 
@@ -3765,15 +3766,15 @@ function main() {
         navListOpen: '<ul class="nav-links" id="nav-links">',
         footerOpen: '<footer>',
         footerClose: '</footer>',
-        title: '<title>Learn the Russian Alphabet Free — Cyrillic Tool | Cyrilica</title>',
-        desc: '<meta name="description" content="Free interactive tool to learn the Russian alphabet. Practice all 33 Cyrillic letters with instant feedback, pronunciation audio, and progress tracking. No signup required.">',
+        title: '<title>Learn the Russian Alphabet Free: Cyrillic Practice Quiz | Cyrilica</title>',
+        desc: '<meta name="description" content="Learn the Russian alphabet with a free interactive quiz: practice all 33 Cyrillic letters with audio and instant feedback. No signup required.">',
         canonical: '<link rel="canonical" href="https://cyrilica.com">',
         ogUrl: '<meta property="og:url" content="https://cyrilica.com/">',
-        ogTitle: '<meta property="og:title" content="Learn the Russian Alphabet Free — Cyrillic Tool | Cyrilica">',
-        ogDesc: '<meta property="og:description" content="Free interactive tool to learn the Russian alphabet. Practice all 33 Cyrillic letters with instant feedback, pronunciation audio, and progress tracking. No signup required.">',
+        ogTitle: '<meta property="og:title" content="Learn the Russian Alphabet Free: Cyrillic Practice Quiz | Cyrilica">',
+        ogDesc: '<meta property="og:description" content="Learn the Russian alphabet with a free interactive quiz: practice all 33 Cyrillic letters with audio and instant feedback. No signup required.">',
         twUrl: '<meta property="twitter:url" content="https://cyrilica.com/">',
-        twTitle: '<meta property="twitter:title" content="Learn the Russian Alphabet Free — Cyrillic Tool | Cyrilica">',
-        twDesc: '<meta property="twitter:description" content="Free interactive tool to learn the Russian alphabet. Practice all 33 Cyrillic letters with instant feedback, pronunciation audio, and progress tracking. No signup required.">',
+        twTitle: '<meta property="twitter:title" content="Learn the Russian Alphabet Free: Cyrillic Practice Quiz | Cyrilica">',
+        twDesc: '<meta property="twitter:description" content="Learn the Russian alphabet with a free interactive quiz: practice all 33 Cyrillic letters with audio and instant feedback. No signup required.">',
         adTail: JOURNEY_BLOCK,  // the ad script's block, then </head>; insertions go before it
         body: '<body>',  // replaced with the data-prerendered marker
         homePage: '<div id="home-page" class="page-content active">',

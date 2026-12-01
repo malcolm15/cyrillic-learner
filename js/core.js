@@ -796,8 +796,8 @@ function injectArticleSchema(articleId, article) {
     if (robots) robots.setAttribute('content', 'index, follow');
 }
 
-const DEFAULT_TITLE = 'Learn the Russian Alphabet Free — Cyrillic Tool | Cyrilica';
-const DEFAULT_DESC = 'Free interactive tool to learn the Russian alphabet. Practice all 33 Cyrillic letters with instant feedback, pronunciation audio, and progress tracking. No signup required.';
+const DEFAULT_TITLE = 'Learn the Russian Alphabet Free: Cyrillic Practice Quiz | Cyrilica';
+const DEFAULT_DESC = 'Learn the Russian alphabet with a free interactive quiz: practice all 33 Cyrillic letters with audio and instant feedback. No signup required.';
 const DEFAULT_URL = 'https://cyrilica.com/';
 
 const PAGE_META = {
