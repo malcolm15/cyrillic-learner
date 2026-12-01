@@ -1008,7 +1008,7 @@ function showArticle(articleId, opts) {
                 preview = preview.substring(0, 120).trim() + '...';
                 
                 card.innerHTML = `
-                    <h4>${relatedArticle.title}</h4>
+                    <h3>${relatedArticle.title}</h3>
                     <p>${preview}</p>
                 `;
                 

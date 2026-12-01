@@ -171,9 +171,10 @@ Cross-file gotchas:
   plus its 4px bottom border) on `:root` in `css/styles.css`, and
   `.nav-container` derives its height from it. In-page anchor targets clear the
   nav through `scroll-margin-top: calc(var(--nav-height) + 12px)` in one rule
-  (`#article-content h3[id], #print-controls`, the history-of-cyrillic contents
-  headings and the chart's print row); any new anchor target must be added to
-  that rule's selector. `scroll-padding` on the root is deliberately not used:
+  (`#article-content h2[id], #article-content h3[id], #print-controls`, the
+  history-of-cyrillic contents headings and the chart's print row); any new
+  anchor target must be added to that rule's selector. `scroll-padding` on the
+  root is deliberately not used:
   it would also change the quiz's focus scrolls. A load with a hash
   (`showArticle` in `js/core.js`) switches smooth scrolling off until its scroll
   is done, waits for the window load event, finishes the article card's 0.6s
@@ -322,13 +323,22 @@ Cross-file gotchas:
   (ledger row 372). Every other route stays in place: the shell routes, the
   in-app listing, article to listing, quiz and Settings, and Back/Forward
   between those entries. `showArticle` still renders an article on a direct load
-  (`handleInitialURL`) and on popstate. Modifier clicks still fall through to the
-  browser. GA4 counts one page view per article load, from the load itself.
+  (`handleInitialURL`) and on popstate. The shell's own article view is
+  unreachable in production: every article link calls `loadArticle`, which
+  assigns the prerendered URL, and `showArticle`'s only callers are the load
+  replay, `handleInitialURL` and popstate, so it keeps an `<h2>` title over
+  `<h2>` sections (ledger row 396) until that view is removed. Modifier clicks
+  still fall through to the browser. GA4 counts one page view per article load,
+  from the load itself.
 - **Cloudflare caches JS, CSS, and media files (the А audio swap required a purge).**
   After a push, a hard refresh or Cloudflare purge may be needed to see changes. If a
   code change appears not to have taken effect, suspect cache before suspecting the
   code, and verify the function actually loaded (check it in the browser console)
-  before re-editing.
+  before re-editing. Measured on 2026-11-30 (ledger row 396): `/css/styles.css`,
+  `/js/*.js` and the article documents come from Netlify's edge with
+  `Cache-Control: public,max-age=0,must-revalidate` and an ETag, and Cloudflare
+  does not proxy them (DNS only), so a browser revalidates on every load and a
+  page can mix old and new files only on the one load that straddles a deploy.
 - **Byte comparisons against a Deploy Preview.** Netlify injects one badge
   block into every Deploy Preview document, and production never carries it.
   Strip it before comparing preview and production bytes. Two forms have been
@@ -1282,8 +1292,10 @@ The real href is required so right-click, middle-click, and Cmd/Ctrl-click open 
 new tab. `navTo` and `navToArticle` intercept plain left-clicks: a page link
 switches the page in place, and an article link loads the article as a full page
 (see "Article links load full pages"); modifier-clicks fall through to the
-browser. In-article section
-headings are `<h3>`. Comparison tables use the `.comparison-table` class with
+browser. In-article section headings are `<h2>`, quiz titles and the Table of
+Contents heading are `<h2>`, quiz completion messages `<h3>` (ledger row 396).
+The template's Related Articles heading is `<h2>` and its cards `<h3>`.
+Comparison tables use the `.comparison-table` class with
 `.big-letter` spans for Cyrillic characters (light, dark, and mobile styles exist).
 `.big-letter` is a guarded letter tool (see "Article letter tools"): it carries
 translate="no", notranslate and its row's lang, and its count and letters are
@@ -1344,6 +1356,13 @@ the send: it usually means a URL left the sitemap but is still live and
 indexable, so the sitemap edit was the mistake, or a page is in the sitemap and
 carries noindex at the same time. Record the response code in the batch report.
 A 200 means the list was received, not that anything was indexed.
+
+**Heading levels are invisible markup.** A heading-level change that keeps the
+heading text and renders pixel-identically (ledger row 396) is invisible markup,
+like the keep-together wrappers and the content marker: no `modified` or
+`lastmod` bump and no IndexNow submission. The dry run still lists every page
+whose bytes changed as CHANGED; record that count in the merge notes and do not
+run `--send`.
 
 Every run that reaches the submission stage ends with one line,
 `INDEXNOW RESULT: <label>`, where the label is `SUBMITTED` for 200,

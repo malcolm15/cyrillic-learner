@@ -595,14 +595,14 @@ const KEEP_TOGETHER = [
     // unit, its headings and short instructions included.
     { article: 'cyrillic-copy-paste', groups: [
         ['<div id="copy-text-builder"',
-         '<h3>Standard Russian Alphabet</h3>',
+         '<h2>Standard Russian Alphabet</h2>',
          '<p class="copy-section-label">Uppercase</p>', '<div id="uppercase-container"',
          '<p class="copy-section-label">Lowercase</p>', '<div id="lowercase-container"',
          '<p class="copy-section-label">Special Characters', '<div id="special-container"',
-         '<h3>Accented Letters (Stress Marks)</h3>', '<p>Russian dictionaries and textbooks use acute accents',
+         '<h2>Accented Letters (Stress Marks)</h2>', '<p>Russian dictionaries and textbooks use acute accents',
          '<p class="copy-section-label">Uppercase Accented</p>', '<div id="accented-upper-container"',
          '<p class="copy-section-label">Lowercase Accented</p>', '<div id="accented-lower-container"',
-         '<h3>Pre-Reform Letters (Pre-1918)</h3>', '<p>These letters dropped out of Russian with the 1918 spelling reform.',
+         '<h2>Pre-Reform Letters (Pre-1918)</h2>', '<p>These letters dropped out of Russian with the 1918 spelling reform.',
          '<div id="prereform-container"'],
     ] },
 ];
@@ -3788,6 +3788,7 @@ function main() {
             '                                <!-- Article content loaded here -->\n' +
             '                            </div>',
         relatedOpen: '<div class="related-articles" id="related-articles-section" style="display: none;">',
+        relatedTitle: '<h2 class="related-articles-title">Related Articles</h2>',
         relatedPlaceholder: '<!-- Related articles loaded here by JavaScript -->',
         prevBtn: '<a class="btn nav-btn" id="prev-article" onclick="navigateArticle(event, \'prev\')">',
         nextBtn: '<a class="btn nav-btn" id="next-article" onclick="navigateArticle(event, \'next\')">',
@@ -4004,7 +4005,7 @@ function main() {
             const rel = byId[relatedId];
             if (!rel) fail(slug + ': related article "' + relatedId + '" not found');
             return '<a class="related-article-card" href="/articles/' + relatedId + '" onclick="navTo(event, null, \'' + relatedId + '\')">\n' +
-                '                                        <h4>' + escapeHtml(rel.title) + '</h4>\n' +
+                '                                        <h3>' + escapeHtml(rel.title) + '</h3>\n' +
                 '                                        <p>' + escapeHtml(derivePreview(rel.content)) + '</p>\n' +
                 '                                    </a>';
         }).join('\n                                    ');
@@ -4150,6 +4151,9 @@ function main() {
         });
         const h1s = countOccurrences(page, '<h1');
         if (h1s !== 1) fail(slug + ': expected exactly one <h1>, found ' + h1s);
+        // The Related Articles heading is an h2 beside the article's h2 sections,
+        // with h3 cards (ledger row 396).
+        if (countOccurrences(page, T.relatedTitle) !== 1) fail(slug + ': expected ' + T.relatedTitle + ' exactly once');
         if (countOccurrences(page, '<main>') !== 1 || countOccurrences(page, '</main>') !== 1) fail(slug + ': expected exactly one <main> element');
 
         scriptContractChecked += assertScriptContract(page, slug + ' (emitted page)');
