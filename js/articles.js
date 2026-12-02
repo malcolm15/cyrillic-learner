@@ -276,7 +276,7 @@ const ARTICLES = [
                 <li><strong>Write them separately:</strong> Make flashcards for just these six letters. Practice them daily until the new sounds feel automatic.</li>
                 <li><strong>Slow down:</strong> When you encounter these letters in words, pause. Say the correct sound out loud before moving on.</li>
                 <li><strong>Use silly sentences:</strong> Create memorable phrases like "Very Nice Restaurants Serve Unique Khleb" (bread) using В-Н-Р-С-У-Х.</li>
-                <li><strong>Practice typing:</strong> Set your keyboard to Russian and type these letters repeatedly. Muscle memory helps reinforce visual memory.</li>
+                <li><strong>Practice typing:</strong> Set your keyboard to Russian and type these letters repeatedly. Muscle memory helps reinforce visual memory. No Russian layout installed? Our <a href="/russian-keyboard">online Russian keyboard</a> runs in the browser; on its phonetic layout, V, N, R, S and U type five of these six letters and X types Х.</li>
             </ul>
             
             <!-- Mini Quiz Embedded -->
@@ -337,7 +337,7 @@ const ARTICLES = [
             <p>Until then, expect to make mistakes. Everyone does. The key is catching yourself, correcting the association, and moving on. With consistent practice, these false friends become true allies in your journey to reading Russian.</p>
             
             <h2>Beyond the Big Six</h2>
-            <p>These aren't the only letters that might confuse you. Others include Э (backwards E, sounds like "eh") and Б (looks like a 6, sounds like "b").</p>
+            <p>These aren't the only letters that might confuse you. Others include Э (backwards E, sounds like "eh") and Б (looks like a 6, sounds like "b"). The confusion also works in reverse: Western media sometimes use Cyrillic letters to imitate Latin ones. Our <a href="/articles/backwards-r-myth" onclick="navTo(event, null, 'backwards-r-myth')">backwards R article</a> shows how Я and other letters get misused.</p>
             <p>The false friends are your hazing ritual into Cyrillic literacy.</p>
         
             <div class="share-section">
