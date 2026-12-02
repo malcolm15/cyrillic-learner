@@ -2924,7 +2924,7 @@ const ARTICLES = [
 
             <h2>Interactive Tools (Best for Beginners)</h2>
 
-            <p><strong>This Site (CyriЛica)</strong> - Obviously I'm biased, but I built this because I couldn't find a simple, focused alphabet learning tool. It's designed for one thing: drilling Cyrillic letters until they stick. No fluff, no distractions.</p>
+            <p><strong>This Site (CyriЛica)</strong> - Obviously I'm biased, but I built this because I couldn't find a simple, focused alphabet learning tool. It's designed for one thing: drilling Cyrillic letters until they stick. No fluff, no distractions. It has since grown an <a href="/russian-keyboard">online Russian keyboard</a> too: a phonetic layout or the standard ЙЦУКЕН one, nothing to install.</p>
 
             
             <p><strong>Duolingo Russian</strong> - Duolingo teaches Cyrillic in the first few lessons of the Russian course. It's not perfect, but it's free and gamified, which keeps some people motivated. Just don't rely on it alone. Use it as supplementary practice.</p>
