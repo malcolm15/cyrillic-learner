@@ -3350,7 +3350,7 @@ const ARTICLES = [
             
             <p>After you're comfortable with these easy-letter words, pick up the other 24 letters in whatever order suits you. Our <a href="/articles/russian-alphabet-chart" onclick="navTo(event, null, 'russian-alphabet-chart')">alphabet chart</a> shows what makes each one tricky: a familiar sound, a tricky shape, or a tricky sound. The <a href="/articles/cyrillic-tier-list" onclick="navTo(event, null, 'cyrillic-tier-list')">tier list</a> ranks them by how long each one takes to become automatic.</p>
             
-            <p>But there's no rush. If you master just these 9 letters (А, К, М, О, Т, Е, Д, С, Н), you can already read hundreds of Russian words.</p>
+            <p>But there's no rush. If you master just these 9 letters (А, К, М, О, Т, Е, Д, С, Н), you can already read hundreds of Russian words. You can type these words too: our <a href="/russian-keyboard">online Russian keyboard</a> opens on a phonetic layout, where these nine letters sit on their matching Latin keys, so typing m, a, m, a gives you мама.</p>
 
             <h2>Practice Exercise</h2>
             
