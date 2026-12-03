@@ -633,12 +633,12 @@ const ARTICLE_ORDER = [
 const ARTICLE_META = {
     // Getting Started
     'getting-started':          { section: 'Getting Started',           published: '2026-02-10', modified: '2026-09-20', keywords: ['cyrillic alphabet', 'learn cyrillic', 'beginner guide', 'russian letters'] },
-    'common-mistakes':          { section: 'Getting Started',           published: '2026-02-10', modified: '2026-09-20', keywords: ['cyrillic mistakes', 'learning tips', 'false friends', 'beginner errors'] },
-    'false-friends':            { section: 'Getting Started',           published: '2026-02-12', modified: '2026-09-20', keywords: ['false friends', 'cyrillic letters', 'confusing letters', 'look-alike letters'] },
-    'memory-tricks':            { section: 'Getting Started',           published: '2026-02-14', modified: '2026-09-20', keywords: ['memory tricks', 'mnemonics', 'cyrillic memorization', 'confusing letters'] },
+    'common-mistakes':          { section: 'Getting Started',           published: '2026-02-10', modified: '2026-12-02', keywords: ['cyrillic mistakes', 'learning tips', 'false friends', 'beginner errors'] },
+    'false-friends':            { section: 'Getting Started',           published: '2026-02-12', modified: '2026-12-02', keywords: ['false friends', 'cyrillic letters', 'confusing letters', 'look-alike letters'] },
+    'memory-tricks':            { section: 'Getting Started',           published: '2026-02-14', modified: '2026-12-02', keywords: ['memory tricks', 'mnemonics', 'cyrillic memorization', 'confusing letters'] },
     'cyrillic-tier-list':       { section: 'Getting Started',           published: '2026-02-18', modified: '2026-09-20', keywords: ['cyrillic difficulty', 'letter ranking', 'tier list', 'hardest letters'] },
     'first-25-words':           { section: 'Getting Started',           published: '2026-02-20', modified: '2026-09-19', keywords: ['russian words', 'reading practice', 'first words', 'beginner russian'] },
-    'easy-russian-words':       { section: 'Getting Started',           published: '2026-03-01', modified: '2026-09-19', keywords: ['easy russian', 'simple words', 'beginner vocabulary', 's-tier letters'] },
+    'easy-russian-words':       { section: 'Getting Started',           published: '2026-03-01', modified: '2026-12-02', keywords: ['easy russian', 'simple words', 'beginner vocabulary', 's-tier letters'] },
     // Alphabet Variants
     'ukrainian-alphabet':       { section: 'Alphabet Variants',         published: '2026-05-23', modified: '2026-12-01', keywords: ['ukrainian alphabet', 'ukrainian cyrillic', 'ukrainian letters', 'cyrillic vs russian', 'ukrainian language', 'Ґ Є І Ї letters', 'learn ukrainian script'] },
     'belarusian-alphabet':      { section: 'Alphabet Variants',         published: '2026-02-22', modified: '2026-09-28', keywords: ['belarusian alphabet', 'belarusian cyrillic', '32 letters', 'eastern europe'] },
@@ -662,7 +662,7 @@ const ARTICLE_META = {
     'russian-alphabet-chart':   { section: 'Learning Tools & Resources', published: '2026-02-12', modified: '2026-11-10', keywords: ['russian alphabet chart', '33 letters', 'pronunciation guide', 'interactive chart', 'printable russian alphabet chart', 'russian alphabet chart pdf'] },
     'practice-writing-cyrillic':{ section: 'Learning Tools & Resources', published: '2026-02-28', modified: '2026-10-28', keywords: ['write cyrillic', 'handwriting practice', 'cyrillic cursive', 'penmanship', 'russian cursive stroke order', 'how to write russian cursive letters'] },
     'russian-cursive':          { section: 'Learning Tools & Resources', published: '2026-10-28', modified: '2026-10-28', keywords: ['russian cursive', 'russian cursive alphabet', 'russian handwriting', 'russian cursive chart', 'cursive worksheets', 'stroke order'] },
-    'cyrillic-learning-resources':{ section: 'Learning Tools & Resources', published: '2026-03-04', modified: '2026-09-18', keywords: ['learning resources', 'best apps', 'cyrillic tools', 'study materials'] }
+    'cyrillic-learning-resources':{ section: 'Learning Tools & Resources', published: '2026-03-04', modified: '2026-12-02', keywords: ['learning resources', 'best apps', 'cyrillic tools', 'study materials'] }
 };
 
 function injectArticleSchema(articleId, article) {

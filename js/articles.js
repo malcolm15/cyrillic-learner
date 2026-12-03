@@ -169,7 +169,7 @@ const ARTICLES = [
 
             <p>You don't need to write pages and pages. Just get a notebook, write out each letter 10 or 15 times, and move on. Do this for all 33 letters once or twice, and you'll notice a difference. If you want a structured approach, our <a href="/articles/practice-writing-cyrillic" onclick="navTo(event, null, 'practice-writing-cyrillic')">guide to practicing Cyrillic by hand</a> covers techniques, materials, and common pitfalls.</p>
 
-            <p>Also, fun fact: Russian cursive is completely different from print. So if you ever want to read handwritten Russian, you'll need to learn a whole separate set of letter forms. But don't worry about that yet. Just focus on print for now.</p>
+            <p>Also, fun fact: Russian cursive is completely different from print. So if you ever want to read handwritten Russian, you'll need to learn a whole separate set of letter forms. The <a href="/articles/russian-cursive" onclick="navTo(event, null, 'russian-cursive')">Russian cursive chart</a> shows them beside their printed letters, with free worksheets, when you're ready. But don't worry about that yet. Just focus on print for now.</p>
 
             <h2>Mistake 4: Skipping the Vowels</h2>
 
@@ -276,7 +276,7 @@ const ARTICLES = [
                 <li><strong>Write them separately:</strong> Make flashcards for just these six letters. Practice them daily until the new sounds feel automatic.</li>
                 <li><strong>Slow down:</strong> When you encounter these letters in words, pause. Say the correct sound out loud before moving on.</li>
                 <li><strong>Use silly sentences:</strong> Create memorable phrases like "Very Nice Restaurants Serve Unique Khleb" (bread) using В-Н-Р-С-У-Х.</li>
-                <li><strong>Practice typing:</strong> Set your keyboard to Russian and type these letters repeatedly. Muscle memory helps reinforce visual memory.</li>
+                <li><strong>Practice typing:</strong> Set your keyboard to Russian and type these letters repeatedly. Muscle memory helps reinforce visual memory. No Russian layout installed? Our <a href="/russian-keyboard">online Russian keyboard</a> runs in the browser; on its phonetic layout, V, N, R, S and U type five of these six letters and X types Х.</li>
             </ul>
             
             <!-- Mini Quiz Embedded -->
@@ -337,7 +337,7 @@ const ARTICLES = [
             <p>Until then, expect to make mistakes. Everyone does. The key is catching yourself, correcting the association, and moving on. With consistent practice, these false friends become true allies in your journey to reading Russian.</p>
             
             <h2>Beyond the Big Six</h2>
-            <p>These aren't the only letters that might confuse you. Others include Э (backwards E, sounds like "eh") and Б (looks like a 6, sounds like "b").</p>
+            <p>These aren't the only letters that might confuse you. Others include Э (backwards E, sounds like "eh") and Б (looks like a 6, sounds like "b"). The confusion also works in reverse: Western media sometimes use Cyrillic letters to imitate Latin ones. Our <a href="/articles/backwards-r-myth" onclick="navTo(event, null, 'backwards-r-myth')">backwards R article</a> shows how Я and other letters get misused.</p>
             <p>The false friends are your hazing ritual into Cyrillic literacy.</p>
         
             <div class="share-section">
@@ -700,7 +700,7 @@ const ARTICLES = [
 
             <p><strong>Ю (sounds like YU):</strong> Looks like "I" and "O" attached. Say them fast: "I-O" becomes "YOO." Like "you" in English. Picture someone saying "Hey YOU!" and pointing.</p>
 
-            <p><strong>Я (sounds like YA):</strong> It mirrors an R, which is exactly why people misuse it, but it has nothing to do with R. This one looks lazy, leaning back. When you lean back, you say "ahhhhh." Add a Y in front: "yahhh."</p>
+            <p><strong>Я (sounds like YA):</strong> It mirrors an R, which is exactly why people misuse it, but it has nothing to do with R. This one looks lazy, leaning back. When you lean back, you say "ahhhhh." Add a Y in front: "yahhh." Western designers sometimes use Я as a stand-in for R. Our <a href="/articles/backwards-r-myth" onclick="navTo(event, null, 'backwards-r-myth')">backwards R article</a> explains why that doesn't work and how Я actually sounds.</p>
 
             <h2>Sound-Alike Tricks</h2>
 
@@ -2924,7 +2924,7 @@ const ARTICLES = [
 
             <h2>Interactive Tools (Best for Beginners)</h2>
 
-            <p><strong>This Site (CyriЛica)</strong> - Obviously I'm biased, but I built this because I couldn't find a simple, focused alphabet learning tool. It's designed for one thing: drilling Cyrillic letters until they stick. No fluff, no distractions.</p>
+            <p><strong>This Site (CyriЛica)</strong> - Obviously I'm biased, but I built this because I couldn't find a simple, focused alphabet learning tool. It's designed for one thing: drilling Cyrillic letters until they stick. No fluff, no distractions. It has since grown an <a href="/russian-keyboard">online Russian keyboard</a> too: a phonetic layout or the standard ЙЦУКЕН one, nothing to install.</p>
 
             
             <p><strong>Duolingo Russian</strong> - Duolingo teaches Cyrillic in the first few lessons of the Russian course. It's not perfect, but it's free and gamified, which keeps some people motivated. Just don't rely on it alone. Use it as supplementary practice.</p>
@@ -3350,7 +3350,7 @@ const ARTICLES = [
             
             <p>After you're comfortable with these easy-letter words, pick up the other 24 letters in whatever order suits you. Our <a href="/articles/russian-alphabet-chart" onclick="navTo(event, null, 'russian-alphabet-chart')">alphabet chart</a> shows what makes each one tricky: a familiar sound, a tricky shape, or a tricky sound. The <a href="/articles/cyrillic-tier-list" onclick="navTo(event, null, 'cyrillic-tier-list')">tier list</a> ranks them by how long each one takes to become automatic.</p>
             
-            <p>But there's no rush. If you master just these 9 letters (А, К, М, О, Т, Е, Д, С, Н), you can already read hundreds of Russian words.</p>
+            <p>But there's no rush. If you master just these 9 letters (А, К, М, О, Т, Е, Д, С, Н), you can already read hundreds of Russian words. You can type these words too: our <a href="/russian-keyboard">online Russian keyboard</a> opens on a phonetic layout, where these nine letters sit on their matching Latin keys, so typing m, a, m, a gives you мама.</p>
 
             <h2>Practice Exercise</h2>
             
