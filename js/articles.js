@@ -169,7 +169,7 @@ const ARTICLES = [
 
             <p>You don't need to write pages and pages. Just get a notebook, write out each letter 10 or 15 times, and move on. Do this for all 33 letters once or twice, and you'll notice a difference. If you want a structured approach, our <a href="/articles/practice-writing-cyrillic" onclick="navTo(event, null, 'practice-writing-cyrillic')">guide to practicing Cyrillic by hand</a> covers techniques, materials, and common pitfalls.</p>
 
-            <p>Also, fun fact: Russian cursive is completely different from print. So if you ever want to read handwritten Russian, you'll need to learn a whole separate set of letter forms. But don't worry about that yet. Just focus on print for now.</p>
+            <p>Also, fun fact: Russian cursive is completely different from print. So if you ever want to read handwritten Russian, you'll need to learn a whole separate set of letter forms. The <a href="/articles/russian-cursive" onclick="navTo(event, null, 'russian-cursive')">Russian cursive chart</a> shows them beside their printed letters, with free worksheets, when you're ready. But don't worry about that yet. Just focus on print for now.</p>
 
             <h2>Mistake 4: Skipping the Vowels</h2>
 
