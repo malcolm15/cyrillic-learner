@@ -18,6 +18,62 @@ Orientation for Claude Code (CC). Read this at the start of every session.
   only after Malc approves.
 - Malc tests on the live site and reports back with specifics.
 
+## Release actions and work environment (firm)
+
+**Approval.** Every action that publishes, deploys, merges, submits, deletes
+remotely or otherwise modifies an external service requires Malc's explicit
+approval, even if Claude Code's permission system does not produce a prompt.
+
+**Plain, top-level commands.** Release actions run as plain, top-level
+commands. `gh pr merge`, `gh pr create`, the IndexNow send
+(`node scripts/indexnow.js` with `--send`), every `git push` (branch pushes and
+remote branch deletes), and any other command that changes GitHub, Netlify or
+IndexNow each run as their own Bash command, typed in full. Never put one
+inside a script, a function, a subshell, `bash -c`, a chain (`&&`, `;`, `|`),
+or behind `env` or any other prefix. Never pass `--no-verify`. The command's
+description names exactly what it does. No dry-run or simulated pushes.
+Scripts may still prepare and check (gates, comparisons, IndexNow dry runs) but
+never merge, send or push. Why: Claude Code's ask rules match the command text,
+so an action inside a script or behind an unrecognised prefix runs without the
+prompt Malc relies on.
+
+**Network scope.** Network limits apply to every command, read-only operations
+and dry runs included. When a phase names the network destinations or tools it
+may use, anything else needs separate approval.
+
+**Pre-push gates.** Before every branch push, run each gate as its own command
+over the whole push range (`origin/main..<branch>`: every outgoing commit, not
+only the last) and show its output in the report:
+1. Commit identity (see "Commit identity" under "Operating principles").
+2. Local-only files. This must exit 0 and print nothing:
+   `git log -m --full-history --no-renames --name-status --format='commit %h %s' origin/main..<branch> -- ':(glob)**/.claude/**' ':(glob)**/CLAUDE.local.md' ':(glob)**/.mcp.json' ':(glob)**/.env' ':(glob)**/.env.*'`
+   Any output is a STOP, even when a later commit removes the file: the
+   repository is public, so a pushed commit publishes every file it adds. A
+   non-zero exit is a STOP, the same as a match. The five pathspecs are
+   `LOCAL_ONLY_PATHSPECS` in `scripts/pre-render.js`, whose build check
+   ("Local-only files passed") covers the tracked tree at the branch head;
+   change both together.
+3. Verified diff. All three checks must pass: (a) `git diff --name-only
+   origin/main <branch>` lists exactly the approved files, no more and no
+   fewer; (b) the full, unfiltered `git diff origin/main <branch>` is
+   byte-identical (`cmp` exit 0) to the saved diff of the build that was
+   verified, and non-empty; (c) each commit's own diff is byte-identical to its
+   approved patch. Run them especially after any rebase or recreated commit. If
+   any check fails, STOP without pushing.
+
+**Work files.** Work files live under `~/.cyrilica/research/<task folder>/`,
+which is not synced to iCloud. Never keep work only in `/tmp` or `$TMPDIR`, and
+never use `~/Documents` or `~/Desktop`. Two tool-state folders keep their
+documented homes: `~/.cyrilica/indexnow/` (IndexNow baselines and failed lists)
+and `~/.cyrilica/harness/` (the cursive generators' output). Throwaway scratch
+that a tool deletes on exit, such as the demo recorder's temporary Chrome
+profile, may use `$TMPDIR`; anything worth keeping goes to the task folder.
+
+**Session scope.** Cyrilica sessions run in a VS Code window opened on
+`~/Projects/cyrillic-learner` only. `~/.cyrilica` is the one additional
+directory (project local settings), and `claudeMdExcludes` keeps its old
+CLAUDE.md copies out of memory.
+
 ## Operating principles (firm)
 - **Audit-first.** Read before you write. Show findings before changing anything. For
   structural work, run a read-only Phase 1 audit and stop at a gate for review before
@@ -89,7 +145,8 @@ Orientation for Claude Code (CC). Read this at the start of every session.
   29524210+malcolm15@users.noreply.github.com, set in this repo's git config.
   GitHub keeps the personal address private and rejects any push that exposes it.
   Before every push, check the author and committer lines of the push range: only
-  the noreply address, no trailers.
+  the noreply address, no trailers. This is the first pre-push gate (see
+  "Release actions and work environment").
 - **Desktop and mobile are separate concerns.** Desktop-only changes go inside
   @media (min-width: 769px). Mobile uses @media (max-width: 768px). Do not alter
   mobile when the task is desktop-only.
@@ -124,7 +181,8 @@ Vanilla JavaScript SPA. No frameworks, no build step, no bundler. Core files:
   quizzes, a separate audio function (`playAudio`), and all per-article interactive
   feature logic (printable chart, cursive engine).
 - `netlify/edge-functions/`: server-side Deno edge functions. Currently one function,
-  `head-rewrite.ts`. Deployed automatically with each push.
+  `head-rewrite.ts`. Deployed automatically with each deploy, Deploy Previews
+  included.
 - `scripts/`: dependency-free node generators run by the Netlify build command
   (netlify.toml): generate-article-heads.js (which writes both
   `netlify/lib/article-heads.ts` and `netlify/lib/page-heads.ts`, committed) then
@@ -223,7 +281,9 @@ Cross-file gotchas:
 
 ## Hosting and deployment (current: Netlify)
 - Served by **Netlify**, fronted by **Cloudflare for DNS only**.
-- Deploys **automatically on every push to `main`**. A git push is the deploy. It is
+- Deploys **automatically whenever a commit lands on `main`**. Under the ruleset
+  below that means merging a pull request: the merge is the deploy, and it is a
+  release action (see "Release actions and work environment"). It is
   atomic, so there is no partial-upload problem (this is a change from the old GitHub
   Pages manual-upload era; ignore any older guidance about uploading files together).
 - **Branch protection.** A repository ruleset on `main` requires a pull request and
@@ -1377,7 +1437,9 @@ refuse if none matches.
 
 After the production checks pass, run `node scripts/indexnow.js submit
 <merge-sha>` to see the classified list (CHANGED, ADDED, REMOVED, DEINDEXED,
-REDIRECTED, UNEXPECTED), then re-run with `--send`. Any UNEXPECTED row blocks
+REDIRECTED, UNEXPECTED), then, once Malc approves the list, re-run with
+`--send` as its own top-level command (see "Release actions and work
+environment"). Any UNEXPECTED row blocks
 the send: it usually means a URL left the sitemap but is still live and
 indexable, so the sitemap edit was the mistake, or a page is in the sitemap and
 carries noindex at the same time. Record the response code in the batch report.
@@ -1400,7 +1462,8 @@ retitle, the retitled article and `/articles` take their date bumps and are
 sent; a page that changes only through a Related card or a prev/next label, and
 `/` through its hidden listing, takes no bump and is not sent. When a merge's
 CHANGED list holds more than the URLs to send, record the dry-run count in the
-merge notes and send only those URLs with `submit --urls <url,url,...> --send`.
+merge notes and send only those URLs with `submit --urls <url,url,...> --send`,
+under the same approval and as its own top-level command.
 
 Every run that reaches the submission stage ends with one line,
 `INDEXNOW RESULT: <label>`, where the label is `SUBMITTED` for 200,
@@ -1414,7 +1477,8 @@ Google does not consume IndexNow.
 automatically, and a later batch's diff only covers what that batch changed, so
 the missed URLs will not reappear on their own. On failure the script writes the
 failed list to `~/.cyrilica/indexnow/failed-<timestamp>.json` and prints a
-ready-to-run `submit --urls <list> --send` command; run that command. A failed
+ready-to-run `submit --urls <list> --send` command; with Malc's approval, run it
+as its own top-level command, never from a script. A failed
 submission never blocks or reverts a batch, which is why it exits 0: it is one
 search engine missing one notification, not a reason to undo verified work.
 
@@ -1760,8 +1824,9 @@ requires the generated stroke table to be current.
   built-ins are not enough.
 - Never substitute a similarly named package when the intended one is unavailable.
 - Read-only audits never install or execute unreviewed software.
-- A read-only audit may download reference data and official documentation into a
-  scratch folder outside the repo, never executable content, and records each
+- A read-only audit may download reference data and official documentation into
+  its task folder under `~/.cyrilica/research/` (see "Work files" in "Release
+  actions and work environment"), never executable content, and records each
   source. If a site's terms of use forbid saving its content, view it only and
   save nothing; delete any copies already made.
 - The dependency guard, its list of approved imports, and the Netlify build
