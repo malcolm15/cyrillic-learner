@@ -11,10 +11,19 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Claude Code local files: personal to each machine, never committed. An
+# ignore rule does not protect a file that is already tracked or added with -f,
+# so scripts/pre-render.js (LOCAL_ONLY_PATHSPECS) also fails the build if git
+# tracks anything under .claude/, a CLAUDE.local.md, a .mcp.json, or a .env or
+# .env.* file.
+.claude/settings.local.json
+CLAUDE.local.md
+
 # Environment
 .env
 .env.local
 .env.*.local
+.env.*
 
 # Dependencies (if ever added)
 node_modules/
