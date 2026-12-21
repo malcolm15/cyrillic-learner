@@ -2177,6 +2177,44 @@ function assertNoDependencies() {
                 ' module loads, all Node built-ins, relative files or the approved type-only import (an accidental-dependency guard, not a malware scanner).');
 }
 
+// ---- repository: local-only files are never committed ----
+//
+// Claude Code keeps each user's local settings in .claude/ and personal notes
+// in CLAUDE.local.md, .mcp.json would add MCP servers to every session in the
+// project, and .env and .env.* files hold one machine's environment values.
+// None of them may be committed: the GitHub repository is public, and with
+// publish = "." a committed file is deployed too. An ignore rule does not
+// protect a file added with -f or tracked before the rule, so the build asks
+// git which tracked paths match and fails on any. It reads git's index only
+// and never opens a matched file, so an untracked local file in a working copy
+// never fails a local build. Like the .netlify check in the dependency guard,
+// it fails closed if git cannot answer. The pre-push gate in CLAUDE.md uses
+// these same pathspecs: change both together.
+const LOCAL_ONLY_PATHSPECS = [
+    ':(glob)**/.claude/**',
+    ':(glob)**/CLAUDE.local.md',
+    ':(glob)**/.mcp.json',
+    ':(glob)**/.env',
+    ':(glob)**/.env.*'
+];
+
+function assertNoLocalOnlyFiles() {
+    let tracked;
+    try {
+        tracked = execFileSync('git', ['ls-files', '-z', '--'].concat(LOCAL_ONLY_PATHSPECS), { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+    } catch (e) {
+        fail('could not run git ls-files to confirm no local-only file is tracked, so the check fails closed (' +
+             String(e.message).split('\n')[0] + ')');
+    }
+    const files = tracked.split('\0').filter(Boolean);
+    if (files.length) {
+        fail('git tracks local-only files, which must never be committed (the repository is public and every committed file is deployed): ' +
+             files.join(', ') + '. Remove each from the index with git rm --cached; .gitignore keeps them out after that.');
+    }
+    console.log('Local-only files passed: git tracks no file under .claude/ and no CLAUDE.local.md, .mcp.json, .env or .env.*, at any depth (' +
+                LOCAL_ONLY_PATHSPECS.length + ' pathspecs, read from git\'s index; untracked local files are allowed and never opened).');
+}
+
 // ---- serving: security headers on every path ----
 //
 // _headers must carry a /* rule with exactly these three headers, and the
@@ -2862,6 +2900,7 @@ function assertCursiveData() {
 
 function main() {
     assertNoDependencies();
+    assertNoLocalOnlyFiles();
     assertSecurityHeaders();
     assertReplaceCallbacks();
     assertStandaloneOptions();
